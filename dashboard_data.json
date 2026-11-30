@@ -1,6 +1,6 @@
 {
   "account_no": "10154692-01",
-  "mkt_val_krw": 1073075,
+  "mkt_val_krw": 1073070,
   "tot_pchs_krw": 1073072,
   "mkt_val_usd": 0.0,
   "tot_pchs_usd": 0.0,
@@ -12,7 +12,7 @@
     "score": 95,
     "grade": "매우 우수",
     "diagnoses": [
-      "실전 자산 2,469,073원 (국내 1종목 / 해외 0종목 | 주식 비중 43.5% · 가용 현금 56.5%)",
+      "실전 자산 2,469,068원 (국내 1종목 / 해외 0종목 | 주식 비중 43.5% · 가용 현금 56.5%)",
       "글로벌 통합증거금 지원 — 국내 우량주 및 미국 빅테크 동시 분할 매수 여력 확보"
     ],
     "prescriptions": [
@@ -76,21 +76,21 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-11-30 13:27:49",
+  "updated_at": "2026-11-30 13:30:34",
   "market_status": "장중 실시간 감시 & 매매 가동 중",
   "is_market_open": true,
   "battery": "74% (🔋 배터리 사용 중, 19.7°C)",
   "budget_limit": 2500000,
-  "fund_eval": 2469073,
-  "fund_pnl": -30927,
+  "fund_eval": 2469068,
+  "fund_pnl": -30932,
   "fund_pnl_pct": -1.24,
-  "stock_eval": 1073075,
+  "stock_eval": 1073070,
   "stock_pchs": 1073072,
-  "stock_pnl": 3,
-  "stock_pnl_pct": 0.0,
-  "stock_pnl_on_fund_pct": 0.0,
+  "stock_pnl": -2,
+  "stock_pnl_pct": -0.0,
+  "stock_pnl_on_fund_pct": -0.0,
   "d2_cash": 1190032,
-  "actual_tot_eval": 2469073,
+  "actual_tot_eval": 2469068,
   "usable_cash": 1190032,
   "excess_amt": 0,
   "rebalance_mode": false,
@@ -102,9 +102,9 @@
       "name": "KODEX CD금리액티브(합성)",
       "qty": 1,
       "avg_price": 1073072,
-      "cur_price": 1073075,
+      "cur_price": 1073070,
       "pnl_rate": 0.0,
-      "eval_amt": 1073075,
+      "eval_amt": 1073070,
       "marketCountry": "KR",
       "currency": "KRW",
       "rsi": 100.0,
@@ -137,8 +137,8 @@
     {
       "code": "465580",
       "name": "ACE 미국빅테크TOP7 Plus",
-      "price": 21775,
-      "change_rate": -0.64,
+      "price": 21757,
+      "change_rate": -0.72,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "미국증시·글로벌빅테크",
@@ -167,14 +167,14 @@
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
         "audit_badge": "✅ 5대 팩트 일치 (정량 48점 ↔ AI 52점 | 편차 4점)",
-        "checked_at": "2026-11-30 11:30:50"
+        "checked_at": "2026-11-30 13:30:16"
       }
     },
     {
       "code": "381170",
       "name": "TIGER 미국테크TOP10 INDXX",
-      "price": 27160,
-      "change_rate": -0.68,
+      "price": 27135,
+      "change_rate": -0.77,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "미국증시·글로벌빅테크",
@@ -203,14 +203,14 @@
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
         "audit_badge": "✅ 5대 팩트 일치 (정량 51점 ↔ AI 52점 | 편차 1점)",
-        "checked_at": "2026-11-30 11:30:54"
+        "checked_at": "2026-11-30 13:30:19"
       }
     },
     {
       "code": "360750",
       "name": "TIGER 미국S&P500",
-      "price": 24250,
-      "change_rate": -0.06,
+      "price": 24225,
+      "change_rate": -0.16,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "미국증시·글로벌빅테크",
@@ -239,14 +239,14 @@
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
         "audit_badge": "✅ 5대 팩트 일치 (정량 48점 ↔ AI 52점 | 편차 4점)",
-        "checked_at": "2026-11-30 11:30:47"
+        "checked_at": "2026-11-30 13:30:14"
       }
     },
     {
       "code": "458730",
       "name": "TIGER 미국배당다우존스",
-      "price": 15010,
-      "change_rate": 0.13,
+      "price": 15000,
+      "change_rate": 0.07,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "미국증시·글로벌빅테크",
@@ -274,15 +274,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 83점 ↔ AI 52점 | 편차 31점 · 보수적 관망)",
-        "checked_at": "2026-11-30 11:30:37"
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 78점 ↔ AI 52점 | 편차 26점 · 보수적 관망)",
+        "checked_at": "2026-11-30 13:30:12"
       }
     },
     {
       "code": "069500",
       "name": "KODEX 200",
-      "price": 80870,
-      "change_rate": 5.43,
+      "price": 80805,
+      "change_rate": 5.35,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "기타·분산섹터",
@@ -310,15 +310,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 52점 ↔ AI 52점 | 편차 0점)",
-        "checked_at": "2026-11-30 11:31:05"
+        "audit_badge": "✅ 5대 팩트 일치 (정량 66점 ↔ AI 52점 | 편차 14점)",
+        "checked_at": "2026-11-30 13:30:25"
       }
     },
     {
       "code": "091160",
       "name": "KODEX 반도체",
-      "price": 92425,
-      "change_rate": 5.53,
+      "price": 92450,
+      "change_rate": 5.55,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "반도체·IT하드웨어",
@@ -346,15 +346,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 64점 ↔ AI 52점 | 편차 12점)",
-        "checked_at": "2026-11-30 11:31:08"
+        "audit_badge": "✅ 5대 팩트 일치 (정량 62점 ↔ AI 52점 | 편차 10점)",
+        "checked_at": "2026-11-30 13:30:27"
       }
     },
     {
       "code": "305720",
       "name": "KODEX 2차전지산업",
-      "price": 12600,
-      "change_rate": 2.27,
+      "price": 12605,
+      "change_rate": 2.31,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "플랫폼·바이오",
@@ -382,15 +382,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 72점 ↔ AI 52점 | 편차 20점 · 보수적 관망)",
-        "checked_at": "2026-11-30 11:31:01"
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 82점 ↔ AI 52점 | 편차 30점 · 보수적 관망)",
+        "checked_at": "2026-11-30 13:30:22"
       }
     },
     {
       "code": "102110",
       "name": "TIGER 200",
-      "price": 80630,
-      "change_rate": 5.37,
+      "price": 80565,
+      "change_rate": 5.29,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "기타·분산섹터",
@@ -418,15 +418,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 53점 ↔ AI 52점 | 편차 1점)",
-        "checked_at": "2026-11-30 11:31:03"
+        "audit_badge": "✅ 5대 팩트 일치 (정량 62점 ↔ AI 52점 | 편차 10점)",
+        "checked_at": "2026-11-30 13:30:24"
       }
     },
     {
       "code": "005930",
       "name": "삼성전자",
-      "price": 188400,
-      "change_rate": 5.19,
+      "price": 188250,
+      "change_rate": 5.11,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "반도체·IT하드웨어",
@@ -454,15 +454,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 53점 ↔ AI 52점 | 편차 1점)",
-        "checked_at": "2026-11-30 11:31:12"
+        "audit_badge": "✅ 5대 팩트 일치 (정량 63점 ↔ AI 52점 | 편차 11점)",
+        "checked_at": "2026-11-30 13:30:30"
       }
     },
     {
       "code": "036930",
       "name": "주성엔지니어링",
-      "price": 165600,
-      "change_rate": 5.54,
+      "price": 165500,
+      "change_rate": 5.48,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "기타·분산섹터",
@@ -490,15 +490,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 81점 ↔ AI 52점 | 편차 29점 · 보수적 관망)",
-        "checked_at": "2026-11-30 11:30:45"
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 84점 ↔ AI 52점 | 편차 32점 · 보수적 관망)",
+        "checked_at": "2026-11-30 13:30:13"
       }
     },
     {
       "code": "034020",
       "name": "두산에너빌리티",
-      "price": 46325,
-      "change_rate": 5.52,
+      "price": 46450,
+      "change_rate": 5.81,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "전력망·중공업·방산",
@@ -526,15 +526,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 75점 ↔ AI 52점 | 편차 23점 · 보수적 관망)",
-        "checked_at": "2026-11-30 11:31:10"
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 78점 ↔ AI 52점 | 편차 26점 · 보수적 관망)",
+        "checked_at": "2026-11-30 13:30:29"
       }
     },
     {
       "code": "003670",
       "name": "포스코퓨처엠",
-      "price": 180300,
-      "change_rate": 2.91,
+      "price": 180500,
+      "change_rate": 3.03,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "철강·에너지·소재",
@@ -562,15 +562,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 83점 ↔ AI 52점 | 편차 31점 · 보수적 관망)",
-        "checked_at": "2026-11-30 11:30:28"
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 93점 ↔ AI 52점 | 편차 41점 · 보수적 관망)",
+        "checked_at": "2026-11-30 13:30:05"
       }
     },
     {
       "code": "035420",
       "name": "NAVER",
-      "price": 163500,
-      "change_rate": 0.06,
+      "price": 163400,
+      "change_rate": 0.0,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "플랫폼·바이오",
@@ -598,8 +598,8 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 51점 ↔ AI 52점 | 편차 1점)",
-        "checked_at": "2026-11-30 11:30:56"
+        "audit_badge": "✅ 5대 팩트 일치 (정량 54점 ↔ AI 52점 | 편차 2점)",
+        "checked_at": "2026-11-30 13:30:17"
       }
     },
     {
@@ -634,15 +634,15 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 38점 ↔ AI 52점 | 편차 14점)",
-        "checked_at": "2026-11-30 11:30:30"
+        "audit_badge": "✅ 5대 팩트 일치 (정량 41점 ↔ AI 52점 | 편차 11점)",
+        "checked_at": "2026-11-30 13:30:06"
       }
     },
     {
       "code": "066570",
       "name": "LG전자",
-      "price": 153500,
-      "change_rate": 6.01,
+      "price": 153600,
+      "change_rate": 6.08,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "반도체·IT하드웨어",
@@ -670,8 +670,8 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 76점 ↔ AI 52점 | 편차 24점 · 보수적 관망)",
-        "checked_at": "2026-11-30 11:30:43"
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 79점 ↔ AI 52점 | 편차 27점 · 보수적 관망)",
+        "checked_at": "2026-11-30 13:30:10"
       }
     },
     {
@@ -706,8 +706,8 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 64점 ↔ AI 52점 | 편차 12점)",
-        "checked_at": "2026-11-30 11:30:32"
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 90점 ↔ AI 52점 | 편차 38점 · 보수적 관망)",
+        "checked_at": "2026-11-30 13:30:08"
       }
     },
     {
@@ -742,8 +742,8 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 81점 ↔ AI 52점 | 편차 29점 · 보수적 관망)",
-        "checked_at": "2026-11-30 11:30:35"
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 84점 ↔ AI 52점 | 편차 32점 · 보수적 관망)",
+        "checked_at": "2026-11-30 13:30:09"
       }
     },
     {
@@ -778,8 +778,8 @@
           }
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 51점 ↔ AI 52점 | 편차 1점)",
-        "checked_at": "2026-11-30 11:30:58"
+        "audit_badge": "✅ 5대 팩트 일치 (정량 54점 ↔ AI 52점 | 편차 2점)",
+        "checked_at": "2026-11-30 13:30:20"
       }
     },
     {
