@@ -47,9 +47,9 @@
       "date": "2026-11-30",
       "is_open": true,
       "is_trading_day": true,
-      "is_in_session": false,
-      "session_status": "🌙 장 마감 (23:30 개장)",
-      "session_color": "#94a3b8",
+      "is_in_session": true,
+      "session_status": "🟢 정규장 거래중",
+      "session_color": "#34d399",
       "reason": "평일 정상 개장일",
       "is_half_day": false,
       "daylight_saving": false,
@@ -66,7 +66,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-11-30 23:26:44"
+    "checked_at": "2026-11-30 23:40:43"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -76,7 +76,7 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-11-30 23:26:44",
+  "updated_at": "2026-11-30 23:40:43",
   "market_status": "정규장 마감 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "50% (🔋 배터리 사용 중, 20.8°C)",
@@ -790,13 +790,13 @@
       "marketCountry": "US",
       "currency": "USD",
       "sector": "초단기채권·현금성자산",
-      "theme_tag": "🔍 퀀트 발굴(66점) · 연 4.5% 무위험 달러이자",
+      "theme_tag": "🔍 퀀트 발굴(94점) · 연 4.5% 무위험 달러이자",
       "rsi": 98.2,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(66점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
+      "status_tag": "🔍 퀀트 발굴(94점) · 실시간 감시 🎯",
+      "action_status": "정규장 실시간 운용 🟢",
       "ai_ensemble": {
         "decision": "관망",
         "score": 52,
@@ -821,58 +821,20 @@
       }
     },
     {
-      "code": "TLT",
-      "name": "iShares 20년+ 미 국채 (TLT)",
-      "price": 81.42,
-      "change_rate": 0.18,
-      "marketCountry": "US",
-      "currency": "USD",
-      "sector": "미국국채·방어자산",
-      "theme_tag": "🔍 퀀트 발굴(74점) · 금리인하 수혜 장기채",
-      "rsi": 55.4,
-      "is_held": false,
-      "held_qty": 0,
-      "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(74점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
-      "ai_ensemble": {
-        "decision": "관망",
-        "score": 58,
-        "consensus": "2:0 관망 우세",
-        "models": [
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
-            "score": 62,
-            "decision": "관망"
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq Qwen",
-            "score": 55,
-            "decision": "관망"
-          }
-        ],
-        "reason": "현재 TLT는 MA20 위에 있어 상승추세이나 RSI가 중립이고 거래량이 부족해 매수 신호가 약합니다. 또한 외국인·기관 수급 정보가 불명확하고, 미국 증시 전반이 약세인 상황이므로 신중히 기다리는 것이 바람직합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 67점 ↔ AI 58점 | 편차 9점)",
-        "checked_at": "2026-11-24 03:31:38"
-      }
-    },
-    {
       "code": "SCHD",
       "name": "Schwab 미국 배당 다우",
-      "price": 35.68,
-      "change_rate": 0.03,
+      "price": 35.5155,
+      "change_rate": -0.43,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국배당·가치주ETF",
-      "theme_tag": "🔍 퀀트 발굴(70점) · 10년 연속 배당성장",
-      "rsi": 57.3,
+      "theme_tag": "🔍 퀀트 발굴(86점) · 10년 연속 배당성장",
+      "rsi": 55.3,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(70점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
+      "status_tag": "🔍 퀀트 발굴(86점) · 실시간 감시 🎯",
+      "action_status": "정규장 실시간 운용 🟢",
       "ai_ensemble": {
         "decision": "관망",
         "score": 50,
@@ -897,58 +859,20 @@
       }
     },
     {
-      "code": "KO",
-      "name": "코카콜라 (KO)",
-      "price": 97.0855,
-      "change_rate": -0.32,
-      "marketCountry": "US",
-      "currency": "USD",
-      "sector": "미국소비·헬스케어·에너지",
-      "theme_tag": "🔍 퀀트 발굴(64점) · 배당왕 필수소비재",
-      "rsi": 56.3,
-      "is_held": false,
-      "held_qty": 0,
-      "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(64점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
-      "ai_ensemble": {
-        "decision": "관망",
-        "score": 58,
-        "consensus": "2:0 관망 우세",
-        "models": [
-          {
-            "provider": "Google",
-            "model": "Gemini 3.5",
-            "score": 60,
-            "decision": "관망"
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 20B",
-            "score": 55,
-            "decision": "관망"
-          }
-        ],
-        "reason": "현재 RSI가 중립 수준이며, 매수 신호가 되는 RSI≤40이나 RSI≥68 조건이 충족되지 않아 과열 위험이 낮지 않다. 또한, KO는 현재 매수 한도와 가용 현금이 충분하지만, 시장이 약세·조정장 상태이므로 보수적으로 관망하는 것이 바람직하다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 64점 ↔ AI 58점 | 편차 6점)",
-        "checked_at": "2026-11-27 05:30:19"
-      }
-    },
-    {
-      "code": "AMZN",
-      "name": "아마존 (AMZN)",
-      "price": 256.43,
-      "change_rate": 0.91,
+      "code": "TSLA",
+      "name": "테슬라 (TSLA)",
+      "price": 409.22,
+      "change_rate": 2.31,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국증시·글로벌빅테크",
-      "theme_tag": "🔍 퀀트 발굴(44점) · 클라우드·AI 커머스",
-      "rsi": 50.1,
+      "theme_tag": "🔍 퀀트 발굴(82점) · 자율주행·로보틱스",
+      "rsi": 58.9,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(44점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
+      "status_tag": "🔍 퀀트 발굴(82점) · 실시간 감시 🎯",
+      "action_status": "정규장 실시간 운용 🟢",
       "ai_ensemble": {
         "decision": "관망",
         "score": 54,
@@ -957,74 +881,150 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 52,
+            "score": 53,
             "decision": "관망"
           },
           {
             "provider": "Groq",
-            "model": "Groq 20B",
+            "model": "Groq 120B",
             "score": 55,
             "decision": "관망"
           }
         ],
-        "reason": "미 증시 약세장 및 20일선 아래에서 거래량이 실종된 단기 조정 국면으로, 기술적 반등의 신뢰도가 낮아 적극적인 매수보다는 관망이 유리합니다. 향후 거래량 유입 및 추세 안정을 확인한 후 재진입을 검토하겠습니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 50점 ↔ AI 54점 | 편차 4점)",
-        "checked_at": "2026-11-26 05:31:42"
+        "reason": "미국 시장이 약세 조정 국면에 있고 RSI가 중립이며 거래량도 저조해 단기 매수 시점이 불확실합니다. 최근 예측 적중률이 낮아 보수적으로 접근하고, 현재 현금으로는 1주 매수가 가능하지만 관망을 유지하는 것이 바람직합니다.",
+        "audit_badge": "🛡️ 감사관 자동 교정 완료 (정량 62점 ↔ 교정후 54점 | 편차 8점)",
+        "checked_at": "2026-11-19 23:36:11"
       }
     },
     {
-      "code": "JNJ",
-      "name": "존슨앤존슨 (JNJ)",
-      "price": 275.22,
-      "change_rate": -0.11,
+      "code": "V",
+      "name": "비자 (V)",
+      "price": 427.95,
+      "change_rate": -0.37,
       "marketCountry": "US",
       "currency": "USD",
-      "sector": "미국소비·헬스케어·에너지",
-      "theme_tag": "🔍 퀀트 발굴(44점) · 헬스케어 배당 방어주",
-      "rsi": 53.8,
+      "sector": "미국금융·결제",
+      "theme_tag": "🔍 퀀트 발굴(80점) · 글로벌 결제 네트워크",
+      "rsi": 60.7,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(44점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
+      "status_tag": "🔍 퀀트 발굴(80점) · 실시간 감시 🎯",
+      "action_status": "정규장 실시간 운용 🟢",
       "ai_ensemble": {
         "decision": "관망",
-        "score": 52,
+        "score": 55,
         "consensus": "2:0 관망 우세",
         "models": [
           {
-            "provider": "Google",
-            "model": "Gemini 3.5",
-            "score": 50,
+            "provider": "Groq",
+            "model": "Groq Qwen",
+            "score": 55,
             "decision": "관망"
           },
           {
             "provider": "Groq",
-            "model": "Groq 20B",
+            "model": "Groq 120B",
             "score": 55,
             "decision": "관망"
           }
         ],
-        "reason": "미 증시 약세장 진입과 거래량 실종에 따라 보수적인 접근이 요구되며, 현재 미보유 상태에서 추가적인 수급 유입 및 기술적 눌림목을 확인한 후 향후 시장 안정 시 재진입을 검토하겠습니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 62점 ↔ AI 52점 | 편차 10점)",
-        "checked_at": "2026-11-26 03:31:32"
+        "reason": "미국 증시가 20일선 하회의 약세·조정장 레짐에 진입했으며, 해당 종목 역시 MA20을 하회하고 있어 기술적 지지선이 무너진 상태입니다. RSI 47.7은 저가매수 유입 구간(RSI<=40)이 아닌 중립 영역에 위치해 있으며, 거래량 부족으로 매수 모멘텀이 확인되지 않아 신규 진입 시 리스크가 큽니다. 따라서 현금 확보와 관망이 우선이며, MA20 회복 및 거래량 동반 반등 확인 전까지 대기합니다.",
+        "audit_badge": "✅ 5대 팩트 일치 (정량 43점 ↔ AI 55점 | 편차 12점)",
+        "checked_at": "2026-11-23 23:38:03"
+      }
+    },
+    {
+      "code": "WMT",
+      "name": "월마트 (WMT)",
+      "price": 130.76,
+      "change_rate": -1.78,
+      "marketCountry": "US",
+      "currency": "USD",
+      "sector": "미국소비·헬스케어·에너지",
+      "theme_tag": "🔍 퀀트 발굴(74점) · 필수소비·방어 1위",
+      "rsi": 63.6,
+      "is_held": false,
+      "held_qty": 0,
+      "pnl_rate": null,
+      "status_tag": "🔍 퀀트 발굴(74점) · 실시간 감시 🎯",
+      "action_status": "정규장 실시간 운용 🟢",
+      "ai_ensemble": {
+        "decision": "관망",
+        "score": 66,
+        "consensus": "1:1 의견 분립 (안전 관망 채택)",
+        "models": [
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 78,
+            "decision": "매수"
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq Qwen",
+            "score": 55,
+            "decision": "관망"
+          }
+        ],
+        "reason": "미국 증시가 20일선 하회로 확인된 약세·조정장 레짐이므로 보수적 대응이 필요하며, 당일 거래량이 20일 평균 대비 31% 부족하여 상승 추세의 지속력을 의심해야 합니다. RSI 66.6은 매수 기준(68 미만)에 부합하나, 거래량 부재와 시장 전반의 변동성 확대를 고려할 때 신규 진입보다는 관망하며 추가적인 수급 확인을 기다리는 것이 적절합니다.",
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 45점 ↔ AI 66점 | 편차 21점 · 보수적 관망)",
+        "checked_at": "2026-11-24 03:33:55"
+      }
+    },
+    {
+      "code": "TLT",
+      "name": "iShares 20년+ 미 국채 (TLT)",
+      "price": 81.327,
+      "change_rate": 0.07,
+      "marketCountry": "US",
+      "currency": "USD",
+      "sector": "미국국채·방어자산",
+      "theme_tag": "🔍 퀀트 발굴(74점) · 금리인하 수혜 장기채",
+      "rsi": 54.7,
+      "is_held": false,
+      "held_qty": 0,
+      "pnl_rate": null,
+      "status_tag": "🔍 퀀트 발굴(74점) · 실시간 감시 🎯",
+      "action_status": "정규장 실시간 운용 🟢",
+      "ai_ensemble": {
+        "decision": "관망",
+        "score": 58,
+        "consensus": "2:0 관망 우세",
+        "models": [
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 62,
+            "decision": "관망"
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq Qwen",
+            "score": 55,
+            "decision": "관망"
+          }
+        ],
+        "reason": "현재 TLT는 MA20 위에 있어 상승추세이나 RSI가 중립이고 거래량이 부족해 매수 신호가 약합니다. 또한 외국인·기관 수급 정보가 불명확하고, 미국 증시 전반이 약세인 상황이므로 신중히 기다리는 것이 바람직합니다.",
+        "audit_badge": "✅ 5대 팩트 일치 (정량 67점 ↔ AI 58점 | 편차 9점)",
+        "checked_at": "2026-11-24 03:31:38"
       }
     },
     {
       "code": "JEPI",
       "name": "JPMorgan 커버드콜 (JEPI)",
-      "price": 56.8737,
-      "change_rate": 0.25,
+      "price": 56.805,
+      "change_rate": 0.13,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국배당·가치주ETF",
-      "theme_tag": "🔍 퀀트 발굴(44점) · 월배당 방어형 ETF",
-      "rsi": 51.9,
+      "theme_tag": "🔍 퀀트 발굴(60점) · 월배당 방어형 ETF",
+      "rsi": 51.4,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(44점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
+      "status_tag": "🔍 퀀트 발굴(60점) · 실시간 감시 🎯",
+      "action_status": "정규장 실시간 운용 🟢",
       "ai_ensemble": {
         "decision": "관망",
         "score": 58,
@@ -1049,41 +1049,41 @@
       }
     },
     {
-      "code": "SOXX",
-      "name": "iShares 반도체 (SOXX)",
-      "price": 136.24,
-      "change_rate": 1.62,
+      "code": "AMZN",
+      "name": "아마존 (AMZN)",
+      "price": 257.81,
+      "change_rate": 1.45,
       "marketCountry": "US",
       "currency": "USD",
-      "sector": "미국반도체·AI하드웨어",
-      "theme_tag": "🔍 퀀트 발굴(31점) · 미국 반도체 섹터 ETF",
-      "rsi": 43.1,
+      "sector": "미국증시·글로벌빅테크",
+      "theme_tag": "🔍 퀀트 발굴(52점) · 클라우드·AI 커머스",
+      "rsi": 50.9,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(31점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
+      "status_tag": "🔍 퀀트 발굴(52점) · 실시간 감시 🎯",
+      "action_status": "정규장 실시간 운용 🟢",
       "ai_ensemble": {
         "decision": "관망",
-        "score": 69,
-        "consensus": "1:1 의견 분립 (안전 관망 채택)",
+        "score": 54,
+        "consensus": "2:0 관망 우세",
         "models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 58,
+            "score": 52,
             "decision": "관망"
           },
           {
             "provider": "Groq",
             "model": "Groq 20B",
-            "score": 80,
-            "decision": "매수"
+            "score": 55,
+            "decision": "관망"
           }
         ],
-        "reason": "미 증시 약세장과 20일선 하회 흐름 속에서 14일 RSI가 36.7로 낮아지고 아래꼬리 양봉 반등을 보였으나, 거래량이 20일 평균의 65%로 다소 실종되어 본격적인 추세 반전으로 확인하기에 부족합니다. 따라서 무리한 진입을 자제하고 향후 수급 유입 및 시장 안정 시 재진입을 검토합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 50점 ↔ AI 69점 | 편차 19점 · 보수적 관망)",
-        "checked_at": "2026-11-26 05:31:09"
+        "reason": "미 증시 약세장 및 20일선 아래에서 거래량이 실종된 단기 조정 국면으로, 기술적 반등의 신뢰도가 낮아 적극적인 매수보다는 관망이 유리합니다. 향후 거래량 유입 및 추세 안정을 확인한 후 재진입을 검토하겠습니다.",
+        "audit_badge": "✅ 5대 팩트 일치 (정량 50점 ↔ AI 54점 | 편차 4점)",
+        "checked_at": "2026-11-26 05:31:42"
       }
     }
   ],
