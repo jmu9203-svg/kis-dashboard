@@ -1,9 +1,45 @@
 {
-  "d2_cash": 2263254,
-  "actual_tot_eval": 2469220,
-  "usable_cash": 2263254,
-  "net_krw_cash": 2263254,
+  "d2_cash": 1190032,
+  "actual_tot_eval": 2469068,
+  "usable_cash": 1190032,
+  "net_krw_cash": 1190032,
   "usd_cash": 153.58,
   "fx_rate": 1341.1,
-  "holdings": []
+  "holdings": [
+    {
+      "code": "459580",
+      "name": "KODEX CD금리액티브(합성)",
+      "qty": 1,
+      "avg_price": 1073072,
+      "cur_price": 1073070,
+      "pnl_rate": 0.0,
+      "eval_amt": 1073070,
+      "marketCountry": "KR",
+      "currency": "KRW",
+      "rsi": 100.0,
+      "investor_summary": "외국인 +64주, 기관 +991주(2일연속매수🔥) | [5일누적 합계: 외인 +232주, 기관 +32,747주]",
+      "ai_ensemble": {
+        "decision": "분석 대기",
+        "score": "-",
+        "consensus": "분석 대기",
+        "models": [
+          {
+            "provider": "Google",
+            "model": "Gemini 3.5",
+            "score": "-",
+            "decision": "대기"
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": "-",
+            "decision": "대기"
+          }
+        ],
+        "reason": "실시간 AI 앙상블 분석 대기 중 (정기 브리핑 또는 /report 시 산출)",
+        "audit_badge": "⏳ 분석 대기",
+        "checked_at": "분석 전"
+      }
+    }
+  ]
 }
