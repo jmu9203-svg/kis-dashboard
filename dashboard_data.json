@@ -66,7 +66,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-02 08:22:54"
+    "checked_at": "2026-12-02 08:34:40"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -76,10 +76,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-02 08:33:04",
-  "market_status": "24/7 시스템 정상 가동 중",
+  "updated_at": "2026-12-02 08:34:40",
+  "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "확인 중",
+  "battery": "84% (⚡ 충전 중, 21.8°C)",
   "budget_limit": 2500000,
   "fund_eval": 2466654,
   "fund_pnl": -33346,
@@ -825,8 +825,8 @@
     {
       "code": "TSLA",
       "name": "테슬라 (TSLA)",
-      "price": 422.75,
-      "change_rate": 2.18,
+      "price": 422.72,
+      "change_rate": 2.17,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국증시·글로벌빅테크",
@@ -863,8 +863,8 @@
     {
       "code": "AMZN",
       "name": "아마존 (AMZN)",
-      "price": 261.9,
-      "change_rate": 1.22,
+      "price": 262.04,
+      "change_rate": 1.28,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국증시·글로벌빅테크",
@@ -939,8 +939,8 @@
     {
       "code": "V",
       "name": "비자 (V)",
-      "price": 427.0,
-      "change_rate": -0.41,
+      "price": 426.9375,
+      "change_rate": -0.42,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국금융·결제",
@@ -977,7 +977,7 @@
     {
       "code": "TLT",
       "name": "iShares 20년+ 미 국채 (TLT)",
-      "price": 79.9368,
+      "price": 79.9375,
       "change_rate": -1.54,
       "marketCountry": "US",
       "currency": "USD",
@@ -1015,8 +1015,8 @@
     {
       "code": "KO",
       "name": "코카콜라 (KO)",
-      "price": 94.198,
-      "change_rate": -1.27,
+      "price": 94.1876,
+      "change_rate": -1.28,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국소비·헬스케어·에너지",
