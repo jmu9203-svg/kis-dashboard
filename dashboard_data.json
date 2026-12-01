@@ -76,10 +76,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-02 08:22:55",
-  "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
+  "updated_at": "2026-12-02 08:33:04",
+  "market_status": "24/7 시스템 정상 가동 중",
   "is_market_open": false,
-  "battery": "84% (⚡ 충전 중, 21.8°C)",
+  "battery": "확인 중",
   "budget_limit": 2500000,
   "fund_eval": 2466654,
   "fund_pnl": -33346,
@@ -459,87 +459,15 @@
       }
     },
     {
-      "code": "006400",
-      "name": "삼성SDI",
-      "price": 474500,
+      "code": "003670",
+      "name": "포스코퓨처엠",
+      "price": 185700,
       "change_rate": 0.0,
       "marketCountry": "KR",
       "currency": "KRW",
-      "sector": "기타·분산섹터",
+      "sector": "철강·에너지·소재",
       "theme_tag": "🏛️ 마스터 수급 주도주",
-      "rsi": 51.3,
-      "is_held": false,
-      "held_qty": 0,
-      "pnl_rate": null,
-      "status_tag": "신규 레이더 감시 🎯",
-      "action_status": "진입 타점 추적 중 📡",
-      "ai_ensemble": {
-        "decision": "관망",
-        "score": 52,
-        "consensus": "2:0 정량 사전필터 관망",
-        "models": [
-          {
-            "provider": "QuantGuard-A",
-            "decision": "관망",
-            "score": 52
-          },
-          {
-            "provider": "QuantGuard-B",
-            "decision": "관망",
-            "score": 52
-          }
-        ],
-        "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 92점 ↔ AI 52점 | 편차 40점 · 보수적 관망)",
-        "checked_at": "2026-12-01 14:30:37"
-      }
-    },
-    {
-      "code": "005380",
-      "name": "현대차",
-      "price": 280000,
-      "change_rate": 0.0,
-      "marketCountry": "KR",
-      "currency": "KRW",
-      "sector": "자동차·모빌리티",
-      "theme_tag": "🏛️ 마스터 수급 주도주",
-      "rsi": 49.7,
-      "is_held": false,
-      "held_qty": 0,
-      "pnl_rate": null,
-      "status_tag": "신규 레이더 감시 🎯",
-      "action_status": "진입 타점 추적 중 📡",
-      "ai_ensemble": {
-        "decision": "관망",
-        "score": 52,
-        "consensus": "2:0 정량 사전필터 관망",
-        "models": [
-          {
-            "provider": "QuantGuard-A",
-            "decision": "관망",
-            "score": 52
-          },
-          {
-            "provider": "QuantGuard-B",
-            "decision": "관망",
-            "score": 52
-          }
-        ],
-        "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 76점 ↔ AI 52점 | 편차 24점 · 보수적 관망)",
-        "checked_at": "2026-12-01 14:30:30"
-      }
-    },
-    {
-      "code": "010170",
-      "name": "대한광통신",
-      "price": 14150,
-      "change_rate": 0.0,
-      "marketCountry": "KR",
-      "currency": "KRW",
-      "sector": "기타·분산섹터",
-      "theme_tag": "🏛️ 마스터 수급 주도주",
-      "rsi": 52.9,
+      "rsi": 58.4,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
@@ -563,7 +491,81 @@
         ],
         "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
         "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 93점 ↔ AI 52점 | 편차 41점 · 보수적 관망)",
-        "checked_at": "2026-12-01 14:30:19"
+        "checked_at": "2026-11-30 14:30:07"
+      }
+    },
+    {
+      "code": "036930",
+      "name": "주성엔지니어링",
+      "price": 163700,
+      "change_rate": 0.0,
+      "marketCountry": "KR",
+      "currency": "KRW",
+      "sector": "기타·분산섹터",
+      "theme_tag": "🏛️ 마스터 수급 주도주",
+      "rsi": 50.4,
+      "is_held": false,
+      "held_qty": 0,
+      "pnl_rate": null,
+      "status_tag": "신규 레이더 감시 🎯",
+      "action_status": "진입 타점 추적 중 📡",
+      "ai_ensemble": {
+        "decision": "관망",
+        "score": 52,
+        "consensus": "2:0 정량 사전필터 관망",
+        "models": [
+          {
+            "provider": "QuantGuard-A",
+            "decision": "관망",
+            "score": 52
+          },
+          {
+            "provider": "QuantGuard-B",
+            "decision": "관망",
+            "score": 52
+          }
+        ],
+        "reason": "진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 84점 ↔ AI 52점 | 편차 32점 · 보수적 관망)",
+        "checked_at": "2026-11-30 14:30:18"
+      }
+    },
+    {
+      "code": "079550",
+      "name": "LIG디펜스앤에어로스페이스",
+      "price": 455000,
+      "change_rate": 0.0,
+      "marketCountry": "KR",
+      "currency": "KRW",
+      "sector": "전력망·중공업·방산",
+      "theme_tag": "🏛️ 마스터 수급 주도주",
+      "rsi": 57.3,
+      "is_held": false,
+      "held_qty": 0,
+      "pnl_rate": null,
+      "status_tag": "신규 레이더 감시 🎯",
+      "action_status": "진입 타점 추적 중 📡",
+      "ai_ensemble": {
+        "decision": "관망",
+        "score": 55,
+        "consensus": "2사 합의",
+        "models": [
+          {
+            "provider": "Google",
+            "model": "Gemini 3.5",
+            "score": 55,
+            "decision": "관망"
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 55,
+            "decision": "관망"
+          }
+        ],
+        "reason": "거시경제 레짐 및 수급·기술적 지표 분석 완료.",
+        "audit_badge": "✅ 5대 팩트 검증 완료",
+        "checked_at": "분석 전"
       }
     },
     {
@@ -823,13 +825,13 @@
     {
       "code": "TSLA",
       "name": "테슬라 (TSLA)",
-      "price": 421.55,
-      "change_rate": 1.89,
+      "price": 422.75,
+      "change_rate": 2.18,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국증시·글로벌빅테크",
       "theme_tag": "🔍 퀀트 발굴(78점) · 자율주행·로보틱스",
-      "rsi": 62.0,
+      "rsi": 62.2,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
@@ -861,17 +863,17 @@
     {
       "code": "AMZN",
       "name": "아마존 (AMZN)",
-      "price": 261.53,
-      "change_rate": 1.08,
+      "price": 261.9,
+      "change_rate": 1.22,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국증시·글로벌빅테크",
-      "theme_tag": "🔍 퀀트 발굴(72점) · 클라우드·AI 커머스",
-      "rsi": 53.2,
+      "theme_tag": "🔍 퀀트 발굴(76점) · 클라우드·AI 커머스",
+      "rsi": 53.4,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(72점) 📊",
+      "status_tag": "🔍 퀀트 발굴(76점) 📊",
       "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
       "ai_ensemble": {
         "decision": "관망",
@@ -897,10 +899,48 @@
       }
     },
     {
+      "code": "PG",
+      "name": "P&G (PG)",
+      "price": 172.5725,
+      "change_rate": -0.22,
+      "marketCountry": "US",
+      "currency": "USD",
+      "sector": "미국소비·헬스케어·에너지",
+      "theme_tag": "🔍 퀀트 발굴(74점) · 글로벌 필수소비재",
+      "rsi": 65.1,
+      "is_held": false,
+      "held_qty": 0,
+      "pnl_rate": null,
+      "status_tag": "🔍 퀀트 발굴(74점) 📊",
+      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
+      "ai_ensemble": {
+        "decision": "관망",
+        "score": 56,
+        "consensus": "2:0 관망 우세",
+        "models": [
+          {
+            "provider": "Google",
+            "model": "Gemini 3.5",
+            "score": 58,
+            "decision": "관망"
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 55,
+            "decision": "관망"
+          }
+        ],
+        "reason": "미국 시장은 약세 조정 국면이며 거래량이 감소하고 음봉이 형성돼 단기 매수 시점이 약합니다. RSI가 62.5로 과매수 구간에 가깝고 외인·기관 수급이 뚜렷하지 않아 보수적으로 관망하는 것이 바람직합니다.",
+        "audit_badge": "✅ 5대 팩트 일치 (정량 62점 ↔ AI 56점 | 편차 6점)",
+        "checked_at": "2026-11-24 23:36:06"
+      }
+    },
+    {
       "code": "V",
       "name": "비자 (V)",
-      "price": 426.9375,
-      "change_rate": -0.42,
+      "price": 427.0,
+      "change_rate": -0.41,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국금융·결제",
@@ -935,91 +975,15 @@
       }
     },
     {
-      "code": "PG",
-      "name": "P&G (PG)",
-      "price": 172.5725,
-      "change_rate": -0.22,
-      "marketCountry": "US",
-      "currency": "USD",
-      "sector": "미국소비·헬스케어·에너지",
-      "theme_tag": "🔍 퀀트 발굴(66점) · 글로벌 필수소비재",
-      "rsi": 65.1,
-      "is_held": false,
-      "held_qty": 0,
-      "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(66점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
-      "ai_ensemble": {
-        "decision": "관망",
-        "score": 56,
-        "consensus": "2:0 관망 우세",
-        "models": [
-          {
-            "provider": "Google",
-            "model": "Gemini 3.5",
-            "score": 58,
-            "decision": "관망"
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
-            "score": 55,
-            "decision": "관망"
-          }
-        ],
-        "reason": "미국 시장은 약세 조정 국면이며 거래량이 감소하고 음봉이 형성돼 단기 매수 시점이 약합니다. RSI가 62.5로 과매수 구간에 가깝고 외인·기관 수급이 뚜렷하지 않아 보수적으로 관망하는 것이 바람직합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 62점 ↔ AI 56점 | 편차 6점)",
-        "checked_at": "2026-11-24 23:36:06"
-      }
-    },
-    {
-      "code": "SGOV",
-      "name": "iShares 0-3M 단기국채",
-      "price": 100.41,
-      "change_rate": 0.02,
-      "marketCountry": "US",
-      "currency": "USD",
-      "sector": "초단기채권·현금성자산",
-      "theme_tag": "🔍 퀀트 발굴(60점) · 연 4.5% 무위험 달러이자",
-      "rsi": 98.3,
-      "is_held": false,
-      "held_qty": 0,
-      "pnl_rate": null,
-      "status_tag": "🔍 퀀트 발굴(60점) 📊",
-      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
-      "ai_ensemble": {
-        "decision": "관망",
-        "score": 52,
-        "consensus": "2:0 관망 우세",
-        "models": [
-          {
-            "provider": "Google",
-            "model": "Gemini 3.5",
-            "score": 50,
-            "decision": "관망"
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 20B",
-            "score": 55,
-            "decision": "관망"
-          }
-        ],
-        "reason": "현재 iShares 0-3M 단기국채(SGOV)는 20일 이동평균선을 상회하고 있으나, 14일 RSI가 97.9로 극단적인 기술적 과열 구간에 위치하여 단기 추격매수 시 조정 위험이 큽니다. 또한 미 증시 약세장 및 보수적 자산 배분 기조를 고려하여 신규 진입을 보류하며, 향후 과열 해소 및 안정적인 눌림목 형성 시 재진입을 검토합니다.",
-        "audit_badge": "✅ 5대 팩트 일치 (정량 47점 ↔ AI 52점 | 편차 5점)",
-        "checked_at": "2026-11-27 05:31:10"
-      }
-    },
-    {
       "code": "TLT",
       "name": "iShares 20년+ 미 국채 (TLT)",
-      "price": 79.9499,
-      "change_rate": -1.52,
+      "price": 79.9368,
+      "change_rate": -1.54,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국국채·방어자산",
       "theme_tag": "🔍 퀀트 발굴(56점) · 금리인하 수혜 장기채",
-      "rsi": 46.5,
+      "rsi": 46.4,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
@@ -1049,15 +1013,53 @@
       }
     },
     {
+      "code": "KO",
+      "name": "코카콜라 (KO)",
+      "price": 94.198,
+      "change_rate": -1.27,
+      "marketCountry": "US",
+      "currency": "USD",
+      "sector": "미국소비·헬스케어·에너지",
+      "theme_tag": "🔍 퀀트 발굴(52점) · 배당왕 필수소비재",
+      "rsi": 46.3,
+      "is_held": false,
+      "held_qty": 0,
+      "pnl_rate": null,
+      "status_tag": "🔍 퀀트 발굴(52점) 📊",
+      "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
+      "ai_ensemble": {
+        "decision": "관망",
+        "score": 58,
+        "consensus": "2:0 관망 우세",
+        "models": [
+          {
+            "provider": "Google",
+            "model": "Gemini 3.5",
+            "score": 60,
+            "decision": "관망"
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 20B",
+            "score": 55,
+            "decision": "관망"
+          }
+        ],
+        "reason": "현재 RSI가 중립 수준이며, 매수 신호가 되는 RSI≤40이나 RSI≥68 조건이 충족되지 않아 과열 위험이 낮지 않다. 또한, KO는 현재 매수 한도와 가용 현금이 충분하지만, 시장이 약세·조정장 상태이므로 보수적으로 관망하는 것이 바람직하다.",
+        "audit_badge": "✅ 5대 팩트 일치 (정량 64점 ↔ AI 58점 | 편차 6점)",
+        "checked_at": "2026-11-27 05:30:19"
+      }
+    },
+    {
       "code": "JEPI",
       "name": "JPMorgan 커버드콜 (JEPI)",
-      "price": 56.76,
-      "change_rate": 0.64,
+      "price": 56.77,
+      "change_rate": 0.65,
       "marketCountry": "US",
       "currency": "USD",
       "sector": "미국배당·가치주ETF",
       "theme_tag": "🔍 퀀트 발굴(52점) · 월배당 방어형 ETF",
-      "rsi": 54.1,
+      "rsi": 54.2,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
@@ -1087,15 +1089,15 @@
       }
     },
     {
-      "code": "WMT",
-      "name": "월마트 (WMT)",
-      "price": 127.78,
-      "change_rate": -1.73,
+      "code": "SCHD",
+      "name": "Schwab 미국 배당 다우",
+      "price": 35.41,
+      "change_rate": -0.08,
       "marketCountry": "US",
       "currency": "USD",
-      "sector": "미국소비·헬스케어·에너지",
-      "theme_tag": "🔍 퀀트 발굴(48점) · 필수소비·방어 1위",
-      "rsi": 54.8,
+      "sector": "미국배당·가치주ETF",
+      "theme_tag": "🔍 퀀트 발굴(48점) · 10년 연속 배당성장",
+      "rsi": 54.0,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
@@ -1103,48 +1105,58 @@
       "action_status": "정규장 안전 관망 (체결 0건) 🛡️",
       "ai_ensemble": {
         "decision": "관망",
-        "score": 66,
-        "consensus": "1:1 의견 분립 (안전 관망 채택)",
+        "score": 50,
+        "consensus": "2:0 관망 우세",
         "models": [
           {
-            "provider": "Groq",
-            "model": "Groq 120B",
-            "score": 78,
-            "decision": "매수"
+            "provider": "Google",
+            "model": "Gemini 3.5",
+            "score": 45,
+            "decision": "관망"
           },
           {
             "provider": "Groq",
-            "model": "Groq Qwen",
+            "model": "Groq 120B",
             "score": 55,
             "decision": "관망"
           }
         ],
-        "reason": "미국 증시가 20일선 하회로 확인된 약세·조정장 레짐이므로 보수적 대응이 필요하며, 당일 거래량이 20일 평균 대비 31% 부족하여 상승 추세의 지속력을 의심해야 합니다. RSI 66.6은 매수 기준(68 미만)에 부합하나, 거래량 부재와 시장 전반의 변동성 확대를 고려할 때 신규 진입보다는 관망하며 추가적인 수급 확인을 기다리는 것이 적절합니다.",
-        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 45점 ↔ AI 66점 | 편차 21점 · 보수적 관망)",
-        "checked_at": "2026-11-24 03:33:55"
+        "reason": "미 증시 패닉 폭락장 속에서 SCHD는 투자의견 하향 등 구조적 악재와 20일 이동평균선을 하회하는 약세 흐름을 보이고 있어 신규 진입을 자제합니다. 향후 시장 변동성이 완화되고 기술적 지표가 안정될 때 재진입을 검토합니다.",
+        "audit_badge": "⚠️ 정량-AI 편차 주의 (정량 21점 ↔ AI 50점 | 편차 29점 · 보수적 관망)",
+        "checked_at": "2026-11-26 01:32:40"
       }
     }
   ],
   "morning_research": {
-    "updated_at": "2026-12-01 08:30:19",
-    "earnings_alert_level": "NORMAL",
-    "kr_macro_summary": "원/달러 환율은 1,327.00원으로 보합세를 보이고 있으며, 코스피는 12월 첫 거래일 외국인 매수세와 5,200선 안착 여부가 핵심 관전 포인트입니다. 국내 주요 감시 종목들은 현재 공식 확정 IR 일정이 등록되지 않았습니다.",
-    "us_bigtech_summary": "향후 7일 내 나스닥 공식 빅테크 실적발표 일정은 없으며, 미 필라델피아 반도체 지수(SOXX)는 +0.54% 소폭 상승 마감했습니다. AI 투자 부담 및 유가 관련 노이즈 속에서 월가는 숨고르기 장세를 이어가고 있습니다.",
+    "updated_at": "2026-12-02 08:30:29",
+    "earnings_alert_level": "CAUTION",
+    "kr_macro_summary": "원/달러 환율은 1,329.00원으로 보합세를 보이는 가운데, 코스피의 5,280선 등락 속 외국인 수급 방향성과 환율 변동성이 국내 증시의 핵심 변수로 작용하고 있습니다. 필라델피아 반도체 지수 하락 여파로 국내 대형 반도체주 및 기술주 진입 시 외인 수급과 공식 실적 모니터링이 필수적입니다.",
+    "us_bigtech_summary": "나스닥 공식 어닝 캘린더에 따르면 다소 소강상태 속에서 2026-12-09 (D-7) 브로드컴(AVGO)의 실적 발표(월가 EPS 예상치 $3.45)가 대기 중이며, 미 필라델피아 반도체 지수(SOXX)는 -0.96% 하락 마감했습니다. AI 투자 부담과 거시경제 변동성으로 인해 기술주 전반의 신중한 접근이 요구됩니다.",
     "fx_soxx_info": {
-      "usd_krw": "1,327.00",
+      "usd_krw": "1,329.00",
       "usd_krw_change": "0.00",
       "usd_krw_rate": "0.00",
-      "soxx_price": "$138.65",
-      "soxx_pct": "+0.54%",
-      "summary": "원/달러 환율: 1,327.00원 (전일대비 0.00원 / 0.00%) | 미 필라델피아 반도체(SOXX): $138.65 (+0.54%)"
+      "soxx_price": "$143.4692",
+      "soxx_pct": "-0.96%",
+      "summary": "원/달러 환율: 1,329.00원 (전일대비 0.00원 / 0.00%) | 미 필라델피아 반도체(SOXX): $143.4692 (-0.96%)"
     },
-    "us_official_calendar": [],
+    "us_official_calendar": [
+      {
+        "date": "2026-12-09",
+        "dday": 7,
+        "symbol": "AVGO",
+        "kr_name": "브로드컴",
+        "time_desc": "미 장마감 후(한국시간 익일 새벽 05:00경)",
+        "eps_forecast": "$3.45",
+        "quarter": "Oct/2026"
+      }
+    ],
     "stock_notes": {
       "005930": {
         "name": "삼성전자",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "임원 주식 소유 변동 공시가 접수되었으며, 장중 외국인 수급과 반도체 섹터 흐름을 연동하여 보수적으로 대응할 것",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료) 상태",
+        "memo": "최근 임원 지분 변동 및 100조 원대 영업이익 기대감이 상존하나, 미 반도체지수 약세 연동 여부를 확인하며 추격 매수를 자제하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -1153,8 +1165,8 @@
       "000660": {
         "name": "SK하이닉스",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "풍문 또는 보도에 대한 해명 공시(미확정)가 있으므로 노이즈에 유의하며 메모리 반도체 현물가 추이를 주시할 것",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(조회공시 답변 부인 공시 발생)",
+        "memo": "HBM 모멘텀과 메모리 가격 상향 리포트가 유효하나 최근 풍문 관련 조회공시 등 노이즈가 있으므로 수급 안정화 후 진입하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -1164,23 +1176,19 @@
         "name": "현대차",
         "earnings_imminent": false,
         "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "대량보유 상황보고 완료 상태로, 본업 중심의 펀더멘털과 로보틱스 모멘텀의 단기 수급 유입 여부를 체크할 것",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "486,250"
+        "memo": "관계사인 기아의 3분기 실망감 및 연간 감익 우려가 반영될 수 있으므로 자동차 섹터 전반의 수급을 보며 보수적으로 대응하세요."
       },
       "105560": {
         "name": "KB금융",
         "earnings_imminent": false,
         "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "공식 IR 일정 미등록 상태로, 코스피 대형주 전반의 외국인 패시브 수급 방향성에 맞춰 탄력적으로 대응할 것"
+        "memo": "금리 환경과 환율 변동성에 따른 방어주 매력도를 체크하되, 시장 전반의 변동성 확대 시 분할 관점으로 접근하세요."
       },
       "035420": {
         "name": "NAVER",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "임원진 주식 소유 변동 공시가 완료되었으며 AI 신사업 관련 모멘텀과 기관 수급 밀집도를 확인 후 진입할 것",
+        "earnings_status": "📅 2026-12-01 기업설명회(IR) 안내공시 등록 완료",
+        "memo": "AI 관련 위협과 기회 공존 국면으로, IR 이후 기관 및 외국인 수급 유입 여부를 확인한 뒤 매매를 집행하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -1190,7 +1198,7 @@
         "name": "HD현대일렉트릭",
         "earnings_imminent": false,
         "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "환율 변동성 및 데이터센터 관련 전력기기 업황을 반영하여 분할 매수 관점으로 접근할 것",
+        "memo": "데이터센터 및 전력기기 패키지 공급 효과가 지속 부각되고 있으나, 지수 조정 시 눌림목 중심의 분할 매수를 고려하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -1199,8 +1207,8 @@
       "091160": {
         "name": "KODEX 반도체",
         "earnings_imminent": false,
-        "earnings_status": "미 필라델피아 반도체 지수(+0.54%) 연동",
-        "memo": "미국 반도체 지수 반등세와 국내 메모리 대형주의 장중 수급 연동성을 체크하며 추격 매수를 자제할 것",
+        "earnings_status": "🇺🇸 미 필라델피아 반도체지수(-0.96%) 및 12/9 브로드컴 실적 대기 연동",
+        "memo": "미국 반도체 지수 하락세와 브로드컴 실적 대기 기간이 겹치므로 기술적 반등 시그널과 외인 매수세를 확인 후 비중을 조절하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null
@@ -1247,18 +1255,26 @@
         "ir_date": null,
         "ir_dday": null
       },
-      "006400": {
-        "name": "삼성SDI",
+      "003670": {
+        "name": "포스코퓨처엠",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
-        "consensus_target_price": "767,136"
+        "consensus_target_price": "225,150"
       },
-      "010170": {
-        "name": "대한광통신",
+      "036930": {
+        "name": "주성엔지니어링",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "145,000"
+      },
+      "079550": {
+        "name": "LIG디펜스앤에어로스페이스",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "665,714"
       },
       "035720": {
         "name": "카카오",
@@ -1279,7 +1295,7 @@
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
-        "consensus_target_price": "155,583"
+        "consensus_target_price": "154,750"
       },
       "005490": {
         "name": "POSCO홀딩스",
