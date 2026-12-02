@@ -419,16 +419,38 @@
         `;
       }
       if (!models || models.length === 0) return '';
+      const isExtractor = Boolean(
+        decisionEngine === 'QUANT_DECIDES'
+        || models.some(m => m && (m.catalyst_score !== undefined || m.fatal_risk !== undefined || m.decision === '통과' || m.decision === '악재거부'))
+      );
       const chipsHtml = models.map(m => {
-        let mColor = '#e3b341';
-        const dec = m.decision || '';
-        if (dec.includes('매수') || dec.includes('추매')) mColor = '#3fb950';
-        else if (dec.includes('매도') || dec.includes('거부')) mColor = '#f85149';
-
         let icon = '🏛️';
         if (String(m.provider || '').startsWith('QuantGuard')) icon = '🧮';
         else if (m.provider === 'Groq') icon = '⚡';
         else if (m.provider === 'Meta') icon = '🌐';
+
+        if (isExtractor) {
+          const isVeto = Boolean(m.fatal_risk || String(m.decision || '').includes('거부'));
+          const catRaw = (m.catalyst_score !== undefined && m.catalyst_score !== null)
+            ? Number(m.catalyst_score)
+            : (typeof m.score === 'number' ? Math.max(-5, Math.min(5, Math.round((m.score - 75) / 3))) : 0);
+          const catVal = Number.isFinite(catRaw) ? catRaw : 0;
+          const mColor = isVeto ? '#f85149' : (catVal > 0 ? '#3fb950' : (catVal < 0 ? '#fbbf24' : '#94a3b8'));
+          const rightHtml = isVeto
+            ? '🚨 악재거부'
+            : `촉매 ${catVal > 0 ? '+' : ''}${catVal}점 <span style="font-size: 10px; font-weight: 600;">· 통과</span>`;
+          return `
+            <div style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; padding: 4px 8px; font-size: 11px; display: flex; justify-content: space-between; align-items: center;">
+              <span style="color: #c9d1d9;">${icon} ${escapeHtml(m.provider)}</span>
+              <span style="color: ${mColor}; font-weight: 700;">${rightHtml}</span>
+            </div>
+          `;
+        }
+
+        let mColor = '#e3b341';
+        const dec = m.decision || '';
+        if (dec.includes('매수') || dec.includes('추매')) mColor = '#3fb950';
+        else if (dec.includes('매도') || dec.includes('거부')) mColor = '#f85149';
 
         const scText = (m.score === null || m.score === undefined || m.score === '-') ? '-' : `${m.score}점`;
 
@@ -440,7 +462,7 @@
         `;
       }).join('');
 
-      const headerTitle = (decisionEngine === 'QUANT_DECIDES')
+      const headerTitle = isExtractor
         ? '🤖 2사 AI 악재거부권·촉매 검증'
         : '🤖 초고속 2사 듀얼 AI 앙상블';
 
