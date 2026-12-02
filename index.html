@@ -248,41 +248,46 @@
     </div>
   </div>
 
-  <!-- Portfolio Health & Strategy Summary (Integrated Compact Card) -->
-  <div class="strategy-card" id="portfolioHealthCard" style="border-left: 3px solid #10b981;">
-    <div class="strategy-header">
+  <!-- Portfolio Health & Strategy Summary (Collapsed by Default, Click to Expand) -->
+  <div class="strategy-card" id="portfolioHealthCard" style="border-left: 3px solid #10b981; padding: 11px 14px;">
+    <div class="strategy-header" id="portfolioHealthHeader" onclick="togglePortfolioHealth()" role="button" tabindex="0" aria-expanded="false" aria-controls="portfolioHealthBody" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();togglePortfolioHealth();}" style="margin-bottom: 0; cursor: pointer; user-select: none;" title="클릭하여 포트폴리오 밸런스 및 운용 지침 펼치기/접기">
       <span class="strategy-title">🎯 포트폴리오 밸런스 &amp; 운용 지침</span>
-      <span id="healthGradeBadge" style="font-size: 11px; font-weight: 700; background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.3); padding: 2px 7px; border-radius: 6px;">정상 (우수)</span>
-    </div>
-    
-    <div id="healthDiagnoses" style="font-size: 12px; color: #93c5fd; line-height: 1.5; margin-bottom: 8px;">
-      Quant-Decides 퀀트 최종 판정 + 2사 AI 악재 거부권(Veto)·촉매(±5점) + 08:30 하이브리드 로테이션 가동 중
-    </div>
-
-    <div class="strategy-grid" id="cashMasterPlanCard">
-      <div class="strategy-col">
-        <div class="strategy-col-header">
-          <span class="strategy-col-title" id="mpKrwTitle">국내 원화 운용</span>
-          <span class="strategy-col-verdict" id="mpKrwVerdict">10:00~14:30 · 15분 스나이퍼</span>
-        </div>
-        <div class="strategy-col-desc" id="mpKrwDetail">
-          KR 18종 10일 신고가 돌파 + MA20 추세청산 (종목당 50만 / 불타기 75만 · 유휴현금 459580 자동 파킹)
-        </div>
-      </div>
-      <div class="strategy-col">
-        <div class="strategy-col-header">
-          <span class="strategy-col-title" id="mpUsdTitle" style="color: #34d399;">해외 익스포저 운용</span>
-          <span class="strategy-col-verdict" id="mpUsdVerdict" style="color: #34d399;">국내상장 미국 ETF 4종</span>
-        </div>
-        <div class="strategy-col-desc" id="mpUsdDetail">
-          한투 계좌는 국내 18종 추세돌파에 집중하며 미국 직투는 비활성(토스 계좌 독립 운용)
-        </div>
-      </div>
+      <span style="display: inline-flex; align-items: center; gap: 6px;">
+        <span id="healthGradeBadge" style="font-size: 11px; font-weight: 700; background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.3); padding: 2px 7px; border-radius: 6px;">정상 (우수)</span>
+        <span id="healthToggleArrow" style="font-size: 11px; color: var(--text-sub); margin-left: 2px;">▾</span>
+      </span>
     </div>
 
-    <div class="strategy-footer">
-      <span id="healthPrescription">KR 18종(고정 + 순환감시) 10일 돌파 · MA20 이탈 청산 가동</span>
-      <span>🛡️ 마찰비용 제어 가드레일 가동</span>
+    <div id="portfolioHealthBody" style="display: none; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); animation: slideDown 0.2s ease;">
+      <div id="healthDiagnoses" style="font-size: 12px; color: #93c5fd; line-height: 1.5; margin-bottom: 8px;">
+        Quant-Decides 퀀트 최종 판정 + 2사 AI 악재 거부권(Veto)·촉매(±5점) + 08:30 하이브리드 로테이션 가동 중
+      </div>
+
+      <div class="strategy-grid" id="cashMasterPlanCard">
+        <div class="strategy-col">
+          <div class="strategy-col-header">
+            <span class="strategy-col-title" id="mpKrwTitle">국내 원화 운용</span>
+            <span class="strategy-col-verdict" id="mpKrwVerdict">10:00~14:30 · 15분 스나이퍼</span>
+          </div>
+          <div class="strategy-col-desc" id="mpKrwDetail">
+            KR 18종 10일 신고가 돌파 + MA20 추세청산 (종목당 50만 / 불타기 75만 · 유휴현금 459580 자동 파킹)
+          </div>
+        </div>
+        <div class="strategy-col">
+          <div class="strategy-col-header">
+            <span class="strategy-col-title" id="mpUsdTitle" style="color: #34d399;">해외 익스포저 운용</span>
+            <span class="strategy-col-verdict" id="mpUsdVerdict" style="color: #34d399;">국내상장 미국 ETF 4종</span>
+          </div>
+          <div class="strategy-col-desc" id="mpUsdDetail">
+            한투 계좌는 국내 18종 추세돌파에 집중하며 미국 직투는 비활성(토스 계좌 독립 운용)
+          </div>
+        </div>
+      </div>
+
+      <div class="strategy-footer">
+        <span id="healthPrescription">KR 18종(고정 + 순환감시) 10일 돌파 · MA20 이탈 청산 가동</span>
+        <span>🛡️ 마찰비용 제어 가드레일 가동</span>
+      </div>
     </div>
   </div>
 
@@ -495,6 +500,17 @@
       const isHidden = (wb.style.display === 'none' || getComputedStyle(wb).display === 'none');
       wb.style.display = isHidden ? 'flex' : 'none';
       if (arrow) arrow.textContent = isHidden ? '▴' : '▾';
+    }
+
+    function togglePortfolioHealth() {
+      const body = document.getElementById('portfolioHealthBody');
+      const arrow = document.getElementById('healthToggleArrow');
+      const header = document.getElementById('portfolioHealthHeader');
+      if (!body) return;
+      const isHidden = (body.style.display === 'none' || getComputedStyle(body).display === 'none');
+      body.style.display = isHidden ? 'block' : 'none';
+      if (arrow) arrow.textContent = isHidden ? '▴' : '▾';
+      if (header) header.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
     }
 
     function updateMarketSessionDisplay(calendarData) {
