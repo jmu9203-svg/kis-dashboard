@@ -404,9 +404,21 @@
         .replace(/'/g, '&#39;');
     }
 
-    function renderModelChips(models, consensus, decisionEngine) {
+    function renderModelChips(models, consensus, decisionEngine, fastReject, fastRejectDetail) {
+      const isQuantGuardOnly = Array.isArray(models) && models.length > 0 && models.every(m => String(m.provider || '').startsWith('QuantGuard'));
+      const isFr = Boolean(fastReject || isQuantGuardOnly || String(consensus || '').includes('정량 사전필터'));
+      if (isFr) {
+        const detailPill = fastRejectDetail
+          ? `<span style="font-size: 10.5px; color: #fbbf24; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.35); padding: 2px 7px; border-radius: 5px; font-weight: 700;">차단: ${escapeHtml(fastRejectDetail)}</span>`
+          : '';
+        return `
+          <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.25); border-radius: 8px; padding: 7px 10px; margin: 8px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;">
+            <span style="font-size: 11px; font-weight: 700; color: #fcd34d;">⚡ 정량 사전필터 즉시 관망 · AI 호출 생략 (쿼터 절감)</span>
+            ${detailPill}
+          </div>
+        `;
+      }
       if (!models || models.length === 0) return '';
-      const isQuantGuardOnly = models.every(m => String(m.provider || '').startsWith('QuantGuard'));
       const chipsHtml = models.map(m => {
         let mColor = '#e3b341';
         const dec = m.decision || '';
@@ -428,9 +440,9 @@
         `;
       }).join('');
 
-      const headerTitle = isQuantGuardOnly
-        ? '🧮 정량 사전필터 (AI 쿼터 절감)'
-        : (decisionEngine === 'QUANT_DECIDES' ? '🤖 2사 AI 악재거부권·촉매 검증' : '🤖 초고속 2사 듀얼 AI 앙상블');
+      const headerTitle = (decisionEngine === 'QUANT_DECIDES')
+        ? '🤖 2사 AI 악재거부권·촉매 검증'
+        : '🤖 초고속 2사 듀얼 AI 앙상블';
 
       return `
         <div style="background: rgba(139, 92, 246, 0.08); border: 1px solid rgba(139, 92, 246, 0.25); border-radius: 8px; padding: 8px 10px; margin: 8px 0;">
@@ -853,9 +865,11 @@
           const aiReason = ens.reason || '5대 핵심 팩트 및 레짐 분석 완료.';
           const auditBadge = ens.audit_badge || '✅ 5대 팩트 검증 통과';
           const isQuantGuard = Array.isArray(ens.models) && ens.models.length > 0 && ens.models.every(m => String(m.provider || '').startsWith('QuantGuard'));
+          const isFastReject = Boolean(ens.fast_reject || isQuantGuard || String(consensus || '').includes('정량 사전필터'));
           const isQuantDecides = (ens.decision_engine === 'QUANT_DECIDES');
-          const scoreBadgeLabel = isQuantGuard
-            ? `🧮 정량 사전필터: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`
+          const frScoreDisp = (ens.quant_score !== undefined && ens.quant_score !== null) ? ens.quant_score : ensScore;
+          const scoreBadgeLabel = isFastReject
+            ? `⚡ 사전필터 관망 (정량 ${escapeHtml(frScoreDisp)}점 · AI 미호출)`
             : (isQuantDecides
               ? `🧮 퀀트 최종판정: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`
               : `✨ AI 앙상블 종합: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`);
@@ -898,7 +912,7 @@
                 <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 분석: ${escapeHtml(ens.checked_at || d.updated_at || '실시간')}</span>
               </div>
 
-              ${renderModelChips(ens.models, consensus, ens.decision_engine)}
+              ${renderModelChips(ens.models, consensus, ens.decision_engine, isFastReject, ens.fast_reject_detail)}
 
               <div style="display: flex; justify-content: space-between; align-items: center; font-size: 11px; margin-top: 4px; padding: 5px 10px; background: rgba(63, 185, 80, 0.08); border-radius: 6px; border: 1px solid rgba(63, 185, 80, 0.3);">
                 <span style="color: #3fb950; font-weight: 600;">${escapeHtml(auditBadge)}</span>
