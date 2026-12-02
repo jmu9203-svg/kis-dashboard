@@ -69,7 +69,7 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 18.34,
+      "vix": 18.36,
       "idx_change": 0.0
     },
     "us": {
@@ -83,8 +83,8 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 18.34,
-      "idx_change": -0.1
+      "vix": 18.36,
+      "idx_change": -0.14
     }
   },
   "realized_pnl": {
@@ -96,7 +96,7 @@
     "total_krw": -30199,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-03 06:14:33"
+    "updated_at": "2026-12-03 06:26:06"
   },
   "realized_pnl_krw": -30199,
   "watchdog": {
@@ -108,7 +108,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-03 06:14:09"
+    "checked_at": "2026-12-03 06:25:42"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -118,7 +118,7 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-03 06:14:09",
+  "updated_at": "2026-12-03 06:25:42",
   "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "85% (⚡ 충전 중, 22.9°C)",
@@ -173,6 +173,23 @@
         "reason": "실시간 AI 앙상블 분석 대기 중 (정기 브리핑 또는 /report 시 산출)",
         "audit_badge": "⏳ 분석 대기",
         "checked_at": "분석 전"
+      },
+      "quant_factors": {
+        "ma20": null,
+        "above_ma20": null,
+        "ma20_gap_pct": null,
+        "ma60": null,
+        "ma20_above_ma60": null,
+        "atr_pct": null,
+        "hard_stop_pct": -4.0,
+        "target_tp_pct": 5.0,
+        "vol_ratio_pct": null,
+        "rsi": 100.0,
+        "flow_short": "외 -27 · 기 -1.1만",
+        "quant_score": null,
+        "ai_catalyst_score": null,
+        "ai_fatal_risk": false,
+        "is_parking": true
       }
     }
   ],
