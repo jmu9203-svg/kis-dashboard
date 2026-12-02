@@ -1,6 +1,6 @@
 {
   "d2_cash": 1190032,
-  "actual_tot_eval": 2466751,
+  "actual_tot_eval": 2466754,
   "usable_cash": 1190032,
   "net_krw_cash": 1190032,
   "usd_cash": 153.58,
@@ -11,11 +11,12 @@
       "name": "KODEX CD금리액티브(합성)",
       "qty": 1,
       "avg_price": 1073072,
-      "cur_price": 1073272,
+      "cur_price": 1073275,
       "pnl_rate": 0.01,
-      "eval_amt": 1073272,
+      "eval_amt": 1073275,
       "marketCountry": "KR",
       "currency": "KRW",
+      "is_parking_etf": true,
       "rsi": 100.0,
       "investor_summary": "외국인 +159주(3일연속매수🔥), 기관 +5,019주(4일연속매수🔥) | [5일누적 합계: 외인 +380주, 기관 +29,135주]",
       "ai_ensemble": {
