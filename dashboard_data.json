@@ -13,7 +13,7 @@
     "grade": "매우 우수",
     "diagnoses": [
       "실전 자산 2,466,754원 (국내 활성 0종목 · 파킹 ETF 1종 / 해외 0종목 | 평가 비중 43.5% · 가용 현금 56.5%)",
-      "최종 매수 결정권 퀀트 이관(Quant-Decides) + 2사 AI 뉴스/DART 치명적 악재 거부권·촉매(±5점) + 08:30 하이브리드 로테이션 가동"
+      "신규매수·추매·익절·손절 전 구간 퀀트 최종판단(Quant-Decides) + 2사 AI 뉴스/DART 치명적 악재 거부권·촉매(±5점) + 08:30 하이브리드 로테이션 가동"
     ],
     "prescriptions": [
       "KR 18종(보유 0 · 고정 9 · 로테이션 0 · 순환감시 9) 10일 신고가 돌파 · MA20 추세청산 · 15분 스나이퍼 감시"
@@ -83,10 +83,22 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 18.89,
-      "idx_change": -0.04
+      "vix": 18.63,
+      "idx_change": -0.06
     }
   },
+  "realized_pnl": {
+    "ok": false,
+    "source": "estimated_nav_diff",
+    "kr_krw": -33449,
+    "us_krw": 0,
+    "offset_krw": 0,
+    "total_krw": -33449,
+    "start_year": 2024,
+    "period_label": "시드 대비 추정치",
+    "updated_at": "2026-12-03 01:28:57"
+  },
+  "realized_pnl_krw": -33449,
   "watchdog": {
     "status": "WARNING",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
@@ -96,7 +108,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 1,
     "api_status": "한투 API: 🔴 점검필요 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-03 01:21:48"
+    "checked_at": "2026-12-03 01:28:57"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -106,7 +118,7 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-03 01:21:48",
+  "updated_at": "2026-12-03 01:28:57",
   "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "85% (⚡ 충전 중, 22.9°C)",
@@ -849,6 +861,8 @@
   },
   "strategy_summary": {
     "quant_decides_buy": true,
+    "quant_decides_exit": true,
+    "quant_decides_pyramid": true,
     "us_auto_trade": false,
     "breakout_lookback_days": 10,
     "trend_exit_ma_period": 20,
