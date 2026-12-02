@@ -40,6 +40,23 @@
         "reason": "실시간 AI 앙상블 분석 대기 중 (정기 브리핑 또는 /report 시 산출)",
         "audit_badge": "⏳ 분석 대기",
         "checked_at": "분석 전"
+      },
+      "quant_factors": {
+        "ma20": null,
+        "above_ma20": null,
+        "ma20_gap_pct": null,
+        "ma60": null,
+        "ma20_above_ma60": null,
+        "atr_pct": null,
+        "hard_stop_pct": -4.0,
+        "target_tp_pct": 5.0,
+        "vol_ratio_pct": null,
+        "rsi": 100.0,
+        "flow_short": "외 -27 · 기 -1.1만",
+        "quant_score": null,
+        "ai_catalyst_score": null,
+        "ai_fatal_risk": false,
+        "is_parking": true
       }
     }
   ]
