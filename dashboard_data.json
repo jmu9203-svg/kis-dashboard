@@ -57,6 +57,36 @@
       "close_time": "06:00"
     }
   },
+  "market_regime": {
+    "kr": {
+      "market": "KR",
+      "regime": "DATA_UNAVAILABLE",
+      "buy_allowed": false,
+      "short_label": "⏳ 지표 조회중",
+      "base_threshold": 75,
+      "threshold_bonus": 99,
+      "effective_threshold": null,
+      "cutoff_text": "매수 보류",
+      "macro_stress_bonus": 0,
+      "macro_stress_tags": [],
+      "vix": null,
+      "idx_change": 0.0
+    },
+    "us": {
+      "market": "US",
+      "regime": "BULL_NORMAL",
+      "buy_allowed": true,
+      "short_label": "☀️ 강세·정상장",
+      "base_threshold": 75,
+      "threshold_bonus": 0,
+      "effective_threshold": 75,
+      "cutoff_text": "75점",
+      "macro_stress_bonus": 0,
+      "macro_stress_tags": [],
+      "vix": 19.23,
+      "idx_change": -0.1
+    }
+  },
   "watchdog": {
     "status": "WARNING",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
@@ -66,7 +96,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 1,
     "api_status": "한투 API: 🔴 점검필요 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-03 00:51:50"
+    "checked_at": "2026-12-03 00:53:21"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -76,7 +106,7 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-03 00:51:50",
+  "updated_at": "2026-12-03 00:53:21",
   "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "85% (⚡ 충전 중, 22.9°C)",
