@@ -6,13 +6,13 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>한투 실전 AI 자율 운용 대시보드</title>
+  <title>한투 단기투자 운용 대시보드</title>
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="한투 실전 AI">
+  <meta name="apple-mobile-web-app-title" content="한투 단기운용">
   <meta name="theme-color" content="#0d1117">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <style>
@@ -85,6 +85,10 @@
     .pnl-row { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; flex-wrap: wrap; }
     .profit-text { color: var(--profit); }
     .loss-text { color: var(--loss); }
+    .realized-pnl-box { background: rgba(11, 15, 23, 0.55); border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; padding: 10px 12px; margin-top: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .realized-pnl-label { font-size: 12px; font-weight: 700; color: var(--text-main); }
+    .realized-pnl-sub { font-size: 11px; color: var(--text-sub); margin-top: 2px; }
+    .realized-pnl-val { font-size: 14.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
 
     .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--card-border); }
     .stat-item { font-size: 13px; }
@@ -164,16 +168,16 @@
 <body>
   <!-- Top Family Navigation (Unified 4 Sites) -->
   <div class="nav-tabs">
-    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item active">💼 한투 운용</a>
-    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item">💙 토스 운용</a>
+    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item active">💼 한투 단기</a>
+    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item">💙 토스 중장기</a>
     <a href="https://jmu9203-svg.github.io/dividend-calendar/" class="nav-tab-item">📅 배당 관리</a>
     <a href="https://jmu9203-svg.github.io/system-architecture/" class="nav-tab-item">🧠 전략 백서</a>
   </div>
 
   <div class="header">
     <div class="title-group">
-      <h1>한투 실전 운용 <span class="kis-tag">AI QUANT</span></h1>
-      <p>한국투자증권 공식 계좌(10154692) · 24시간 퀀트 자율 운용</p>
+      <h1>한투 단기투자 운용 <span class="kis-tag">퀀트 자율</span></h1>
+      <p>한국투자증권(10154692) · 국내 18종 추세돌파 단기 스윙 퀀트 자율 운용</p>
     </div>
     <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
       <div class="status-badge" style="background: var(--pill-bg); border: 1px solid var(--card-border); color: var(--text-main);">
@@ -220,13 +224,20 @@
   <!-- Summary Card -->
   <div class="summary-card">
     <div class="summary-title">
-      <span>총 운용 자산 (NAV)</span>
+      <span>총 평가금 (보유 주식)</span>
       <span id="accountNoTag" class="account-chip">계좌 10154692-01</span>
     </div>
-    <div class="total-eval" id="totalEval">2,500,000원</div>
+    <div class="total-eval" id="totalEval">0원</div>
     <div class="pnl-row" id="pnlRow">
-      <span id="pnlAmt">+0원</span>
-      <span id="pnlPct">(+0.00%)</span>
+      <span id="pnlAmt">평가손익 0원</span>
+      <span id="pnlPct">(0.00% | 현재 보유)</span>
+    </div>
+    <div class="realized-pnl-box" id="realizedPnlBox">
+      <div>
+        <div class="realized-pnl-label">💰 누적 실현수익 (확정)</div>
+        <div class="realized-pnl-sub" id="realizedPnlSub">한투 기간별 실현손익 조회 중...</div>
+      </div>
+      <div class="realized-pnl-val" id="realizedPnlAmt">0원</div>
     </div>
     <div class="stat-grid">
       <div class="stat-item">
@@ -260,7 +271,7 @@
 
     <div id="portfolioHealthBody" style="display: none; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); animation: slideDown 0.2s ease;">
       <div id="healthDiagnoses" style="font-size: 12px; color: #93c5fd; line-height: 1.5; margin-bottom: 8px;">
-        Quant-Decides 퀀트 최종 판정 + 2사 AI 악재 거부권(Veto)·촉매(±5점) + 08:30 하이브리드 로테이션 가동 중
+        신규매수·추매·익절·손절 전 구간 Quant-Decides(퀀트 최종판단) + 2사 AI 악재거부권·촉매(±5점) + 08:30 하이브리드 로테이션 가동 중
       </div>
 
       <div class="strategy-grid" id="cashMasterPlanCard">
@@ -680,6 +691,48 @@
       }
     }
 
+    function renderRealizedPnl(d, fundPnl, stockPnl) {
+      const amtEl = document.getElementById('realizedPnlAmt');
+      const subEl = document.getElementById('realizedPnlSub');
+      if (!amtEl || !subEl) return;
+
+      const fmtKrw = (v) => {
+        const n = Math.round(Number(v || 0));
+        return (n > 0 ? '+' : '') + n.toLocaleString() + '원';
+      };
+
+      const rp = d.realized_pnl;
+      const hasObj = rp && typeof rp === 'object';
+      const totalKrw = hasObj
+        ? Math.round(Number(rp.total_krw ?? d.realized_pnl_krw ?? 0))
+        : Math.round(Number(d.realized_pnl_krw ?? (fundPnl - stockPnl)));
+
+      amtEl.textContent = fmtKrw(totalKrw);
+      if (totalKrw > 0) {
+        amtEl.className = 'realized-pnl-val profit-text';
+        amtEl.style.color = '';
+      } else if (totalKrw < 0) {
+        amtEl.className = 'realized-pnl-val loss-text';
+        amtEl.style.color = '';
+      } else {
+        amtEl.className = 'realized-pnl-val';
+        amtEl.style.color = 'var(--text-sub)';
+      }
+
+      const src = hasObj ? String(rp.source || '') : '';
+      if (src === 'kis_api' || src === 'kis_api_cached') {
+        const kr = Math.round(Number(rp.kr_krw || 0));
+        const us = Math.round(Number(rp.us_krw || 0));
+        const label = String(rp.period_label || '한투 공식 집계');
+        const parts = [`국내 ${fmtKrw(kr)}`];
+        if (us !== 0) parts.push(`해외 ${fmtKrw(us)}`);
+        parts.push(label);
+        subEl.textContent = parts.join(' · ');
+      } else {
+        subEl.textContent = '시드 대비 추정치 (한투 기간손익 API 연동 대기)';
+      }
+    }
+
     function renderData(d) {
       document.getElementById('accountNoTag').textContent = '계좌: ' + (d.account_no || '10154692-01');
       if (d.battery) {
@@ -714,9 +767,7 @@
         }
       }
 
-      const fundEval = d.fund_eval !== undefined ? d.fund_eval : 2500000;
       const fundPnl = d.fund_pnl || 0;
-      const fundPnlPct = d.fund_pnl_pct || 0;
       const krwStockEval = d.mkt_val_krw !== undefined ? d.mkt_val_krw : (d.stock_eval || 0);
       const krwStockPchs = d.tot_pchs_krw !== undefined ? d.tot_pchs_krw : (d.stock_pchs || 0);
       const usdStockEval = d.mkt_val_usd || 0;
@@ -725,12 +776,28 @@
       const usdCashVal = Number(d.usd_cash || 0);
       const fxRate = Number(d.fx_rate) > 500 ? Number(d.fx_rate) : 1350;
 
-      document.getElementById('totalEval').textContent = (fundEval || 0).toLocaleString() + '원';
-      const isProfit = fundPnl >= 0;
+      const stockEvalTotal = d.stock_eval !== undefined ? Number(d.stock_eval) : (krwStockEval + Math.round(usdStockEval * fxRate));
+      const stockPchsTotal = d.stock_pchs !== undefined ? Number(d.stock_pchs) : (krwStockPchs + Math.round(usdStockPchs * fxRate));
+      const stockPnl = d.stock_pnl !== undefined ? Number(d.stock_pnl) : ((krwStockEval - krwStockPchs) + Math.round((usdStockEval - usdStockPchs) * fxRate));
+      const stockPnlPct = d.stock_pnl_pct !== undefined ? Number(d.stock_pnl_pct) : (stockPchsTotal > 0 ? (stockPnl / stockPchsTotal * 100) : 0);
+
+      document.getElementById('totalEval').textContent = usdStockEval > 0
+        ? (krwStockEval.toLocaleString() + '원 + $' + usdStockEval.toFixed(2))
+        : (Math.round(stockEvalTotal || 0).toLocaleString() + '원');
       const pnlEl = document.getElementById('pnlRow');
-      pnlEl.className = 'pnl-row ' + (isProfit ? 'profit-text' : 'loss-text');
-      document.getElementById('pnlAmt').textContent = (isProfit ? '+' : '') + fundPnl.toLocaleString() + '원';
-      document.getElementById('pnlPct').textContent = '(' + (isProfit ? '+' : '') + fundPnlPct.toFixed(2) + '% | 실시간 잔고 연동)';
+      if (stockPchsTotal > 0) {
+        const isEvalProfit = stockPnl >= 0;
+        pnlEl.className = 'pnl-row ' + (isEvalProfit ? 'profit-text' : 'loss-text');
+        pnlEl.style.color = '';
+        document.getElementById('pnlAmt').textContent = '평가손익 ' + (isEvalProfit ? '+' : '') + Math.round(stockPnl).toLocaleString() + '원';
+        document.getElementById('pnlPct').textContent = '(' + (stockPnlPct >= 0 ? '+' : '') + stockPnlPct.toFixed(2) + '% | 현재 보유)';
+      } else {
+        pnlEl.className = 'pnl-row';
+        pnlEl.style.color = 'var(--text-sub)';
+        document.getElementById('pnlAmt').textContent = '평가손익 0원';
+        document.getElementById('pnlPct').textContent = '(0.00% | 보유 종목 없음)';
+      }
+      renderRealizedPnl(d, fundPnl, stockPnl);
 
       document.getElementById('krwStockInfo').textContent = krwStockEval.toLocaleString() + '원 (' + krwStockPchs.toLocaleString() + '원)';
       document.getElementById('usdStockInfo').textContent = '$' + usdStockEval.toFixed(2) + ' ($' + usdStockPchs.toFixed(2) + ')';
@@ -1070,10 +1137,21 @@
         const ensDec = ens.decision || '홀딩';
         const ensScore = ens.score !== undefined ? ens.score : 60;
         const consensus = ens.consensus || '2사 합의';
+        const isQuantHold = (ens.decision_engine === 'QUANT_DECIDES');
 
         let badgeClass = 'badge-hold';
-        if (ensDec.includes('매수')) badgeClass = 'badge-buy';
+        if (ensDec.includes('매수') || ensDec.includes('추매')) badgeClass = 'badge-buy';
         else if (ensDec.includes('매도')) badgeClass = 'badge-sell';
+
+        const decisionBadgeText = isParkingH
+          ? '💵 현금파킹 ETF · 매수 시 자동 언파킹'
+          : (isQuantHold
+            ? `⚡ 퀀트 최종판정: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`
+            : `🤖 AI 실시간 판단: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`);
+        const tipTitleText = isParkingH
+          ? '💡 유휴현금 자동 파킹 운용 지침'
+          : (isQuantHold ? '💡 퀀트 보유 관제 &amp; AI 리스크 요약' : '💡 AI 실시간 전략 지침');
+        const modelChipsHtml = isParkingH ? '' : renderModelChips(ens.models, consensus, ens.decision_engine);
 
         return `
           <div class="holding-card">
@@ -1096,14 +1174,14 @@
             </div>
 
             <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px 0;">
-              <span class="ai-badge ${badgeClass}">🤖 AI 실시간 판단: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})</span>
+              <span class="ai-badge ${badgeClass}">${decisionBadgeText}</span>
               <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 갱신: ${escapeHtml(ens.checked_at || '실시간')}</span>
             </div>
 
-            ${renderModelChips(ens.models, consensus, ens.decision_engine)}
+            ${modelChipsHtml}
 
-            <div class="action-tip-box" style="border-left-color: ${ensDec.includes('매수') ? '#3fb950' : '#3182F6'}; margin-top: 10px;">
-              <div class="action-tip-title" style="color: ${ensDec.includes('매수') ? '#3fb950' : '#3182F6'};">💡 AI 실시간 전략 지침</div>
+            <div class="action-tip-box" style="border-left-color: ${(ensDec.includes('매수') || ensDec.includes('추매')) ? '#3fb950' : '#3182F6'}; margin-top: 10px;">
+              <div class="action-tip-title" style="color: ${(ensDec.includes('매수') || ensDec.includes('추매')) ? '#3fb950' : '#3182F6'};">${tipTitleText}</div>
               <div class="action-tip-text">${escapeHtml(ens.reason || '안정적인 포지션을 유지하며 추세를 관제합니다.')}</div>
             </div>
 
