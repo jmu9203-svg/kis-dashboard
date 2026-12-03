@@ -84,7 +84,7 @@
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
       "vix": 18.46,
-      "idx_change": -0.11
+      "idx_change": -0.13
     }
   },
   "realized_pnl": {
@@ -96,7 +96,7 @@
     "total_krw": -30199,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-04 08:33:00"
+    "updated_at": "2026-12-04 08:33:01"
   },
   "realized_pnl_krw": -30199,
   "watchdog": {
@@ -108,7 +108,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-04 08:32:17"
+    "checked_at": "2026-12-04 08:44:14"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -118,10 +118,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-04 08:32:12",
-  "market_status": "24/7 시스템 정상 가동 중",
+  "updated_at": "2026-12-04 08:44:14",
+  "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "확인 중",
+  "battery": "84% (⚡ 충전 중, 22.4°C)",
   "budget_limit": 2500000,
   "fund_eval": 2466486,
   "fund_pnl": -33514,
@@ -718,7 +718,7 @@
         "breakout_10d": false,
         "breakout_20d": false,
         "high_10d_prev": 87215.0,
-        "vol_ratio_pct": 83.0,
+        "vol_ratio_pct": null,
         "candle_desc": "🟢 양봉 흐름 유지 (시가 86,695원 → 현재 86,695원, +0.0%)",
         "wick_penalty": false,
         "atr_pct": 4.64,
@@ -1120,7 +1120,7 @@
         "breakout_10d": false,
         "breakout_20d": false,
         "high_10d_prev": 32250.0,
-        "vol_ratio_pct": 68.0,
+        "vol_ratio_pct": null,
         "candle_desc": "🟢 양봉 흐름 유지 (시가 31,750원 → 현재 31,750원, +0.0%)",
         "wick_penalty": false,
         "atr_pct": 2.8,
