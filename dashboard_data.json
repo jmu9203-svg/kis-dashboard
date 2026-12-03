@@ -69,7 +69,7 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 18.74,
+      "vix": 18.88,
       "idx_change": 3.29
     },
     "us": {
@@ -83,8 +83,8 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 18.74,
-      "idx_change": -0.12
+      "vix": 18.88,
+      "idx_change": -0.15
     }
   },
   "realized_pnl": {
@@ -96,7 +96,7 @@
     "total_krw": -30199,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-04 04:31:36"
+    "updated_at": "2026-12-04 04:46:44"
   },
   "realized_pnl_krw": -30199,
   "watchdog": {
@@ -108,7 +108,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-04 04:39:07"
+    "checked_at": "2026-12-04 04:46:20"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -118,7 +118,7 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-04 04:39:07",
+  "updated_at": "2026-12-04 04:46:20",
   "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "85% (⚡ 충전 중, 22.4°C)",
