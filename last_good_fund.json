@@ -60,7 +60,7 @@
         "flow_short": "외 +26 · 기 +8.1천",
         "quant_score": null,
         "ai_catalyst_score": null,
-        "req_buy_threshold": 75,
+        "req_buy_threshold": 80,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
