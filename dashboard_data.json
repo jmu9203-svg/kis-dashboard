@@ -69,7 +69,7 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 20.94,
+      "vix": 20.83,
       "idx_change": 3.29
     },
     "us": {
@@ -83,8 +83,8 @@
       "cutoff_text": "80점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 20.94,
-      "idx_change": -0.87
+      "vix": 20.83,
+      "idx_change": -0.73
     }
   },
   "realized_pnl": {
@@ -108,7 +108,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-03 22:41:45"
+    "checked_at": "2026-12-03 22:53:39"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -118,10 +118,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-03 22:41:45",
+  "updated_at": "2026-12-03 22:53:39",
   "market_status": "정규장 마감 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "52% (🔋 배터리 사용 중, 20.8°C)",
+  "battery": "조회 불가 (센서 정보 미제공)",
   "budget_limit": 2500000,
   "fund_eval": 2467269,
   "fund_pnl": -32731,
