@@ -84,7 +84,7 @@
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
       "vix": 18.46,
-      "idx_change": -0.07
+      "idx_change": -0.11
     }
   },
   "realized_pnl": {
@@ -96,7 +96,7 @@
     "total_krw": -30199,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-04 08:09:10"
+    "updated_at": "2026-12-04 08:33:00"
   },
   "realized_pnl_krw": -30199,
   "watchdog": {
@@ -108,7 +108,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-04 08:20:33"
+    "checked_at": "2026-12-04 08:32:17"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -118,10 +118,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-04 08:20:34",
-  "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
+  "updated_at": "2026-12-04 08:32:12",
+  "market_status": "24/7 시스템 정상 가동 중",
   "is_market_open": false,
-  "battery": "84% (⚡ 충전 중, 22.4°C)",
+  "battery": "확인 중",
   "budget_limit": 2500000,
   "fund_eval": 2466486,
   "fund_pnl": -33514,
@@ -316,7 +316,7 @@
         "breakout_10d": false,
         "breakout_20d": false,
         "high_10d_prev": 27870.0,
-        "vol_ratio_pct": 95.0,
+        "vol_ratio_pct": null,
         "candle_desc": "🟢 양봉 흐름 유지 (시가 27,250원 → 현재 27,250원, +0.0%)",
         "wick_penalty": false,
         "atr_pct": 1.8,
@@ -383,7 +383,7 @@
         "breakout_10d": false,
         "breakout_20d": false,
         "high_10d_prev": 24455.0,
-        "vol_ratio_pct": 92.0,
+        "vol_ratio_pct": null,
         "candle_desc": "🟢 양봉 흐름 유지 (시가 24,240원 → 현재 24,240원, +0.0%)",
         "wick_penalty": false,
         "atr_pct": 1.34,
@@ -517,7 +517,7 @@
         "breakout_10d": false,
         "breakout_20d": false,
         "high_10d_prev": 87490.0,
-        "vol_ratio_pct": 97.0,
+        "vol_ratio_pct": null,
         "candle_desc": "🟢 양봉 흐름 유지 (시가 86,900원 → 현재 86,900원, +0.0%)",
         "wick_penalty": false,
         "atr_pct": 1.8,
@@ -817,14 +817,14 @@
       "theme_tag": "🔄 로테이션 편입 (2026-12-03)",
       "slot_type": "ROTATED",
       "slot_tag": "로테이션",
-      "slot_is_new": true,
+      "slot_is_new": false,
       "rotated_at": "2026-12-03",
       "is_parking_etf": false,
       "rsi": 53.2,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "신규 로테이션 편입 🎯",
+      "status_tag": "08:30 로테이션 감시 🔄",
       "action_status": "진입 타점 추적 중 📡",
       "ai_ensemble": {
         "decision": "관망",
@@ -852,7 +852,7 @@
         "breakout_10d": false,
         "breakout_20d": false,
         "high_10d_prev": 36850.0,
-        "vol_ratio_pct": 62.0,
+        "vol_ratio_pct": null,
         "candle_desc": "🟢 양봉 흐름 유지 (시가 31,350원 → 현재 31,350원, +0.0%)",
         "wick_penalty": false,
         "atr_pct": 10.19,
@@ -884,14 +884,14 @@
       "theme_tag": "🔄 로테이션 편입 (2026-12-03)",
       "slot_type": "ROTATED",
       "slot_tag": "로테이션",
-      "slot_is_new": true,
+      "slot_is_new": false,
       "rotated_at": "2026-12-03",
       "is_parking_etf": false,
       "rsi": 57.4,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "신규 로테이션 편입 🎯",
+      "status_tag": "08:30 로테이션 감시 🔄",
       "action_status": "진입 타점 추적 중 📡",
       "ai_ensemble": {
         "decision": "관망",
@@ -951,14 +951,14 @@
       "theme_tag": "🔄 로테이션 편입 (2026-12-03)",
       "slot_type": "ROTATED",
       "slot_tag": "로테이션",
-      "slot_is_new": true,
+      "slot_is_new": false,
       "rotated_at": "2026-12-03",
       "is_parking_etf": false,
       "rsi": 60.8,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "신규 로테이션 편입 🎯",
+      "status_tag": "08:30 로테이션 감시 🔄",
       "action_status": "진입 타점 추적 중 📡",
       "ai_ensemble": {
         "decision": "관망",
@@ -1018,14 +1018,14 @@
       "theme_tag": "🔄 로테이션 편입 (2026-12-03)",
       "slot_type": "ROTATED",
       "slot_tag": "로테이션",
-      "slot_is_new": true,
+      "slot_is_new": false,
       "rotated_at": "2026-12-03",
       "is_parking_etf": false,
       "rsi": 59.8,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "신규 로테이션 편입 🎯",
+      "status_tag": "08:30 로테이션 감시 🔄",
       "action_status": "진입 타점 추적 중 📡",
       "ai_ensemble": {
         "decision": "관망",
@@ -1286,14 +1286,14 @@
       "theme_tag": "🔄 로테이션 편입 (2026-12-03)",
       "slot_type": "ROTATED",
       "slot_tag": "로테이션",
-      "slot_is_new": true,
+      "slot_is_new": false,
       "rotated_at": "2026-12-03",
       "is_parking_etf": false,
       "rsi": 60.8,
       "is_held": false,
       "held_qty": 0,
       "pnl_rate": null,
-      "status_tag": "신규 로테이션 편입 🎯",
+      "status_tag": "08:30 로테이션 감시 🔄",
       "action_status": "진입 타점 추적 중 📡",
       "ai_ensemble": {
         "decision": "관망",
@@ -1408,49 +1408,212 @@
         "max_share_price_krw": 493297,
         "is_parking": false
       }
+    },
+    {
+      "code": "459580",
+      "name": "KODEX CD금리액티브(합성)",
+      "price": 1073575,
+      "change_rate": 0.0,
+      "marketCountry": "KR",
+      "currency": "KRW",
+      "sector": "기타·분산섹터",
+      "theme_tag": "💵 유휴현금 파킹 ETF",
+      "slot_type": "HELD",
+      "slot_tag": "보유중",
+      "slot_is_new": false,
+      "rotated_at": "2026-12-04",
+      "is_parking_etf": true,
+      "rsi": 100.0,
+      "is_held": true,
+      "held_qty": 1,
+      "pnl_rate": 0.04,
+      "status_tag": "유휴현금 파킹 보유 💵",
+      "action_status": "매수 시 자동 언파킹 💵",
+      "ai_ensemble": {
+        "decision": "분석 대기",
+        "score": "-",
+        "consensus": "분석 대기",
+        "models": [
+          {
+            "provider": "Google",
+            "model": "Gemini 3.5",
+            "score": "-",
+            "decision": "대기"
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": "-",
+            "decision": "대기"
+          }
+        ],
+        "reason": "실시간 AI 앙상블 분석 대기 중 (정기 브리핑 또는 /report 시 산출)",
+        "audit_badge": "⏳ 분석 대기",
+        "checked_at": "분석 전"
+      },
+      "quant_factors": {
+        "ma20": 1072295.0,
+        "above_ma20": true,
+        "ma20_gap_pct": 0.1,
+        "ma60": 1069494.0,
+        "ma20_above_ma60": true,
+        "rsi": 100.0,
+        "breakout_10d": true,
+        "breakout_20d": true,
+        "high_10d_prev": 1073575.0,
+        "vol_ratio_pct": null,
+        "candle_desc": "🟢 양봉 흐름 유지 (시가 1,073,575원 → 현재 1,073,575원, +0.0%)",
+        "wick_penalty": false,
+        "atr_pct": 0.01,
+        "hard_stop_pct": -4.0,
+        "target_tp_pct": 5.0,
+        "rs_alpha_pct": -9.7,
+        "flow_short": "외 +26 · 기 +8.1천",
+        "quant_score": null,
+        "ai_catalyst_score": null,
+        "req_buy_threshold": 75,
+        "ai_fatal_risk": false,
+        "dart_risk": false,
+        "earn_imminent": false,
+        "earn_dday": null,
+        "fast_reject": false,
+        "fast_reject_detail": "",
+        "max_share_price_krw": 493297,
+        "is_parking": true
+      }
     }
   ],
   "last_rotation": {
-    "rotated_at": "2026-12-03 10:58:16",
+    "rotated_at": "2026-12-04 08:30:21",
     "locked": true,
     "strategy_mode": "S2_BREAKOUT_MA10",
     "holdings_only_fixed": true,
     "scoring_version": 2,
-    "universe_size": 18,
-    "screener_pool_size": 18,
+    "universe_size": 19,
+    "screener_pool_size": 19,
     "screener_picked": [],
-    "watch_size": 18,
-    "core_stocks": [],
+    "watch_size": 19,
+    "core_stocks": [
+      {
+        "code": "465580",
+        "name": "ACE 미국빅테크TOP7 Plus",
+        "sector": "미국증시·글로벌빅테크",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "381170",
+        "name": "TIGER 미국테크TOP10 INDXX",
+        "sector": "미국증시·글로벌빅테크",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "360750",
+        "name": "TIGER 미국S&P500",
+        "sector": "미국증시·글로벌빅테크",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "458730",
+        "name": "TIGER 미국배당다우존스",
+        "sector": "미국증시·글로벌빅테크",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "069500",
+        "name": "KODEX 200",
+        "sector": "기타·분산섹터",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "091160",
+        "name": "KODEX 반도체",
+        "sector": "반도체·IT하드웨어",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "305720",
+        "name": "KODEX 2차전지산업",
+        "sector": "플랫폼·바이오",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "102110",
+        "name": "TIGER 200",
+        "sector": "기타·분산섹터",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "005930",
+        "name": "삼성전자",
+        "sector": "반도체·IT하드웨어",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "030530",
+        "name": "원익홀딩스",
+        "sector": "기타·분산섹터",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "086280",
+        "name": "현대글로비스",
+        "sector": "항공·운송·물류",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "041510",
+        "name": "에스엠",
+        "sector": "기타·분산섹터",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "068270",
+        "name": "셀트리온",
+        "sector": "플랫폼·바이오",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "035720",
+        "name": "카카오",
+        "sector": "플랫폼·바이오",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "066570",
+        "name": "LG전자",
+        "sector": "반도체·IT하드웨어",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "000270",
+        "name": "기아",
+        "sector": "자동차·모빌리티",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "018260",
+        "name": "삼성에스디에스",
+        "sector": "반도체·IT하드웨어",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "005490",
+        "name": "POSCO홀딩스",
+        "sector": "철강·에너지·소재",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      },
+      {
+        "code": "459580",
+        "name": "KODEX CD금리액티브(합성)",
+        "sector": "기타·분산섹터",
+        "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+      }
+    ],
     "dynamic_leaders": [],
     "added": [
-      "삼성에스디에스(018260)",
-      "원익홀딩스(030530)",
-      "현대글로비스(086280)",
-      "에스엠(041510)",
-      "셀트리온(068270)"
+      "KODEX CD금리액티브(합성)(459580)"
     ],
-    "removed": [
-      "HD현대일렉트릭(267260:단가초과)",
-      "메리츠금융지주(138040:역배열(MA20<MA60))",
-      "현대차(005380:역배열(MA20<MA60))",
-      "KB금융(105560:역배열(MA20<MA60))",
-      "NAVER(035420:역배열(MA20<MA60))"
-    ],
-    "hybrid_rotated": true,
-    "added_codes": [
-      "018260",
-      "030530",
-      "086280",
-      "041510",
-      "068270"
-    ],
-    "rotated_codes": [
-      "018260",
-      "030530",
-      "041510",
-      "068270",
-      "086280"
-    ]
+    "removed": []
   },
   "strategy_summary": {
     "quant_decides_buy": true,
@@ -1463,22 +1626,22 @@
     "parking_etf_code": "459580"
   },
   "morning_research": {
-    "updated_at": "2026-12-03 08:30:27",
-    "earnings_alert_level": "CAUTION",
-    "kr_macro_summary": "원/달러 환율이 1,328.00원으로 안정세를 보이는 반면, 미 반도체 지수 약세와 외국인 수급 변동성이 코스피 상방 압력을 제한하고 있습니다. 주요 대기업들은 공식 IR 일정이 미등록(발표 완료) 상태이나 SK하이닉스의 조회공시 답변 등 개별 이슈 대응이 필요합니다.",
-    "us_bigtech_summary": "나스닥 공식 브로드컴(AVGO) 실적발표가 2026년 12월 9일(D-6)로 예정된 가운데, 월가 EPS 예상치는 $3.45로 집계되었습니다. 필라델피아 반도체 지수(-1.06%) 하락 및 AI 투자 부담 여파로 시장 변동성에 주의가 요구됩니다.",
+    "updated_at": "2026-12-04 08:30:21",
+    "earnings_alert_level": "NORMAL",
+    "kr_macro_summary": "원/달러 환율은 1,320.50원으로 안정세를 보이는 가운데, 코스피 5,500선 회복 흐름 속에서 외국인 수급과 삼성전자·SK하이닉스의 내년 영업이익 1,000조 돌파 전망이 시장을 주도하고 있습니다.",
+    "us_bigtech_summary": "2026년 12월 9일(D-5) 브로드컴(AVGO)의 공식 실적발표가 예정되어 있으며 월가 EPS 예상치는 $3.45입니다. 필라델피아 반도체 지수(-0.24%) 소폭 하락 속에서 AI 투자 부담과 빅테크 실적 기대감이 교차하고 있습니다.",
     "fx_soxx_info": {
-      "usd_krw": "1,328.00",
-      "usd_krw_change": "0.50",
-      "usd_krw_rate": "0.04",
-      "soxx_price": "$139.6593",
-      "soxx_pct": "-1.06%",
-      "summary": "원/달러 환율: 1,328.00원 (전일대비 0.50원 / 0.04%) | 미 필라델피아 반도체(SOXX): $139.6593 (-1.06%)"
+      "usd_krw": "1,320.50",
+      "usd_krw_change": "-0.50",
+      "usd_krw_rate": "-0.04",
+      "soxx_price": "$146.9201",
+      "soxx_pct": "-0.24%",
+      "summary": "원/달러 환율: 1,320.50원 (전일대비 -0.50원 / -0.04%) | 미 필라델피아 반도체(SOXX): $146.9201 (-0.24%)"
     },
     "us_official_calendar": [
       {
         "date": "2026-12-09",
-        "dday": 6,
+        "dday": 5,
         "symbol": "AVGO",
         "kr_name": "브로드컴",
         "time_desc": "미 장마감 후(한국시간 익일 새벽 05:00경)",
@@ -1490,8 +1653,8 @@
       "005930": {
         "name": "삼성전자",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "증권사 평균 목표주가 458,182원 참고, 임원 지분 변동 공시 및 반도체 업황 모멘텀 주시하며 분할 매수 접근",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "내년 영업이익 1,000조 전망 및 임원 지분 변동 공시 주시하며 외인 순매수 유입 시 분할 매수",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -1500,8 +1663,8 @@
       "000660": {
         "name": "SK하이닉스",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "최근 조회공시(풍문 또는 보도) 부인 답변 공시가 발생했으므로, 루머에 따른 단기 변동성 회피 및 수급 안정화 후 진입",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "HBM 수요 호조 및 실적 상향 리포트 반영 중이므로 장중 변동성 활용한 저점 매수",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -1510,44 +1673,32 @@
       "005380": {
         "name": "현대차",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "자동차 섹터 전반의 3분기 실적 우려 및 기아 어닝 쇼크 여파가 남아있으므로 보수적 관점 유지"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "계열사 기아 어닝 쇼크 여파 고려하여 환율 및 자동차 섹터 수급 확인 후 보수적 접근"
       },
       "105560": {
         "name": "KB금융",
         "earnings_imminent": false,
-        "earnings_Status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "대표이사 변경 및 조건부자본증권 발행 등 DART 공시 주시, 금융주 중 탄탄한 실적 체력 바탕으로 눌림목 매수 유효",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "219,380"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "지수 방어력과 인컴 투자 심리 연동하여 코스피 고점 부근 횡보 시 포트폴리오 헤지용 분할 대응"
       },
       "035420": {
         "name": "NAVER",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(IR 개최 안내 공시 완료)",
-        "memo": "AI 서비스 관련 기대감과 위협 공존 구간으로, 기관 및 외국인 수급 방향성 확인 후 대응",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "292,048"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "AI 서비스 모멘텀과 플랫폼 성장성 가시화 여부 확인 전까지 추격 매수 자제"
       },
       "267260": {
         "name": "HD현대일렉트릭",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "데이터센터 및 전력기기 모멘텀 유효하나, 증권가 마진 약화 리포트 참고하여 지지선 확인 후 접근",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "837,889"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "글로벌 전력 인프라 투자 사이클 및 수주 모멘텀 지속 여부 체크 후 트레이딩"
       },
       "091160": {
         "name": "KODEX 반도체",
         "earnings_imminent": false,
-        "earnings_status": "미 필라델피아 반도체 지수(-1.06%) 및 브로드컴 D-6 일정 연동",
-        "memo": "미국 반도체 약세 흐름이 국내 소부장 섹터에 미치는 영향을 모니터링하며 추격 매수 자제",
+        "earnings_status": "미국 브로드컴(12/9) 및 국내 반도체 대형주 실적 일정 연동",
+        "memo": "12월 9일 브로드컴 실적 발표 전까지 SOXX 지수와 연동하여 분할 매집 관점 유지",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null
@@ -1594,12 +1745,11 @@
         "ir_date": null,
         "ir_dday": null
       },
-      "041510": {
-        "name": "에스엠",
+      "030530": {
+        "name": "원익홀딩스",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "112,571"
+        "ir_dday": null
       },
       "086280": {
         "name": "현대글로비스",
@@ -1607,6 +1757,20 @@
         "ir_date": null,
         "ir_dday": null,
         "consensus_target_price": "308,278"
+      },
+      "041510": {
+        "name": "에스엠",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "114,000"
+      },
+      "068270": {
+        "name": "셀트리온",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "297,500"
       },
       "035720": {
         "name": "카카오",
@@ -1628,6 +1792,13 @@
         "ir_date": null,
         "ir_dday": null,
         "consensus_target_price": "154,750"
+      },
+      "018260": {
+        "name": "삼성에스디에스",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "285,200"
       },
       "005490": {
         "name": "POSCO홀딩스",
