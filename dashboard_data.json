@@ -69,7 +69,7 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 20.55,
+      "vix": 20.99,
       "idx_change": 3.29
     },
     "us": {
@@ -78,13 +78,13 @@
       "buy_allowed": true,
       "short_label": "⚠️ 약세·조정장",
       "base_threshold": 75,
-      "threshold_bonus": 5,
-      "effective_threshold": 80,
-      "cutoff_text": "80점",
+      "threshold_bonus": 7,
+      "effective_threshold": 82,
+      "cutoff_text": "82점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 20.55,
-      "idx_change": -1.06
+      "vix": 20.99,
+      "idx_change": -1.25
     }
   },
   "realized_pnl": {
@@ -108,7 +108,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-03 21:07:03"
+    "checked_at": "2026-12-03 21:18:53"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -118,7 +118,7 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-03 21:07:03",
+  "updated_at": "2026-12-03 21:18:53",
   "market_status": "정규장 마감 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "55% (🔋 배터리 사용 중, 20.7°C)",
