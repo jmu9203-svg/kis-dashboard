@@ -153,6 +153,7 @@
     .quant-factor-val { font-size: 11.5px; color: var(--text-main); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
     @media (max-width: 480px) {
       .quant-factor-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .quant-factor-grid .quant-factor-tile:nth-child(9):last-child { grid-column: 1 / -1; }
     }
 
     /* Empty State Box */
@@ -466,6 +467,38 @@
       return cleaned.length > 16 ? (cleaned.slice(0, 15) + '…') : cleaned;
     }
 
+    function _renderKisCandleVolHtml(volPct, candleDesc, wickPenalty) {
+      const desc = String(candleDesc || '');
+      const hasWick = Boolean(wickPenalty || desc.includes('윗꼬리'));
+      let cTag = '';
+      if (hasWick) cTag = ' · 윗꼬리(-4)';
+      else if (desc.includes('아래꼬리')) cTag = ' · 아래꼬리';
+      else if (desc.includes('양봉')) cTag = ' · 양봉';
+      else if (desc.includes('음봉')) cTag = ' · 음봉';
+
+      if (volPct !== null && volPct !== undefined && !isNaN(Number(volPct)) && Number(volPct) > 0) {
+        const vp = Math.round(Number(volPct));
+        const lowVol = vp < 55;
+        const col = hasWick ? '#fbbf24' : (lowVol ? '#f87171' : (vp >= 110 ? '#34d399' : 'var(--text-main)'));
+        const txt = `${vp}%${cTag || (lowVol ? ' (실종)' : '')}`;
+        return `<span style="color:${col};">${escapeHtml(txt)}</span>`;
+      }
+      if (hasWick) return '<span style="color:#fbbf24;">윗꼬리 저항</span>';
+      if (cTag) return `<span>${escapeHtml(cTag.replace(' · ', ''))}</span>`;
+      return '<span style="color:var(--text-muted);">--</span>';
+    }
+
+    function _renderKisRsHtml(rsVal) {
+      if (rsVal === null || rsVal === undefined || isNaN(Number(rsVal))) {
+        return '<span style="color:var(--text-muted);">--</span>';
+      }
+      const n = Number(rsVal);
+      const signStr = `${n >= 0 ? '+' : ''}${n.toFixed(1)}%p`;
+      if (n >= 4.0) return `<span style="color:#34d399;">${signStr} (주도주)</span>`;
+      if (n >= 0.0) return `<span>${signStr} (양호)</span>`;
+      return `<span style="color:#fbbf24;">${signStr} (약세)</span>`;
+    }
+
     function renderKisQuantFactors(h, ens, isParkingH) {
       if (isParkingH || String(h.code || '').trim() === '459580') {
         return `
@@ -506,14 +539,27 @@
       if (rsiRaw !== null && !isNaN(rsiRaw)) {
         if (rsiRaw <= 30) rsiHtml = `<span style="color:#34d399;">${rsiRaw.toFixed(1)} (과매도)</span>`;
         else if (rsiRaw >= 70) rsiHtml = `<span style="color:#f87171;">${rsiRaw.toFixed(1)} (과열)</span>`;
+        else if (rsiRaw >= 50) rsiHtml = `<span style="color:#34d399;">${rsiRaw.toFixed(1)} (돌파 유효)</span>`;
         else rsiHtml = `<span>${rsiRaw.toFixed(1)} (중립)</span>`;
       }
 
-      // 4) 수급
+      // 4) 돌파 · 추세
+      let brkHtml = '<span style="color:var(--text-muted);">추적 대기</span>';
+      if (qf.breakout_20d === true) brkHtml = '<span style="color:#34d399;">20일 돌파</span>';
+      else if (qf.breakout_10d === true) brkHtml = '<span style="color:#34d399;">10일 돌파</span>';
+      else if (qf.breakout_10d === false || qf.breakout_20d === false) brkHtml = '<span>10일 미돌파</span>';
+
+      // 5) 거래량 · 캔들
+      const volHtml = _renderKisCandleVolHtml(qf.vol_ratio_pct, qf.candle_desc, qf.wick_penalty);
+
+      // 6) 상대강도 (RS)
+      const rsHtml = _renderKisRsHtml(qf.rs_alpha_pct);
+
+      // 7) 수급 (외인·기관)
       const flowTxt = _compactKisFlowFallback(qf.flow_short || h.investor_summary, h.marketCountry === 'US');
       const flowHtml = `<span>${escapeHtml(flowTxt)}</span>`;
 
-      // 5) 변동성 · 손익선
+      // 8) 변동성 · 손익선
       const atrPart = (qf.atr_pct !== null && qf.atr_pct !== undefined) ? `ATR ${Number(qf.atr_pct).toFixed(1)}%` : '';
       const slPart = (qf.hard_stop_pct !== null && qf.hard_stop_pct !== undefined) ? `${Number(qf.hard_stop_pct).toFixed(1)}` : '-4.0';
       const tpPart = (qf.target_tp_pct !== null && qf.target_tp_pct !== undefined) ? `+${Number(qf.target_tp_pct).toFixed(1)}%` : '+5.0%';
@@ -521,20 +567,25 @@
         ? `<span>${escapeHtml(atrPart)} · ${escapeHtml(slPart)}/${escapeHtml(tpPart)}</span>`
         : `<span>손절 ${escapeHtml(slPart)} · 트레일 ${escapeHtml(tpPart)}</span>`;
 
-      // 6) 퀀트 · AI촉매
+      // 9) 실적·공시 · 판정
       const qScore = (qf.quant_score !== null && qf.quant_score !== undefined) ? qf.quant_score : (ens && ens.quant_score);
       const catScore = (qf.ai_catalyst_score !== null && qf.ai_catalyst_score !== undefined) ? qf.ai_catalyst_score : (ens && ens.ai_catalyst_score);
       const isFatal = Boolean(qf.ai_fatal_risk || (ens && ens.ai_fatal_risk));
-      let qCatHtml = '<span style="color:var(--text-sub);">관제 중</span>';
+      const isDart = Boolean(qf.dart_risk || (ens && ens.dart_risk));
+      const isEarn = Boolean(qf.earn_imminent);
+      let statusHtml = '<span style="color:var(--text-sub);">이상없음 · 관제중</span>';
       if (isFatal) {
-        qCatHtml = '<span style="color:#f87171;">🚨 악재경고</span>';
+        statusHtml = '<span style="color:#f87171;">🚨 AI악재 차단</span>';
+      } else if (isDart) {
+        statusHtml = '<span style="color:#f87171;">🚨 DART공시 차단</span>';
+      } else if (isEarn) {
+        const ddTxt = (qf.earn_dday !== null && qf.earn_dday !== undefined) ? `D-${qf.earn_dday}` : '임박';
+        statusHtml = `<span style="color:#fbbf24;">⏳ 실적 ${escapeHtml(ddTxt)}</span>`;
       } else if (qScore !== null && qScore !== undefined) {
         const cNum = Number(catScore || 0);
-        const cTxt = (catScore !== null && catScore !== undefined) ? ` · 촉매 ${cNum >= 0 ? '+' : ''}${cNum}` : '';
+        const cTxt = (catScore !== null && catScore !== undefined) ? ` (${cNum >= 0 ? '+' : ''}${cNum})` : '';
         const cColor = cNum > 0 ? '#34d399' : (cNum < 0 ? '#f87171' : 'var(--text-main)');
-        qCatHtml = `<span style="color:${cColor};">정량 ${escapeHtml(qScore)}점${escapeHtml(cTxt)}</span>`;
-      } else if (qf.vol_ratio_pct !== null && qf.vol_ratio_pct !== undefined) {
-        qCatHtml = `<span>거래량 ${Math.round(Number(qf.vol_ratio_pct))}%</span>`;
+        statusHtml = `<span style="color:${cColor};">이상없음 · 정량 ${escapeHtml(qScore)}${escapeHtml(cTxt)}</span>`;
       }
 
       return `
@@ -542,9 +593,12 @@
           ${tile('20일선 (MA20)', ma20Html)}
           ${tile('추세 배열', trendHtml)}
           ${tile('RSI (14)', rsiHtml)}
+          ${tile('돌파 · 추세', brkHtml)}
+          ${tile('거래량 · 캔들', volHtml)}
+          ${tile('상대강도 (RS)', rsHtml)}
           ${tile('수급 (외인·기관)', flowHtml)}
           ${tile('변동성 · 손익선', riskHtml)}
-          ${tile('퀀트 · AI촉매', qCatHtml)}
+          ${tile('실적·공시 · 판정', statusHtml)}
         </div>
       `;
     }
@@ -598,7 +652,7 @@
         else rsiHtml = `<span>${rsiRaw.toFixed(1)} (중립)</span>`;
       }
 
-      // 4) 돌파 · 거래량
+      // 4) 돌파 · 추세
       const maxCap = Number(qf.max_share_price_krw || 500000);
       const isOverCap = Boolean((item.marketCountry !== 'US') && Number(item.price || 0) > maxCap) || frDetail.includes('단가');
       let brkPart = '';
@@ -607,33 +661,49 @@
       else if (qf.breakout_10d) brkPart = '10일 돌파';
       else if (qf.breakout_10d === false || frDetail.includes('신고가')) brkPart = '10일 미돌파';
       else brkPart = '돌파 추적';
-      const volPart = (qf.vol_ratio_pct !== null && qf.vol_ratio_pct !== undefined) ? ` · 거래량 ${Math.round(Number(qf.vol_ratio_pct))}%` : '';
       const brkColor = isOverCap ? '#fbbf24' : ((qf.breakout_10d || qf.breakout_20d) ? '#34d399' : 'var(--text-main)');
-      const brkHtml = `<span style="color:${brkColor};">${escapeHtml(brkPart + volPart)}</span>`;
+      const brkHtml = `<span style="color:${brkColor};">${escapeHtml(brkPart)}</span>`;
 
-      // 5) 수급 · 상대강도
+      // 5) 거래량 · 캔들
+      const volHtml = _renderKisCandleVolHtml(qf.vol_ratio_pct, qf.candle_desc, qf.wick_penalty);
+
+      // 6) 상대강도 (RS)
+      const rsHtml = _renderKisRsHtml(qf.rs_alpha_pct);
+
+      // 7) 수급 (외인·기관)
       const flowTxt = _compactKisFlowFallback(qf.flow_short || item.investor_summary, item.marketCountry === 'US');
-      const rsPart = (qf.rs_alpha_pct !== null && qf.rs_alpha_pct !== undefined)
-        ? ` · RS ${Number(qf.rs_alpha_pct) >= 0 ? '+' : ''}${Number(qf.rs_alpha_pct).toFixed(1)}%p`
-        : '';
-      const rsColor = (qf.rs_alpha_pct !== null && qf.rs_alpha_pct !== undefined && Number(qf.rs_alpha_pct) >= 4.0) ? '#34d399' : 'var(--text-main)';
-      const flowRsHtml = `<span style="color:${rsColor};">${escapeHtml(flowTxt + rsPart)}</span>`;
+      const flowHtml = `<span>${escapeHtml(flowTxt)}</span>`;
 
-      // 6) 퀀트 · AI촉매
-      const isFatal = Boolean(qf.ai_fatal_risk || (ens && ens.ai_fatal_risk) || qf.dart_risk);
+      // 8) 변동성 · 손익선
+      const atrPart = (qf.atr_pct !== null && qf.atr_pct !== undefined) ? `ATR ${Number(qf.atr_pct).toFixed(1)}%` : '';
+      const slPart = (qf.hard_stop_pct !== null && qf.hard_stop_pct !== undefined) ? `${Number(qf.hard_stop_pct).toFixed(1)}` : '-4.0';
+      const tpPart = (qf.target_tp_pct !== null && qf.target_tp_pct !== undefined) ? `+${Number(qf.target_tp_pct).toFixed(1)}%` : '+5.0%';
+      const riskHtml = atrPart
+        ? `<span>${escapeHtml(atrPart)} · ${escapeHtml(slPart)}/${escapeHtml(tpPart)}</span>`
+        : `<span>손절 ${escapeHtml(slPart)} · 트레일 ${escapeHtml(tpPart)}</span>`;
+
+      // 9) 실적·공시 · 판정
+      const isFatal = Boolean(qf.ai_fatal_risk || (ens && ens.ai_fatal_risk));
+      const isDart = Boolean(qf.dart_risk || (ens && ens.dart_risk));
+      const isEarn = Boolean(qf.earn_imminent);
       const isFr = Boolean(qf.fast_reject || (ens && ens.fast_reject));
-      let qCatHtml = '<span style="color:var(--text-sub);">관제 중</span>';
+      let statusHtml = '<span style="color:var(--text-sub);">이상없음 · 관제중</span>';
       if (isFatal) {
-        qCatHtml = '<span style="color:#f87171;">🚨 악재·공시 차단</span>';
+        statusHtml = '<span style="color:#f87171;">🚨 AI악재 차단</span>';
+      } else if (isDart) {
+        statusHtml = '<span style="color:#f87171;">🚨 DART공시 차단</span>';
+      } else if (isEarn) {
+        const ddTxt = (qf.earn_dday !== null && qf.earn_dday !== undefined) ? `D-${qf.earn_dday}` : '임박';
+        statusHtml = `<span style="color:#fbbf24;">⏳ 실적 ${escapeHtml(ddTxt)}</span>`;
       } else if (isFr) {
-        qCatHtml = `<span style="color:#fbbf24;">차단: ${escapeHtml(frDetail || '필수조건 미달')}</span>`;
+        statusHtml = `<span style="color:#fbbf24;">⚡ ${escapeHtml(frDetail || '사전필터 제외')}</span>`;
       } else {
         const qPts = Number((qf.quant_score ?? (ens && ens.quant_score) ?? (ens && ens.score)) ?? 0);
         const catPts = Number((qf.ai_catalyst_score ?? (ens && ens.ai_catalyst_score)) ?? 0);
         const reqPts = Number(qf.req_buy_threshold ?? 75);
         const totPts = Number((ens && ens.score) ?? (qPts + catPts));
         const passCol = totPts >= reqPts ? '#34d399' : 'var(--text-main)';
-        qCatHtml = `<span style="color:${passCol};">정량 ${qPts} · 촉매 ${catPts >= 0 ? '+' : ''}${catPts} (기준 ${reqPts})</span>`;
+        statusHtml = `<span style="color:${passCol};">이상없음 · ${qPts}/${reqPts} (${catPts >= 0 ? '+' : ''}${catPts})</span>`;
       }
 
       return `
@@ -641,9 +711,12 @@
           ${tile('20일선 (MA20)', ma20Html)}
           ${tile('추세 배열', trendHtml)}
           ${tile('RSI (14)', rsiHtml)}
-          ${tile('돌파 · 거래량', brkHtml)}
-          ${tile('수급 · 상대강도', flowRsHtml)}
-          ${tile('퀀트 · AI촉매', qCatHtml)}
+          ${tile('돌파 · 추세', brkHtml)}
+          ${tile('거래량 · 캔들', volHtml)}
+          ${tile('상대강도 (RS)', rsHtml)}
+          ${tile('수급 (외인·기관)', flowHtml)}
+          ${tile('변동성 · 손익선', riskHtml)}
+          ${tile('실적·공시 · 판정', statusHtml)}
         </div>
       `;
     }
