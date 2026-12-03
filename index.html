@@ -543,6 +543,105 @@
       `;
     }
 
+    function renderKisWatchQuantFactors(item, ens, isParking) {
+      if (isParking || String(item.code || '').trim() === '459580') {
+        return `
+          <div class="quant-factor-grid">
+            <div class="quant-factor-tile"><span class="quant-factor-label">유형</span><span class="quant-factor-val" style="color:#2dd4bf;">초단기 CD금리 파킹</span></div>
+            <div class="quant-factor-tile"><span class="quant-factor-label">RSI (14)</span><span class="quant-factor-val" style="color:#2dd4bf;">변동 없음 (금리형)</span></div>
+            <div class="quant-factor-tile"><span class="quant-factor-label">자동 운용</span><span class="quant-factor-val" style="color:#34d399;">유휴현금 자동 파킹</span></div>
+            <div class="quant-factor-tile"><span class="quant-factor-label">매수 시</span><span class="quant-factor-val" style="color:#94a3b8;">즉시 언파킹</span></div>
+          </div>
+        `;
+      }
+
+      const qf = (item && item.quant_factors && typeof item.quant_factors === 'object') ? item.quant_factors : {};
+      const tile = (label, valHtml) => `<div class="quant-factor-tile"><span class="quant-factor-label">${label}</span><span class="quant-factor-val">${valHtml}</span></div>`;
+      const frDetail = String(qf.fast_reject_detail || (ens && ens.fast_reject_detail) || '').trim();
+
+      // 1) 20일선 (MA20)
+      let ma20Html = '<span style="color:var(--text-muted);">--</span>';
+      if (qf.above_ma20 !== null && qf.above_ma20 !== undefined) {
+        const gTxt = (qf.ma20_gap_pct !== null && qf.ma20_gap_pct !== undefined)
+          ? ` (${qf.ma20_gap_pct >= 0 ? '+' : ''}${Number(qf.ma20_gap_pct).toFixed(1)}%)`
+          : '';
+        ma20Html = qf.above_ma20
+          ? `<span style="color:#34d399;">상회${escapeHtml(gTxt)}</span>`
+          : `<span style="color:#f87171;">하회${escapeHtml(gTxt)}</span>`;
+      } else if (frDetail.includes('20일선(MA20) 하회')) {
+        ma20Html = '<span style="color:#f87171;">하회 (미충족)</span>';
+      }
+
+      // 2) 추세 배열 (MA20 vs MA60)
+      let trendHtml = '<span style="color:var(--text-muted);">--</span>';
+      if (qf.ma20_above_ma60 !== null && qf.ma20_above_ma60 !== undefined) {
+        trendHtml = qf.ma20_above_ma60
+          ? '<span style="color:#34d399;">정배열 (20≥60)</span>'
+          : '<span style="color:#fbbf24;">역배열 (20&lt;60)</span>';
+      } else if (frDetail.includes('역배열')) {
+        trendHtml = '<span style="color:#fbbf24;">역배열 (20&lt;60)</span>';
+      }
+
+      // 3) RSI (14)
+      const rsiRaw = (qf.rsi !== null && qf.rsi !== undefined) ? Number(qf.rsi) : (item.rsi !== null && item.rsi !== undefined ? Number(item.rsi) : null);
+      let rsiHtml = '<span style="color:var(--text-muted);">--</span>';
+      if (rsiRaw !== null && !isNaN(rsiRaw)) {
+        if (rsiRaw >= 50 && rsiRaw <= 74) rsiHtml = `<span style="color:#34d399;">${rsiRaw.toFixed(1)} (돌파 유효)</span>`;
+        else if (rsiRaw <= 30) rsiHtml = `<span style="color:#38bdf8;">${rsiRaw.toFixed(1)} (과매도)</span>`;
+        else if (rsiRaw > 74) rsiHtml = `<span style="color:#f87171;">${rsiRaw.toFixed(1)} (과열)</span>`;
+        else rsiHtml = `<span>${rsiRaw.toFixed(1)} (중립)</span>`;
+      }
+
+      // 4) 돌파 · 거래량
+      const maxCap = Number(qf.max_share_price_krw || 500000);
+      const isOverCap = Boolean((item.marketCountry !== 'US') && Number(item.price || 0) > maxCap) || frDetail.includes('단가');
+      let brkPart = '';
+      if (isOverCap) brkPart = '단가초과';
+      else if (qf.breakout_20d) brkPart = '20일 돌파';
+      else if (qf.breakout_10d) brkPart = '10일 돌파';
+      else if (qf.breakout_10d === false || frDetail.includes('신고가')) brkPart = '10일 미돌파';
+      else brkPart = '돌파 추적';
+      const volPart = (qf.vol_ratio_pct !== null && qf.vol_ratio_pct !== undefined) ? ` · 거래량 ${Math.round(Number(qf.vol_ratio_pct))}%` : '';
+      const brkColor = isOverCap ? '#fbbf24' : ((qf.breakout_10d || qf.breakout_20d) ? '#34d399' : 'var(--text-main)');
+      const brkHtml = `<span style="color:${brkColor};">${escapeHtml(brkPart + volPart)}</span>`;
+
+      // 5) 수급 · 상대강도
+      const flowTxt = String(qf.flow_short || (item.marketCountry === 'US' ? '글로벌 기관' : '수급 추적 중')).trim();
+      const rsPart = (qf.rs_alpha_pct !== null && qf.rs_alpha_pct !== undefined)
+        ? ` · RS ${Number(qf.rs_alpha_pct) >= 0 ? '+' : ''}${Number(qf.rs_alpha_pct).toFixed(1)}%p`
+        : '';
+      const rsColor = (qf.rs_alpha_pct !== null && qf.rs_alpha_pct !== undefined && Number(qf.rs_alpha_pct) >= 4.0) ? '#34d399' : 'var(--text-main)';
+      const flowRsHtml = `<span style="color:${rsColor};">${escapeHtml(flowTxt + rsPart)}</span>`;
+
+      // 6) 퀀트 · AI촉매
+      const isFatal = Boolean(qf.ai_fatal_risk || (ens && ens.ai_fatal_risk) || qf.dart_risk);
+      const isFr = Boolean(qf.fast_reject || (ens && ens.fast_reject));
+      let qCatHtml = '<span style="color:var(--text-sub);">관제 중</span>';
+      if (isFatal) {
+        qCatHtml = '<span style="color:#f87171;">🚨 악재·공시 차단</span>';
+      } else if (isFr) {
+        qCatHtml = `<span style="color:#fbbf24;">차단: ${escapeHtml(frDetail || '필수조건 미달')}</span>`;
+      } else {
+        const qPts = Number((qf.quant_score ?? (ens && ens.quant_score) ?? (ens && ens.score)) ?? 0);
+        const catPts = Number((qf.ai_catalyst_score ?? (ens && ens.ai_catalyst_score)) ?? 0);
+        const reqPts = Number(qf.req_buy_threshold ?? 75);
+        const totPts = Number((ens && ens.score) ?? (qPts + catPts));
+        const passCol = totPts >= reqPts ? '#34d399' : 'var(--text-main)';
+        qCatHtml = `<span style="color:${passCol};">정량 ${qPts} · 촉매 ${catPts >= 0 ? '+' : ''}${catPts} (기준 ${reqPts})</span>`;
+      }
+
+      return `
+        <div class="quant-factor-grid">
+          ${tile('20일선 (MA20)', ma20Html)}
+          ${tile('추세 배열', trendHtml)}
+          ${tile('RSI (14)', rsiHtml)}
+          ${tile('돌파 · 거래량', brkHtml)}
+          ${tile('수급 · 상대강도', flowRsHtml)}
+          ${tile('퀀트 · AI촉매', qCatHtml)}
+        </div>
+      `;
+    }
+
     function renderModelChips(models, consensus, decisionEngine, fastReject, fastRejectDetail) {
       const isQuantGuardOnly = Array.isArray(models) && models.length > 0 && models.every(m => String(m.provider || '').startsWith('QuantGuard'));
       const isFr = Boolean(fastReject || isQuantGuardOnly || String(consensus || '').includes('정량 사전필터'));
@@ -1137,8 +1236,6 @@
           const ensDec = ens.decision || '관망';
           const ensScore = ens.score !== undefined ? ens.score : 55;
           const consensus = ens.consensus || '2사 합의';
-          const aiReason = ens.reason || '5대 핵심 팩트 및 레짐 분석 완료.';
-          const auditBadge = ens.audit_badge || '✅ 5대 팩트 검증 통과';
           const isQuantGuard = Array.isArray(ens.models) && ens.models.length > 0 && ens.models.every(m => String(m.provider || '').startsWith('QuantGuard'));
           const isFastReject = Boolean(ens.fast_reject || isQuantGuard || String(consensus || '').includes('정량 사전필터'));
           const isQuantDecides = (ens.decision_engine === 'QUANT_DECIDES');
@@ -1146,7 +1243,7 @@
           const scoreBadgeLabel = isFastReject
             ? `⚡ 사전필터 관망 (정량 ${escapeHtml(frScoreDisp)}점 · AI 미호출)`
             : (isQuantDecides
-              ? `🧮 퀀트 최종판정: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`
+              ? `⚡ 퀀트 최종판정: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`
               : `✨ AI 앙상블 종합: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`);
           const catVal = Number(ens.ai_catalyst_score || 0);
           const catChipHtml = ens.ai_fatal_risk
@@ -1171,7 +1268,7 @@
                     <span class="stock-name">${escapeHtml(item.name)}</span>
                     <span class="stock-code">${escapeHtml(item.code)}</span>
                   </div>
-                  <div class="stock-qty" style="color: var(--toss-blue); font-weight: 600; margin-top: 4px;">🏷️ ${escapeHtml(item.sector || (isKr ? '국내 대표주' : '글로벌 빅테크'))}</div>
+                  <div class="stock-qty" style="color: var(--toss-blue); font-weight: 600; margin-top: 4px;">🏷️ ${escapeHtml(item.sector || (isKr ? '국내 대표주' : '글로벌 빅테크'))} · ${escapeHtml(item.theme_tag || (isKr ? '코스피 우량주' : '미국 대표주'))}</div>
                 </div>
                 <div class="stock-val-box">
                   <div class="stock-cur-price">${priceStr}</div>
@@ -1189,20 +1286,7 @@
 
               ${renderModelChips(ens.models, consensus, ens.decision_engine, isFastReject, ens.fast_reject_detail)}
 
-              <div style="display: flex; justify-content: space-between; align-items: center; font-size: 11px; margin-top: 4px; padding: 5px 10px; background: rgba(63, 185, 80, 0.08); border-radius: 6px; border: 1px solid rgba(63, 185, 80, 0.3);">
-                <span style="color: #3fb950; font-weight: 600;">${escapeHtml(auditBadge)}</span>
-                <span style="color: #8b949e; font-size: 10px;">${escapeHtml(item.action_status || '자율 매매 감시 중')}</span>
-              </div>
-
-              <div class="action-tip-box" style="border-left-color: ${ensDec.includes('매수') ? '#3fb950' : '#3182F6'}; margin-top: 10px;">
-                <div class="action-tip-title" style="color: ${ensDec.includes('매수') ? '#3fb950' : '#3182F6'};">💡 AI 자율 운용 액션 &amp; 타점 분석</div>
-                <div class="action-tip-text">${escapeHtml(aiReason)}</div>
-              </div>
-
-              <div class="indicator-row">
-                <div class="indicator-pill"><span>Wilder RSI (14)</span>${renderRsiPill(item.rsi, slotInfo.isParking, item.code)}</div>
-                <div class="indicator-pill"><span>구분</span><span class="pill-val">${escapeHtml(item.theme_tag || (isKr ? '코스피 우량주' : '미국 대표주'))}</span></div>
-              </div>
+              ${renderKisWatchQuantFactors(item, ens, slotInfo.isParking)}
             </div>
           `;
         }).join('');
@@ -1285,7 +1369,7 @@
 
             <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px 0;">
               <span class="ai-badge ${badgeClass}">${decisionBadgeText}</span>
-              <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 갱신: ${escapeHtml(ens.checked_at || '실시간')}</span>
+              <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 분석: ${escapeHtml(ens.checked_at || '실시간')}</span>
             </div>
 
             ${modelChipsHtml}
