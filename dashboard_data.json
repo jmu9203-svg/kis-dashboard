@@ -64,14 +64,12 @@
       "buy_allowed": true,
       "short_label": "☀️ 강세·정상장",
       "base_threshold": 75,
-      "threshold_bonus": 5,
-      "effective_threshold": 80,
-      "cutoff_text": "80점",
-      "macro_stress_bonus": 5,
-      "macro_stress_tags": [
-        "VIX 공포(21.5/+17.0% +5점)"
-      ],
-      "vix": 21.5,
+      "threshold_bonus": 0,
+      "effective_threshold": 75,
+      "cutoff_text": "75점",
+      "macro_stress_bonus": 0,
+      "macro_stress_tags": [],
+      "vix": 20.72,
       "idx_change": 3.29
     },
     "us": {
@@ -80,15 +78,13 @@
       "buy_allowed": true,
       "short_label": "⚠️ 약세·조정장",
       "base_threshold": 75,
-      "threshold_bonus": 10,
-      "effective_threshold": 85,
-      "cutoff_text": "85점",
-      "macro_stress_bonus": 5,
-      "macro_stress_tags": [
-        "VIX 공포(21.5/+17.0% +5점)"
-      ],
-      "vix": 21.5,
-      "idx_change": -0.98
+      "threshold_bonus": 5,
+      "effective_threshold": 80,
+      "cutoff_text": "80점",
+      "macro_stress_bonus": 0,
+      "macro_stress_tags": [],
+      "vix": 20.72,
+      "idx_change": -0.97
     }
   },
   "realized_pnl": {
@@ -112,7 +108,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-03 22:18:22"
+    "checked_at": "2026-12-03 22:30:01"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -122,10 +118,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-03 22:18:22",
+  "updated_at": "2026-12-03 22:30:01",
   "market_status": "정규장 마감 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "53% (🔋 배터리 사용 중, 20.8°C)",
+  "battery": "52% (🔋 배터리 사용 중, 20.8°C)",
   "budget_limit": 2500000,
   "fund_eval": 2467269,
   "fund_pnl": -32731,
