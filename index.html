@@ -562,10 +562,10 @@
       // 8) 변동성 · 손익선
       const atrPart = (qf.atr_pct !== null && qf.atr_pct !== undefined) ? `ATR ${Number(qf.atr_pct).toFixed(1)}%` : '';
       const slPart = (qf.hard_stop_pct !== null && qf.hard_stop_pct !== undefined) ? `${Number(qf.hard_stop_pct).toFixed(1)}` : '-4.0';
-      const tpPart = (qf.target_tp_pct !== null && qf.target_tp_pct !== undefined) ? `+${Number(qf.target_tp_pct).toFixed(1)}%` : '+5.0%';
+      const tpPart = (qf.target_tp_pct !== null && qf.target_tp_pct !== undefined) ? `+${Number(qf.target_tp_pct).toFixed(1)}` : '+5.0';
       const riskHtml = atrPart
-        ? `<span>${escapeHtml(atrPart)} · ${escapeHtml(slPart)}/${escapeHtml(tpPart)}</span>`
-        : `<span>손절 ${escapeHtml(slPart)} · 트레일 ${escapeHtml(tpPart)}</span>`;
+        ? `<span>${escapeHtml(atrPart)} (${escapeHtml(slPart)}/${escapeHtml(tpPart)})</span>`
+        : `<span>${escapeHtml(slPart)}/${escapeHtml(tpPart)}%</span>`;
 
       // 9) 실적·공시 · 판정
       const qScore = (qf.quant_score !== null && qf.quant_score !== undefined) ? qf.quant_score : (ens && ens.quant_score);
@@ -601,6 +601,24 @@
           ${tile('실적·공시 · 판정', statusHtml)}
         </div>
       `;
+    }
+
+    function _compactFastRejectLabel(raw) {
+      const text = String(raw || '').trim();
+      if (!text) return '사전필터 제외';
+      const tokens = text.split(',').map(part => {
+        const s = part.trim();
+        if (!s) return '';
+        if (s.includes('역배열')) return '역배열 제외';
+        if (s.includes('20일선') && s.includes('하회')) return '20일선 하회';
+        if (s.includes('10일') && s.includes('미돌파')) return '10일 미돌파';
+        if (s.includes('20일') && s.includes('미돌파')) return '20일 미돌파';
+        if (/1주\s*단가/.test(s)) return '단가상한 초과';
+        if (/거시\s*시장\s*매수제한/.test(s)) return '폭락장 차단';
+        return s.length > 12 ? s.slice(0, 11) + '…' : s;
+      }).filter(Boolean);
+      const unique = [...new Set(tokens)];
+      return unique.length > 0 ? unique.slice(0, 2).join(' · ') : '사전필터 제외';
     }
 
     function renderKisWatchQuantFactors(item, ens, isParking) {
@@ -677,14 +695,15 @@
       // 8) 변동성 · 손익선
       const atrPart = (qf.atr_pct !== null && qf.atr_pct !== undefined) ? `ATR ${Number(qf.atr_pct).toFixed(1)}%` : '';
       const slPart = (qf.hard_stop_pct !== null && qf.hard_stop_pct !== undefined) ? `${Number(qf.hard_stop_pct).toFixed(1)}` : '-4.0';
-      const tpPart = (qf.target_tp_pct !== null && qf.target_tp_pct !== undefined) ? `+${Number(qf.target_tp_pct).toFixed(1)}%` : '+5.0%';
+      const tpPart = (qf.target_tp_pct !== null && qf.target_tp_pct !== undefined) ? `+${Number(qf.target_tp_pct).toFixed(1)}` : '+5.0';
       const riskHtml = atrPart
-        ? `<span>${escapeHtml(atrPart)} · ${escapeHtml(slPart)}/${escapeHtml(tpPart)}</span>`
-        : `<span>손절 ${escapeHtml(slPart)} · 트레일 ${escapeHtml(tpPart)}</span>`;
+        ? `<span>${escapeHtml(atrPart)} (${escapeHtml(slPart)}/${escapeHtml(tpPart)})</span>`
+        : `<span>${escapeHtml(slPart)}/${escapeHtml(tpPart)}%</span>`;
 
       // 9) 실적·공시 · 판정
       const isFatal = Boolean(qf.ai_fatal_risk || (ens && ens.ai_fatal_risk));
       const isDart = Boolean(qf.dart_risk || (ens && ens.dart_risk));
+      const hasNewsRisk = Boolean(qf.news_risk || (ens && ens.audit_badge && ens.audit_badge.includes('중대 악재')));
       const isEarn = Boolean(qf.earn_imminent);
       const isFr = Boolean(qf.fast_reject || (ens && ens.fast_reject));
       let statusHtml = '<span style="color:var(--text-sub);">이상없음 · 관제중</span>';
@@ -692,11 +711,14 @@
         statusHtml = '<span style="color:#f87171;">🚨 AI악재 차단</span>';
       } else if (isDart) {
         statusHtml = '<span style="color:#f87171;">🚨 DART공시 차단</span>';
+      } else if (hasNewsRisk) {
+        statusHtml = '<span style="color:#f87171;">🚨 뉴스악재 차단</span>';
       } else if (isEarn) {
         const ddTxt = (qf.earn_dday !== null && qf.earn_dday !== undefined) ? `D-${qf.earn_dday}` : '임박';
         statusHtml = `<span style="color:#fbbf24;">⏳ 실적 ${escapeHtml(ddTxt)}</span>`;
       } else if (isFr) {
-        statusHtml = `<span style="color:#fbbf24;">⚡ ${escapeHtml(frDetail || '사전필터 제외')}</span>`;
+        const compactFr = _compactFastRejectLabel(frDetail);
+        statusHtml = `<span style="color:#fbbf24;">⚡ ${escapeHtml(compactFr || '사전필터 제외')}</span>`;
       } else {
         const qPts = Number((qf.quant_score ?? (ens && ens.quant_score) ?? (ens && ens.score)) ?? 0);
         const catPts = Number((qf.ai_catalyst_score ?? (ens && ens.ai_catalyst_score)) ?? 0);
@@ -1322,7 +1344,7 @@
           const scoreBadgeLabel = isFastReject
             ? `⚡ 사전필터 관망 (정량 ${escapeHtml(frScoreDisp)}점 · AI 미호출)`
             : (isQuantDecides
-              ? `⚡ 퀀트 최종판정: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`
+              ? `⚡ 매수 퀀트판정: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`
               : `✨ AI 앙상블 종합: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`);
           const catVal = Number(ens.ai_catalyst_score || 0);
           const catChipHtml = ens.ai_fatal_risk
@@ -1332,8 +1354,8 @@
               : '');
 
           let badgeClass = 'badge-hold';
-          if (ensDec.includes('매수')) badgeClass = 'badge-buy';
-          else if (ensDec.includes('매도')) badgeClass = 'badge-sell';
+          if (ensDec.includes('매도') || ensDec.includes('차단') || ensDec.includes('악재') || (ens && (ens.ai_fatal_risk || ens.dart_risk))) badgeClass = 'badge-sell';
+          else if (ensDec.includes('매수')) badgeClass = 'badge-buy';
 
           return `
             <div class="holding-card">
@@ -1416,13 +1438,13 @@
         const isQuantHold = (ens.decision_engine === 'QUANT_DECIDES');
 
         let badgeClass = 'badge-hold';
-        if (ensDec.includes('매수') || ensDec.includes('추매')) badgeClass = 'badge-buy';
-        else if (ensDec.includes('매도')) badgeClass = 'badge-sell';
+        if (ensDec.includes('매도') || ensDec.includes('차단') || ensDec.includes('악재') || (ens && (ens.ai_fatal_risk || ens.dart_risk))) badgeClass = 'badge-sell';
+        else if (ensDec.includes('매수') || ensDec.includes('추매')) badgeClass = 'badge-buy';
 
         const decisionBadgeText = isParkingH
           ? '💵 현금파킹 ETF · 매수 시 자동 언파킹'
           : (isQuantHold
-            ? `⚡ 퀀트 최종판정: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`
+            ? `⚡ 보유 퀀트진단: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`
             : `🤖 AI 실시간 판단: ${escapeHtml(ensScore)}점 (${escapeHtml(ensDec)})`);
         const modelChipsHtml = isParkingH ? '' : renderModelChips(ens.models, consensus, ens.decision_engine);
 
