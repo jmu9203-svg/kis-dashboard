@@ -15,7 +15,58 @@
       "pnl_rate": 0.04,
       "eval_amt": 1073570,
       "marketCountry": "KR",
-      "currency": "KRW"
+      "currency": "KRW",
+      "is_parking_etf": true,
+      "rsi": 100.0,
+      "investor_summary": "외국인 -27주, 기관 -10,820주 | [5일누적 합계: 외인 +306주, 기관 +20,112주]",
+      "ai_ensemble": {
+        "decision": "분석 대기",
+        "score": "-",
+        "consensus": "분석 대기",
+        "models": [
+          {
+            "provider": "Google",
+            "model": "Gemini 3.5",
+            "score": "-",
+            "decision": "대기"
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": "-",
+            "decision": "대기"
+          }
+        ],
+        "reason": "실시간 AI 앙상블 분석 대기 중 (정기 브리핑 또는 /report 시 산출)",
+        "audit_badge": "⏳ 분석 대기",
+        "checked_at": "분석 전"
+      },
+      "quant_factors": {
+        "ma20": null,
+        "above_ma20": null,
+        "ma20_gap_pct": null,
+        "ma60": null,
+        "ma20_above_ma60": null,
+        "atr_pct": null,
+        "hard_stop_pct": -4.0,
+        "target_tp_pct": 5.0,
+        "breakout_10d": null,
+        "breakout_20d": null,
+        "vol_ratio_pct": null,
+        "candle_desc": "",
+        "wick_penalty": false,
+        "rs_alpha_pct": null,
+        "rsi": 100.0,
+        "flow_short": "외 -27 · 기 -1.1만",
+        "quant_score": null,
+        "ai_catalyst_score": null,
+        "req_buy_threshold": 75,
+        "ai_fatal_risk": false,
+        "dart_risk": false,
+        "earn_imminent": false,
+        "earn_dday": null,
+        "is_parking": true
+      }
     }
   ]
 }
