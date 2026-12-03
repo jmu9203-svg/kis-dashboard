@@ -47,9 +47,9 @@
       "date": "2026-12-03",
       "is_open": true,
       "is_trading_day": true,
-      "is_in_session": false,
-      "session_status": "🌙 장 마감 (23:30 개장)",
-      "session_color": "#94a3b8",
+      "is_in_session": true,
+      "session_status": "🟢 정규장 거래중",
+      "session_color": "#34d399",
       "reason": "평일 정상 개장일",
       "is_half_day": false,
       "daylight_saving": false,
@@ -69,7 +69,7 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 20.15,
+      "vix": 20.04,
       "idx_change": 3.29
     },
     "us": {
@@ -83,8 +83,8 @@
       "cutoff_text": "80점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 20.19,
-      "idx_change": -0.73
+      "vix": 20.06,
+      "idx_change": -0.67
     }
   },
   "realized_pnl": {
@@ -96,7 +96,7 @@
     "total_krw": -30199,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-03 23:06:28"
+    "updated_at": "2026-12-03 23:30:22"
   },
   "realized_pnl_krw": -30199,
   "watchdog": {
@@ -108,7 +108,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-03 23:17:53"
+    "checked_at": "2026-12-03 23:29:58"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -118,10 +118,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-03 23:17:53",
+  "updated_at": "2026-12-03 23:29:58",
   "market_status": "정규장 마감 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "74% (⚡ 충전 중, 24.8°C)",
+  "battery": "83% (⚡ 충전 중, 24.7°C)",
   "budget_limit": 2500000,
   "fund_eval": 2467269,
   "fund_pnl": -32731,
@@ -255,7 +255,7 @@
         "atr_pct": 1.8,
         "hard_stop_pct": -4.0,
         "target_tp_pct": 5.0,
-        "rs_alpha_pct": -2.5,
+        "rs_alpha_pct": -1.8,
         "flow_short": "외 -716 · 기 -24.3만",
         "quant_score": 41,
         "ai_catalyst_score": 0,
@@ -322,7 +322,7 @@
         "atr_pct": 1.8,
         "hard_stop_pct": -4.0,
         "target_tp_pct": 5.0,
-        "rs_alpha_pct": -3.4,
+        "rs_alpha_pct": -2.7,
         "flow_short": "외 +17.8만 · 기 -23.2만",
         "quant_score": 41,
         "ai_catalyst_score": 0,
@@ -389,7 +389,7 @@
         "atr_pct": 1.42,
         "hard_stop_pct": -4.0,
         "target_tp_pct": 5.0,
-        "rs_alpha_pct": -1.4,
+        "rs_alpha_pct": -0.7,
         "flow_short": "외 +14.1만 · 기 -77.3만",
         "quant_score": 46,
         "ai_catalyst_score": 0,
@@ -456,7 +456,7 @@
         "atr_pct": 1.28,
         "hard_stop_pct": -4.0,
         "target_tp_pct": 5.0,
-        "rs_alpha_pct": -0.1,
+        "rs_alpha_pct": 0.6,
         "flow_short": "외 +5.1만 · 기 -22.8만",
         "quant_score": 57,
         "ai_catalyst_score": 0,
