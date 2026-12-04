@@ -1,6 +1,6 @@
 {
   "account_no": "10154692-01",
-  "mkt_val_krw": 463400,
+  "mkt_val_krw": 466900,
   "tot_pchs_krw": 478800,
   "mkt_val_usd": 0.0,
   "tot_pchs_usd": 0.0,
@@ -62,7 +62,7 @@
   "market_regime": {},
   "realized_pnl": {
     "ok": true,
-    "source": "kis_api",
+    "source": "kis_api_cached",
     "kr_krw": 243,
     "us_krw": -30049,
     "offset_krw": 0,
@@ -73,15 +73,15 @@
   },
   "realized_pnl_krw": -29806,
   "watchdog": {
-    "status": "HEALTHY",
+    "status": "WARNING",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "circuit_breaker_tripped": false,
     "circuit_breaker_limit_pct": -3.5,
     "daily_pnl_krw": -3650,
     "daily_pnl_pct": -0.15,
-    "anomaly_count": 0,
+    "anomaly_count": 1,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-04 19:05:57"
+    "checked_at": "2026-12-04 19:22:06"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -91,21 +91,21 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-04 19:05:57",
+  "updated_at": "2026-12-04 19:22:07",
   "market_status": "정규장 마감 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "62% (🔋 배터리 사용 중, 21.6°C)",
+  "battery": "61% (🔋 배터리 사용 중, 21.0°C)",
   "budget_limit": 2500000,
-  "fund_eval": 2450976,
-  "fund_pnl": -49024,
-  "fund_pnl_pct": -1.96,
-  "stock_eval": 463400,
+  "fund_eval": 2454476,
+  "fund_pnl": -45524,
+  "fund_pnl_pct": -1.82,
+  "stock_eval": 466900,
   "stock_pchs": 478800,
-  "stock_pnl": -15400,
-  "stock_pnl_pct": -3.22,
-  "stock_pnl_on_fund_pct": -0.62,
+  "stock_pnl": -11900,
+  "stock_pnl_pct": -2.49,
+  "stock_pnl_on_fund_pct": -0.48,
   "d2_cash": 1784697,
-  "actual_tot_eval": 2450976,
+  "actual_tot_eval": 2454476,
   "usable_cash": 1190032,
   "excess_amt": 0,
   "rebalance_mode": false,
@@ -116,10 +116,10 @@
       "code": "028050",
       "name": "삼성E&A",
       "qty": 7,
-      "pnl_rate": -3.21,
-      "cur_price": 66200,
+      "pnl_rate": -2.49,
+      "cur_price": 66700,
       "avg_price": 68400,
-      "eval_amt": 463400,
+      "eval_amt": 466900,
       "marketCountry": "KR",
       "currency": "KRW"
     }
@@ -130,14 +130,14 @@
       "name": "TIGER 미국S&P500",
       "role": "주식 목표 25%에서 기존 국내 위험자산 차감",
       "marketCountry": "KR",
-      "qty": 0
+      "qty": null
     },
     {
       "code": "357870",
       "name": "TIGER CD금리투자KIS(합성)",
       "role": "현금 하한을 남긴 잔여 온주",
       "marketCountry": "KR",
-      "qty": 0
+      "qty": null
     }
   ],
   "last_rotation": {},
@@ -163,5 +163,5 @@
     ]
   },
   "morning_research": {},
-  "balance_confirmed": true
+  "balance_confirmed": false
 }
