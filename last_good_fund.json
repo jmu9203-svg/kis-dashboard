@@ -61,7 +61,7 @@
         "target_tp_pct": 5.0,
         "breakout_10d": true,
         "breakout_20d": false,
-        "vol_ratio_pct": 157.0,
+        "vol_ratio_pct": 155.0,
         "candle_desc": "⚠️ 윗꼬리 발생 (고점 69,400원 대비 +2.5% 윗꼬리 후퇴 — 단기 차익매물 출회)",
         "wick_penalty": true,
         "rs_alpha_pct": 5.2,
