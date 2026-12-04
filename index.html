@@ -6,13 +6,13 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>한투 단기 투자 운용 대시보드</title>
+  <title>한투 투자 운용 대시보드</title>
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="한투 단기운용">
+  <meta name="apple-mobile-web-app-title" content="한투 투자 운용">
   <meta name="theme-color" content="#0d1117">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <style>
@@ -176,16 +176,16 @@
 <body>
   <!-- Top Family Navigation (Unified 4 Sites) -->
   <div class="nav-tabs">
-    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item active">💼 한투 단기</a>
-    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item">💙 토스 중장기</a>
+    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item active">💼 한투 계좌</a>
+    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item">💙 토스 스윙</a>
     <a href="https://jmu9203-svg.github.io/dividend-calendar/" class="nav-tab-item">📅 배당 관리</a>
     <a href="https://jmu9203-svg.github.io/system-architecture/" class="nav-tab-item">🧠 전략 백서</a>
   </div>
 
   <div class="header">
     <div class="title-group">
-      <h1>한투 단기 투자 운용 <span class="kis-tag">퀀트 자율</span></h1>
-      <p>한국투자증권(10154692) · 국내 18종 추세돌파 단기 스윙 퀀트 자율 운용</p>
+      <h1>한투 투자 운용 <span class="kis-tag" id="kisModeBadge">국내 원화</span></h1>
+      <p id="kisModeDescription">한국투자증권 계좌 현황</p>
     </div>
     <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
       <div class="status-badge" style="background: var(--pill-bg); border: 1px solid var(--card-border); color: var(--text-main);">
@@ -286,25 +286,25 @@
         <div class="strategy-col">
           <div class="strategy-col-header">
             <span class="strategy-col-title" id="mpKrwTitle">국내 원화 운용</span>
-            <span class="strategy-col-verdict" id="mpKrwVerdict">10:00~14:30 · 15분 스나이퍼</span>
+            <span class="strategy-col-verdict" id="mpKrwVerdict">조회 중</span>
           </div>
           <div class="strategy-col-desc" id="mpKrwDetail">
-            KR 18종 10일 신고가 돌파 + MA20 추세청산 (종목당 50만 / 불타기 75만 · 유휴현금 459580 자동 파킹)
+            운용 기준 조회 중
           </div>
         </div>
         <div class="strategy-col">
           <div class="strategy-col-header">
             <span class="strategy-col-title" id="mpUsdTitle" style="color: #34d399;">해외 익스포저 운용</span>
-            <span class="strategy-col-verdict" id="mpUsdVerdict" style="color: #34d399;">국내상장 미국 ETF 4종</span>
+            <span class="strategy-col-verdict" id="mpUsdVerdict" style="color: #34d399;">조회 중</span>
           </div>
           <div class="strategy-col-desc" id="mpUsdDetail">
-            한투 계좌는 국내 18종 추세돌파에 집중하며 미국 직투는 비활성(토스 계좌 독립 운용)
+            운용 기준 조회 중
           </div>
         </div>
       </div>
 
       <div class="strategy-footer">
-        <span id="healthPrescription">KR 18종(고정 + 순환감시) 10일 돌파 · MA20 이탈 청산 가동</span>
+        <span id="healthPrescription">운용 기준 조회 중</span>
         <span>🛡️ 마찰비용 제어 가드레일 가동</span>
       </div>
     </div>
@@ -325,8 +325,8 @@
     <button class="tab-btn active" onclick="setFilter('ALL', this)">전체 종목</button>
     <button class="tab-btn" onclick="setFilter('KR', this)">국내 주식</button>
     <button class="tab-btn" onclick="setFilter('US', this)">해외 주식</button>
-    <button class="tab-btn" onclick="setFilter('BASKET', this)">감시 종목</button>
-    <button class="tab-btn" onclick="setFilter('RESEARCH', this)">🌅 모닝 리서치</button>
+    <button class="tab-btn" id="basketTab" onclick="setFilter('BASKET', this)">감시 종목</button>
+    <button class="tab-btn" id="researchTab" onclick="setFilter('RESEARCH', this)">🌅 모닝 리서치</button>
   </div>
 
   <div class="section-title">
@@ -1046,7 +1046,34 @@
       }
     }
 
+    function renderMonthlyHoldings(d, container) {
+      const basket = currentFilter === 'BASKET';
+      const rows = basket ? d.watch_list || [] : (d.holdings || []).filter(h =>
+        currentFilter === 'ALL' || (h.marketCountry || 'KR') === currentFilter);
+      document.getElementById('sectionTitleText').textContent = basket ? '월간 배분 ETF' : '계좌 보유 종목';
+      document.getElementById('holdingCount').textContent = rows.length + '종목' +
+        (d.balance_confirmed ? '' : ' · 잔고 확인 대기');
+      container.innerHTML = rows.map(item => {
+        const qty = item.qty == null ? '수량 확인 대기' : Number(item.qty).toLocaleString() + '주 보유';
+        const amount = item.currency === 'USD' ? '$' + Number(item.eval_amt).toFixed(2)
+          : Number(item.eval_amt).toLocaleString() + '원';
+        const detail = basket ? item.role : amount + ' · 평가손익 ' + Number(item.pnl_rate).toFixed(2) + '%';
+        return `<div class="holding-card"><div class="holding-top"><div>
+          <span class="stock-name">${escapeHtml(item.name)}</span> <span class="stock-code">${escapeHtml(item.code)}</span>
+          <div class="stock-qty">${qty}</div></div><div class="stock-val-box">${escapeHtml(detail)}</div></div></div>`;
+      }).join('') || `<div class="empty-state-box">${d.balance_confirmed ? '해당 보유 종목이 없습니다.' : '잔고 확인 대기 중입니다.'}</div>`;
+    }
+
     function renderData(d) {
+      const monthly = d.strategy_summary?.strategy_mode === 'monthly_low_volatility';
+      document.getElementById('kisModeBadge').textContent = monthly ? '월간 자산배분' : '퀀트 자율';
+      document.getElementById('kisModeDescription').textContent = monthly
+        ? '한국투자증권 · 국내 상장 S&P500·CD금리 ETF' : '한국투자증권 · 국내 추세돌파 단기 스윙';
+      document.getElementById('basketTab').textContent = monthly ? '월간 배분 ETF' : '감시 종목';
+      document.getElementById('researchTab').style.display = monthly ? 'none' : '';
+      document.getElementById('marketRegimeBar').style.display = monthly ? 'none' : 'flex';
+      document.getElementById('mpUsdTitle').textContent = monthly ? 'CD금리 ETF' : '해외 익스포저 운용';
+      if (monthly && currentFilter === 'RESEARCH') currentFilter = 'ALL';
       document.getElementById('accountNoTag').textContent = '계좌: ' + (d.account_no || '10154692-01');
       if (d.battery) {
         const bShort = '🔋 ' + (d.battery.includes(' ') ? d.battery.split(' ')[0] : d.battery);
@@ -1056,7 +1083,7 @@
       
       // 실시간 마켓 세션 및 헤더 배지 동기화
       updateMarketSessionDisplay(d.market_calendar);
-      renderMarketRegimeBar(d.market_regime);
+      if (!monthly) renderMarketRegimeBar(d.market_regime);
       if (d.updated_at && document.getElementById('watchdogSyncAge')) {
         const parsed = new Date(d.updated_at.replace(' ', 'T'));
         if (!isNaN(parsed.getTime())) {
@@ -1127,7 +1154,7 @@
         const badgeEl = document.getElementById('healthGradeBadge');
         const isGood = sc >= 85;
         cardEl.style.borderLeftColor = isGood ? '#10b981' : '#fbbf24';
-        badgeEl.textContent = `${sc}점 (${hInfo.grade || '우수'})`;
+        badgeEl.textContent = monthly ? hInfo.grade : `${sc}점 (${hInfo.grade || '우수'})`;
         const diags = (hInfo.diagnoses || []).map(dg => `• ${escapeHtml(dg)}`).join('<br>');
         document.getElementById('healthDiagnoses').innerHTML = diags;
         const rx = (hInfo.prescriptions || []).join(' / ') || '국내 및 미국 우량주 퀀트 타점 포착 시 분할 매수 대기';
@@ -1144,6 +1171,10 @@
       }
 
       const hList = document.getElementById('holdingsList');
+      if (monthly) {
+        renderMonthlyHoldings(d, hList);
+        return;
+      }
 
       // 1. AI 감시 종목 탭
       // 0. 장전 AI 모닝 리서치 & 어닝 인텔 뷰
