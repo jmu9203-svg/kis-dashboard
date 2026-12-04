@@ -1,6 +1,6 @@
 {
   "d2_cash": 711172,
-  "actual_tot_eval": 2455326,
+  "actual_tot_eval": 2453926,
   "usable_cash": 711172,
   "net_krw_cash": 711172,
   "usd_cash": 153.58,
@@ -10,134 +10,23 @@
       "code": "028050",
       "name": "삼성E&A",
       "qty": 7,
+      "pnl_rate": -2.63,
+      "cur_price": 66600,
       "avg_price": 68400,
-      "cur_price": 66800,
-      "pnl_rate": -2.33,
-      "eval_amt": 467600,
+      "eval_amt": 466200,
       "marketCountry": "KR",
-      "currency": "KRW",
-      "is_parking_etf": false,
-      "rsi": 61.1,
-      "investor_summary": "외국인 -59,609주, 기관 +41,743주 | [5일누적 합계: 외인 +488,861주, 기관 -1,072,609주]",
-      "ai_ensemble": {
-        "decision": "관망",
-        "score": 65,
-        "consensus": "2사 AI 리스크 통과 (촉매 +4점)",
-        "models": [
-          {
-            "provider": "Google",
-            "model": "Gemini 3.5",
-            "score": 87,
-            "decision": "통과",
-            "fatal_risk": false,
-            "catalyst_score": 4
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
-            "score": 84,
-            "decision": "통과",
-            "fatal_risk": false,
-            "catalyst_score": 3
-          }
-        ],
-        "reason": "삼성E&A가 3.6조 규모 화공플랜트 수주와 신용등급 회복으로 실적 기대감이 상승했으며, 기술적 측면에서도 20일선 위에서 강세를 유지하고 거래량이 크게 확대되었습니다. 다만 윗꼬리 형성 등 단기 차익 매물 존재와 외국인 순매도 압력으로 변동성은 여전히 주의해야 합니다.",
-        "audit_badge": "⚡ 퀀트 보유 유지 (정량 61점 + AI촉매 +4점 = 65점 | 익절·손절 퀀트 규칙 관제)",
-        "checked_at": "2026-12-04 13:30:24",
-        "quant_score": 61,
-        "decision_engine": "QUANT_DECIDES",
-        "ai_catalyst_score": 4,
-        "ai_fatal_risk": false,
-        "dart_risk": false
-      },
-      "quant_factors": {
-        "ma20": 62845.0,
-        "above_ma20": true,
-        "ma20_gap_pct": 6.3,
-        "ma60": 55848.0,
-        "ma20_above_ma60": true,
-        "atr_pct": 6.64,
-        "hard_stop_pct": -4.0,
-        "target_tp_pct": 5.0,
-        "breakout_10d": false,
-        "breakout_20d": false,
-        "vol_ratio_pct": 154.0,
-        "candle_desc": "⚠️ 윗꼬리 발생 (고점 69,400원 대비 +3.7% 윗꼬리 후퇴 — 단기 차익매물 출회)",
-        "wick_penalty": true,
-        "rs_alpha_pct": 4.6,
-        "rsi": 61.1,
-        "flow_short": "외 -6.0만 · 기 +4.2만",
-        "quant_score": 61,
-        "ai_catalyst_score": 4,
-        "req_buy_threshold": 75,
-        "ai_fatal_risk": false,
-        "dart_risk": false,
-        "earn_imminent": false,
-        "earn_dday": null,
-        "is_parking": false
-      }
+      "currency": "KRW"
     },
     {
       "code": "459580",
       "name": "KODEX CD금리액티브(합성)",
       "qty": 1,
-      "avg_price": 1073072,
-      "cur_price": 1073675,
       "pnl_rate": 0.05,
+      "cur_price": 1073675,
+      "avg_price": 1073072,
       "eval_amt": 1073675,
       "marketCountry": "KR",
-      "currency": "KRW",
-      "is_parking_etf": true,
-      "rsi": 100.0,
-      "investor_summary": "외국인 +26주, 기관 +8,127주 | [5일누적 합계: 외인 +352주, 기관 +6,310주]",
-      "ai_ensemble": {
-        "decision": "분석 대기",
-        "score": "-",
-        "consensus": "분석 대기",
-        "models": [
-          {
-            "provider": "Google",
-            "model": "Gemini 3.5",
-            "score": "-",
-            "decision": "대기"
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
-            "score": "-",
-            "decision": "대기"
-          }
-        ],
-        "reason": "실시간 AI 앙상블 분석 대기 중 (정기 브리핑 또는 /report 시 산출)",
-        "audit_badge": "⏳ 분석 대기",
-        "checked_at": "분석 전"
-      },
-      "quant_factors": {
-        "ma20": null,
-        "above_ma20": null,
-        "ma20_gap_pct": null,
-        "ma60": null,
-        "ma20_above_ma60": null,
-        "atr_pct": null,
-        "hard_stop_pct": -4.0,
-        "target_tp_pct": 5.0,
-        "breakout_10d": null,
-        "breakout_20d": null,
-        "vol_ratio_pct": null,
-        "candle_desc": "",
-        "wick_penalty": false,
-        "rs_alpha_pct": null,
-        "rsi": 100.0,
-        "flow_short": "외 +26 · 기 +8.1천",
-        "quant_score": null,
-        "ai_catalyst_score": null,
-        "req_buy_threshold": 75,
-        "ai_fatal_risk": false,
-        "dart_risk": false,
-        "earn_imminent": false,
-        "earn_dday": null,
-        "is_parking": true
-      }
+      "currency": "KRW"
     }
   ]
 }
