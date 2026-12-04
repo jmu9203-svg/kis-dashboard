@@ -1,6 +1,6 @@
 {
   "account_no": "10154692-01",
-  "mkt_val_krw": 1546880,
+  "mkt_val_krw": 1547575,
   "tot_pchs_krw": 1551872,
   "mkt_val_usd": 0.0,
   "tot_pchs_usd": 0.0,
@@ -12,7 +12,7 @@
     "score": 95,
     "grade": "매우 우수",
     "diagnoses": [
-      "실전 자산 2,460,931원 (국내 활성 1종목 · 파킹 ETF 1종 / 해외 0종목 | 평가 비중 62.9% · 가용 현금 37.1%)",
+      "실전 자산 2,461,626원 (국내 활성 1종목 · 파킹 ETF 1종 / 해외 0종목 | 평가 비중 62.9% · 가용 현금 37.1%)",
       "신규매수·추매·익절·손절 전 구간 퀀트 최종판단(Quant-Decides) + 2사 AI 뉴스/DART 치명적 악재 거부권·촉매(±5점) + 08:30 하이브리드 로테이션 가동"
     ],
     "prescriptions": [
@@ -118,21 +118,21 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-04 13:30:58",
+  "updated_at": "2026-12-04 13:31:18",
   "market_status": "장중 실시간 감시 & 매매 가동 중",
   "is_market_open": true,
   "battery": "75% (🔋 배터리 사용 중, 21.0°C)",
   "budget_limit": 2500000,
-  "fund_eval": 2460931,
-  "fund_pnl": -39069,
-  "fund_pnl_pct": -1.56,
-  "stock_eval": 1546880,
+  "fund_eval": 2461626,
+  "fund_pnl": -38374,
+  "fund_pnl_pct": -1.53,
+  "stock_eval": 1547575,
   "stock_pchs": 1551872,
-  "stock_pnl": -4992,
-  "stock_pnl_pct": -0.32,
-  "stock_pnl_on_fund_pct": -0.2,
+  "stock_pnl": -4297,
+  "stock_pnl_pct": -0.28,
+  "stock_pnl_on_fund_pct": -0.17,
   "d2_cash": 711172,
-  "actual_tot_eval": 2460931,
+  "actual_tot_eval": 2461626,
   "usable_cash": 711172,
   "excess_amt": 0,
   "rebalance_mode": false,
@@ -144,9 +144,9 @@
       "name": "삼성E&A",
       "qty": 7,
       "avg_price": 68400,
-      "cur_price": 67600,
-      "pnl_rate": -1.16,
-      "eval_amt": 473200,
+      "cur_price": 67700,
+      "pnl_rate": -1.02,
+      "eval_amt": 473900,
       "marketCountry": "KR",
       "currency": "KRW",
       "is_parking_etf": false,
@@ -186,7 +186,7 @@
       "quant_factors": {
         "ma20": 62885.0,
         "above_ma20": true,
-        "ma20_gap_pct": 7.5,
+        "ma20_gap_pct": 7.7,
         "ma60": 55861.0,
         "ma20_above_ma60": true,
         "atr_pct": 6.64,
@@ -215,9 +215,9 @@
       "name": "KODEX CD금리액티브(합성)",
       "qty": 1,
       "avg_price": 1073072,
-      "cur_price": 1073680,
+      "cur_price": 1073675,
       "pnl_rate": 0.05,
-      "eval_amt": 1073680,
+      "eval_amt": 1073675,
       "marketCountry": "KR",
       "currency": "KRW",
       "is_parking_etf": true,
@@ -303,7 +303,7 @@
         "fast_reject_detail": "20일선(MA20) 하회",
         "reason": "차단 사유: 20일선(MA20) 하회 — 진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
         "audit_badge": "⚡ 정량 사전필터 차단 (20일선(MA20) 하회 · 정량 43점 · AI 미호출)",
-        "checked_at": "2026-12-04 11:31:18",
+        "checked_at": "2026-12-04 13:31:14",
         "quant_score": 43,
         "decision_engine": "QUANT_DECIDES",
         "ai_catalyst_score": 0,
@@ -337,15 +337,15 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "20일선(MA20) 하회",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
     {
       "code": "381170",
       "name": "TIGER 미국테크TOP10 INDXX",
-      "price": 26530,
-      "change_rate": -2.64,
+      "price": 26535,
+      "change_rate": -2.62,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "미국증시·글로벌빅테크",
@@ -370,7 +370,7 @@
         "fast_reject_detail": "20일선(MA20) 하회",
         "reason": "차단 사유: 20일선(MA20) 하회 — 진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
         "audit_badge": "⚡ 정량 사전필터 차단 (20일선(MA20) 하회 · 정량 41점 · AI 미호출)",
-        "checked_at": "2026-12-04 11:31:16",
+        "checked_at": "2026-12-04 13:31:11",
         "quant_score": 41,
         "decision_engine": "QUANT_DECIDES",
         "ai_catalyst_score": 0,
@@ -404,7 +404,7 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "20일선(MA20) 하회",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -437,7 +437,7 @@
         "fast_reject_detail": "20일선(MA20) 하회",
         "reason": "차단 사유: 20일선(MA20) 하회 — 진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
         "audit_badge": "⚡ 정량 사전필터 차단 (20일선(MA20) 하회 · 정량 41점 · AI 미호출)",
-        "checked_at": "2026-12-04 11:31:13",
+        "checked_at": "2026-12-04 13:31:08",
         "quant_score": 41,
         "decision_engine": "QUANT_DECIDES",
         "ai_catalyst_score": 0,
@@ -471,7 +471,7 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "20일선(MA20) 하회",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -504,7 +504,7 @@
         "fast_reject_detail": "20일선(MA20) 하회",
         "reason": "차단 사유: 20일선(MA20) 하회 — 진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
         "audit_badge": "⚡ 정량 사전필터 차단 (20일선(MA20) 하회 · 정량 57점 · AI 미호출)",
-        "checked_at": "2026-12-04 11:31:15",
+        "checked_at": "2026-12-04 13:31:03",
         "quant_score": 57,
         "decision_engine": "QUANT_DECIDES",
         "ai_catalyst_score": 0,
@@ -538,7 +538,7 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "20일선(MA20) 하회",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -605,15 +605,15 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60)",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
     {
       "code": "091160",
       "name": "KODEX 반도체",
-      "price": 95980,
-      "change_rate": -3.28,
+      "price": 96005,
+      "change_rate": -3.26,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "반도체·IT하드웨어",
@@ -672,7 +672,7 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60)",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -739,15 +739,15 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60)",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
     {
       "code": "102110",
       "name": "TIGER 200",
-      "price": 84300,
-      "change_rate": -2.76,
+      "price": 84335,
+      "change_rate": -2.72,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "기타·분산섹터",
@@ -782,7 +782,7 @@
       "quant_factors": {
         "ma20": 79890.0,
         "above_ma20": true,
-        "ma20_gap_pct": 5.5,
+        "ma20_gap_pct": 5.6,
         "ma60": 92805.0,
         "ma20_above_ma60": false,
         "rsi": 51.7,
@@ -806,7 +806,7 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60)",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -873,7 +873,7 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60)",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -940,7 +940,7 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 20일선(MA20) 하회",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -1007,15 +1007,15 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 10일 신고가 미돌파",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
     {
       "code": "041510",
       "name": "에스엠",
-      "price": 93900,
-      "change_rate": -3.69,
+      "price": 94000,
+      "change_rate": -3.59,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "기타·분산섹터",
@@ -1050,7 +1050,7 @@
       "quant_factors": {
         "ma20": 89350.0,
         "above_ma20": true,
-        "ma20_gap_pct": 5.1,
+        "ma20_gap_pct": 5.2,
         "ma60": 83795.0,
         "ma20_above_ma60": true,
         "rsi": 55.5,
@@ -1074,7 +1074,7 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 10일 신고가 미돌파",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -1141,14 +1141,14 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 10일 신고가 미돌파",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
     {
       "code": "028050",
       "name": "삼성E&A",
-      "price": 67600,
+      "price": 67700,
       "change_rate": 2.74,
       "marketCountry": "KR",
       "currency": "KRW",
@@ -1162,7 +1162,7 @@
       "rsi": 62.2,
       "is_held": true,
       "held_qty": 7,
-      "pnl_rate": -1.16,
+      "pnl_rate": -1.02,
       "status_tag": "포트폴리오 보유 중 📦",
       "action_status": "보유 홀딩 관망 💎",
       "ai_ensemble": {
@@ -1199,7 +1199,7 @@
       "quant_factors": {
         "ma20": 62885.0,
         "above_ma20": true,
-        "ma20_gap_pct": 7.5,
+        "ma20_gap_pct": 7.7,
         "ma60": 55861.0,
         "ma20_above_ma60": true,
         "rsi": 62.2,
@@ -1223,15 +1223,15 @@
         "earn_dday": null,
         "fast_reject": false,
         "fast_reject_detail": "",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
     {
       "code": "066570",
       "name": "LG전자",
-      "price": 155800,
-      "change_rate": -5.0,
+      "price": 155700,
+      "change_rate": -5.06,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "반도체·IT하드웨어",
@@ -1266,7 +1266,7 @@
       "quant_factors": {
         "ma20": 140785.0,
         "above_ma20": true,
-        "ma20_gap_pct": 10.7,
+        "ma20_gap_pct": 10.6,
         "ma60": 169437.0,
         "ma20_above_ma60": false,
         "rsi": 54.3,
@@ -1290,15 +1290,15 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60)",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
     {
       "code": "000270",
       "name": "기아",
-      "price": 100100,
-      "change_rate": 1.11,
+      "price": 100000,
+      "change_rate": 1.01,
       "marketCountry": "KR",
       "currency": "KRW",
       "sector": "자동차·모빌리티",
@@ -1316,15 +1316,15 @@
       "action_status": "진입 타점 추적 중 📡",
       "ai_ensemble": {
         "decision": "관망",
-        "score": 64,
+        "score": 46,
         "consensus": "정량 사전필터 (AI 미호출)",
         "models": [],
         "fast_reject": true,
-        "fast_reject_detail": "중기 역배열(MA20<MA60)",
-        "reason": "차단 사유: 중기 역배열(MA20<MA60) — 진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
-        "audit_badge": "⚡ 정량 사전필터 차단 (중기 역배열(MA20<MA60) · 정량 64점 · AI 미호출)",
-        "checked_at": "2026-12-04 11:31:10",
-        "quant_score": 64,
+        "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60)",
+        "reason": "차단 사유: 거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60) — 진입 필수 요건 미충족으로 AI 호출을 생략하고 관망합니다.",
+        "audit_badge": "⚡ 정량 사전필터 차단 (거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60) · 정량 46점 · AI 미호출)",
+        "checked_at": "2026-12-04 13:30:59",
+        "quant_score": 46,
         "decision_engine": "QUANT_DECIDES",
         "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
@@ -1333,7 +1333,7 @@
       "quant_factors": {
         "ma20": 94815.0,
         "above_ma20": true,
-        "ma20_gap_pct": 5.6,
+        "ma20_gap_pct": 5.5,
         "ma60": 106257.0,
         "ma20_above_ma60": false,
         "rsi": 53.7,
@@ -1348,7 +1348,7 @@
         "target_tp_pct": 5.0,
         "rs_alpha_pct": -6.9,
         "flow_short": "외 -5.1만 · 기 +1.2만",
-        "quant_score": 64,
+        "quant_score": 46,
         "ai_catalyst_score": 0,
         "req_buy_threshold": 75,
         "ai_fatal_risk": false,
@@ -1356,8 +1356,8 @@
         "earn_imminent": false,
         "earn_dday": null,
         "fast_reject": true,
-        "fast_reject_detail": "중기 역배열(MA20<MA60)",
-        "max_share_price_krw": 492186,
+        "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60)",
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -1424,7 +1424,7 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단))",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
@@ -1491,14 +1491,14 @@
         "earn_dday": null,
         "fast_reject": true,
         "fast_reject_detail": "거시 시장 매수제한(🚨 패닉 폭락장 (당일 장중 실시간 코스피200 -2.64% 급락 — 당일 신규매수 전면 차단)), 중기 역배열(MA20<MA60)",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": false
       }
     },
     {
       "code": "459580",
       "name": "KODEX CD금리액티브(합성)",
-      "price": 1073680,
+      "price": 1073675,
       "change_rate": 0.01,
       "marketCountry": "KR",
       "currency": "KRW",
@@ -1564,7 +1564,7 @@
         "earn_dday": null,
         "fast_reject": false,
         "fast_reject_detail": "",
-        "max_share_price_krw": 492186,
+        "max_share_price_krw": 492325,
         "is_parking": true
       }
     }
