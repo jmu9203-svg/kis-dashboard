@@ -31,7 +31,7 @@
     "kr": {
       "success": true,
       "market": "KR",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "is_open": false,
       "is_trading_day": false,
       "is_in_session": false,
@@ -69,7 +69,7 @@
     "total_krw": -29806,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-05 23:46:01"
+    "updated_at": "2026-12-06 00:08:33"
   },
   "realized_pnl_krw": -29806,
   "watchdog": {
@@ -81,7 +81,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-05 23:57:15"
+    "checked_at": "2026-12-06 00:08:32"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -91,10 +91,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-05 23:57:15",
+  "updated_at": "2026-12-06 00:08:32",
   "market_status": "주말 휴장 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "33% (⚡ 충전 중, 27.1°C)",
+  "battery": "44% (⚡ 충전 중, 30.0°C)",
   "budget_limit": 2500000,
   "fund_eval": 2450976,
   "fund_pnl": -49024,
