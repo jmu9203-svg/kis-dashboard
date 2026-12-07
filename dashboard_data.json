@@ -4,7 +4,7 @@
   "tot_pchs_krw": 478800,
   "mkt_val_usd": 0.0,
   "tot_pchs_usd": 0.0,
-  "krw_cash": 1190890,
+  "krw_cash": 1785555,
   "net_krw_cash": 1785555,
   "usd_cash": 153.69,
   "fx_rate": 1317.3,
@@ -69,7 +69,7 @@
     "total_krw": -29806,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-08 00:48:49"
+    "updated_at": "2026-12-08 00:53:54"
   },
   "realized_pnl_krw": -29806,
   "watchdog": {
@@ -81,7 +81,7 @@
     "daily_pnl_pct": -0.54,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-08 00:48:49"
+    "checked_at": "2026-12-08 00:53:48"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -91,7 +91,7 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-08 00:48:49",
+  "updated_at": "2026-12-08 00:53:53",
   "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "84% (⚡ 충전 중, 24.6°C)",
@@ -106,7 +106,7 @@
   "stock_pnl_on_fund_pct": -0.28,
   "d2_cash": 1785555,
   "actual_tot_eval": 2459811,
-  "usable_cash": 1190890,
+  "usable_cash": 1785555,
   "excess_amt": 0,
   "rebalance_mode": false,
   "rebalance_deadline": "2026-11-06",
