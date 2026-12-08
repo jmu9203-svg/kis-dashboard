@@ -1,10 +1,10 @@
 {
   "account_no": "10154692-01",
-  "mkt_val_krw": 477400,
+  "mkt_val_krw": 476000,
   "tot_pchs_krw": 478800,
   "mkt_val_usd": 0.0,
   "tot_pchs_usd": 0.0,
-  "krw_cash": 1785555,
+  "krw_cash": 1714785,
   "net_krw_cash": 1785555,
   "usd_cash": 153.69,
   "fx_rate": 1315.2,
@@ -14,7 +14,8 @@
       "한투 월간 ETF 배분",
       "자동매매 ON · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.",
       "357870 잔여 온주 · 원화 하한은 평가액의 2%와 5만 원 중 큰 금액",
-      "2026-12 진행 중"
+      "2026-12 진행 중",
+      "확인 중인 주문 360750 매수 3주"
     ],
     "prescriptions": [
       "매월 첫 국내 거래일부터 매도 체결을 확인한 뒤 매수합니다."
@@ -80,11 +81,11 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "circuit_breaker_tripped": false,
     "circuit_breaker_limit_pct": -3.5,
-    "daily_pnl_krw": 7000,
-    "daily_pnl_pct": 0.28,
+    "daily_pnl_krw": 5600,
+    "daily_pnl_pct": 0.23,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-08 11:36:11"
+    "checked_at": "2026-12-08 11:43:48"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,22 +95,22 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-08 11:36:11",
+  "updated_at": "2026-12-08 11:43:48",
   "market_status": "장중 실시간 감시 & 매매 가동 중",
   "is_market_open": true,
   "battery": "82% (🔋 배터리 사용 중, 23.3°C)",
   "budget_limit": 2500000,
-  "fund_eval": 2465088,
-  "fund_pnl": -34912,
-  "fund_pnl_pct": -1.4,
-  "stock_eval": 477400,
+  "fund_eval": 2463688,
+  "fund_pnl": -36312,
+  "fund_pnl_pct": -1.45,
+  "stock_eval": 476000,
   "stock_pchs": 478800,
-  "stock_pnl": -1400,
-  "stock_pnl_pct": -0.29,
-  "stock_pnl_on_fund_pct": -0.06,
+  "stock_pnl": -2800,
+  "stock_pnl_pct": -0.58,
+  "stock_pnl_on_fund_pct": -0.11,
   "d2_cash": 1785555,
-  "actual_tot_eval": 2465088,
-  "usable_cash": 1785555,
+  "actual_tot_eval": 2463688,
+  "usable_cash": 1714785,
   "excess_amt": 0,
   "rebalance_mode": false,
   "rebalance_deadline": "2026-11-06",
@@ -119,10 +120,10 @@
       "code": "028050",
       "name": "삼성E&A",
       "qty": 7,
-      "pnl_rate": -0.29,
-      "cur_price": 68200,
+      "pnl_rate": -0.58,
+      "cur_price": 68000,
       "avg_price": 68400,
-      "eval_amt": 477400,
+      "eval_amt": 476000,
       "marketCountry": "KR",
       "currency": "KRW"
     }
@@ -149,7 +150,7 @@
     "auto_trade": true,
     "budget_limit": 2500000,
     "cash_rule": "원화 하한은 계좌 평가액의 2%와 5만 원 중 큰 금액이며, 운용한도 초과액은 현금으로 유지합니다.",
-    "order_status": "한투 월간 ETF 배분\n자동매매 ON · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.\n357870 잔여 온주 · 원화 하한은 평가액의 2%와 5만 원 중 큰 금액\n2026-12 진행 중",
+    "order_status": "한투 월간 ETF 배분\n자동매매 ON · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.\n357870 잔여 온주 · 원화 하한은 평가액의 2%와 5만 원 중 큰 금액\n2026-12 진행 중\n확인 중인 주문 360750 매수 3주",
     "watch_basket": [
       {
         "code": "360750",
