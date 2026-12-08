@@ -1,11 +1,11 @@
 {
   "account_no": "10154692-01",
-  "mkt_val_krw": 547545,
-  "tot_pchs_krw": 549570,
+  "mkt_val_krw": 2121555,
+  "tot_pchs_krw": 2123535,
   "mkt_val_usd": 0.0,
   "tot_pchs_usd": 0.0,
-  "krw_cash": 432295,
-  "net_krw_cash": 1714775,
+  "krw_cash": 140580,
+  "net_krw_cash": 140580,
   "usd_cash": 153.69,
   "fx_rate": 1315.2,
   "portfolio_health": {
@@ -15,7 +15,7 @@
       "자동매매 ON · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.",
       "357870 잔여 온주 · 원화 하한은 평가액의 2%와 5만 원 중 큰 금액",
       "2026-12 진행 중",
-      "확인 중인 주문 357870 매수 22주"
+      "확인 중인 주문 357870 매수 5주"
     ],
     "prescriptions": [
       "매월 첫 국내 거래일부터 매도 체결을 확인한 뒤 매수합니다."
@@ -67,25 +67,25 @@
   "realized_pnl": {
     "ok": true,
     "source": "kis_api",
-    "kr_krw": 243,
+    "kr_krw": 3,
     "us_krw": -30049,
     "offset_krw": 0,
-    "total_krw": -29806,
+    "total_krw": -30046,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-08 11:36:12"
+    "updated_at": "2026-12-08 11:58:10"
   },
-  "realized_pnl_krw": -29806,
+  "realized_pnl_krw": -30046,
   "watchdog": {
     "status": "HEALTHY",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "circuit_breaker_tripped": false,
     "circuit_breaker_limit_pct": -3.5,
-    "daily_pnl_krw": 6365,
-    "daily_pnl_pct": 0.26,
+    "daily_pnl_krw": 6180,
+    "daily_pnl_pct": 0.25,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-08 11:50:46"
+    "checked_at": "2026-12-08 11:58:10"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -95,26 +95,26 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-08 11:50:47",
+  "updated_at": "2026-12-08 11:58:10",
   "market_status": "장중 실시간 감시 & 매매 가동 중",
   "is_market_open": true,
   "battery": "82% (🔋 배터리 사용 중, 23.3°C)",
   "budget_limit": 2500000,
-  "fund_eval": 2464453,
-  "fund_pnl": -35547,
-  "fund_pnl_pct": -1.42,
-  "stock_eval": 547545,
-  "stock_pchs": 549570,
-  "stock_pnl": -2025,
-  "stock_pnl_pct": -0.37,
+  "fund_eval": 2464268,
+  "fund_pnl": -35732,
+  "fund_pnl_pct": -1.43,
+  "stock_eval": 2121555,
+  "stock_pchs": 2123535,
+  "stock_pnl": -1980,
+  "stock_pnl_pct": -0.09,
   "stock_pnl_on_fund_pct": -0.08,
-  "d2_cash": 1714775,
-  "actual_tot_eval": 2464453,
-  "usable_cash": 432295,
+  "d2_cash": 140580,
+  "actual_tot_eval": 2464268,
+  "usable_cash": 140580,
   "excess_amt": 0,
   "rebalance_mode": false,
   "rebalance_deadline": "2026-11-06",
-  "holding_count": 2,
+  "holding_count": 3,
   "holdings": [
     {
       "code": "028050",
@@ -128,13 +128,24 @@
       "currency": "KRW"
     },
     {
+      "code": "357870",
+      "name": "TIGER CD금리투자KIS(합성)",
+      "qty": 27,
+      "pnl_rate": 0.0,
+      "cur_price": 58295,
+      "avg_price": 58295,
+      "eval_amt": 1573965,
+      "marketCountry": "KR",
+      "currency": "KRW"
+    },
+    {
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "qty": 3,
-      "pnl_rate": 0.1,
-      "cur_price": 23615,
+      "pnl_rate": 0.16,
+      "cur_price": 23630,
       "avg_price": 23590,
-      "eval_amt": 70845,
+      "eval_amt": 70890,
       "marketCountry": "KR",
       "currency": "KRW"
     }
@@ -152,7 +163,7 @@
       "name": "TIGER CD금리투자KIS(합성)",
       "role": "현금 하한을 남긴 잔여 온주",
       "marketCountry": "KR",
-      "qty": 0
+      "qty": 27
     }
   ],
   "last_rotation": {},
@@ -161,7 +172,7 @@
     "auto_trade": true,
     "budget_limit": 2500000,
     "cash_rule": "원화 하한은 계좌 평가액의 2%와 5만 원 중 큰 금액이며, 운용한도 초과액은 현금으로 유지합니다.",
-    "order_status": "한투 월간 ETF 배분\n자동매매 ON · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.\n357870 잔여 온주 · 원화 하한은 평가액의 2%와 5만 원 중 큰 금액\n2026-12 진행 중\n확인 중인 주문 357870 매수 22주",
+    "order_status": "한투 월간 ETF 배분\n자동매매 ON · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.\n357870 잔여 온주 · 원화 하한은 평가액의 2%와 5만 원 중 큰 금액\n2026-12 진행 중\n확인 중인 주문 357870 매수 5주",
     "watch_basket": [
       {
         "code": "360750",
