@@ -84,7 +84,7 @@
     "daily_pnl_pct": 69.73,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-09 00:20:35"
+    "checked_at": "2026-12-09 00:27:59"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,10 +94,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-09 00:20:35",
+  "updated_at": "2026-12-09 00:27:59",
   "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "75% (⚡ 충전 중, 28.3°C)",
+  "battery": "81% (⚡ 충전 중, 28.2°C)",
   "budget_limit": 2500000,
   "fund_eval": 4172068,
   "fund_pnl": 1672068,
