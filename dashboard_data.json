@@ -51,10 +51,10 @@
       "is_open": true,
       "is_trading_day": true,
       "is_in_session": false,
-      "is_extended_exit_active": false,
-      "session_phase": "BLACKOUT",
-      "session_status": "⏸️ 세션 전환·점검",
-      "session_color": "#94a3b8",
+      "is_extended_exit_active": true,
+      "session_phase": "PRE",
+      "session_status": "🌆 프리마켓 (23h 방어감시)",
+      "session_color": "#38bdf8",
       "reason": "평일 정상 개장일",
       "is_half_day": false,
       "daylight_saving": false,
@@ -72,7 +72,7 @@
     "total_krw": -30046,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-08 17:42:45"
+    "updated_at": "2026-12-08 18:06:49"
   },
   "realized_pnl_krw": -30046,
   "watchdog": {
@@ -84,7 +84,7 @@
     "daily_pnl_pct": 0.44,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-08 17:56:02"
+    "checked_at": "2026-12-08 18:06:48"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,10 +94,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-08 17:56:03",
+  "updated_at": "2026-12-08 18:06:49",
   "market_status": "정규장 마감 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "69% (🔋 배터리 사용 중, 22.3°C)",
+  "battery": "68% (🔋 배터리 사용 중, 22.4°C)",
   "budget_limit": 2500000,
   "fund_eval": 2468798,
   "fund_pnl": -31202,
