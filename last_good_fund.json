@@ -1,6 +1,6 @@
 {
   "d2_cash": 82285,
-  "actual_tot_eval": 2460748,
+  "actual_tot_eval": 2460888,
   "usable_cash": 82285,
   "net_krw_cash": 82285,
   "usd_cash": 153.69,
@@ -22,9 +22,9 @@
       "name": "TIGER CD금리투자KIS(합성)",
       "qty": 28,
       "pnl_rate": 0.0,
-      "cur_price": 58290,
+      "cur_price": 58295,
       "avg_price": 58295,
-      "eval_amt": 1632120,
+      "eval_amt": 1632260,
       "marketCountry": "KR",
       "currency": "KRW"
     },
