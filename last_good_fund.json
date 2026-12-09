@@ -1,6 +1,6 @@
 {
   "d2_cash": 82285,
-  "actual_tot_eval": 2451429,
+  "actual_tot_eval": 2451315,
   "usable_cash": 82285,
   "net_krw_cash": 82285,
   "usd_cash": 153.69,
@@ -22,9 +22,9 @@
       "name": "TIGER CD금리투자KIS(합성)",
       "qty": 28,
       "pnl_rate": 0.0,
-      "cur_price": 58300,
+      "cur_price": 58297,
       "avg_price": 58295,
-      "eval_amt": 1632400,
+      "eval_amt": 1632316,
       "marketCountry": "KR",
       "currency": "KRW"
     },
@@ -32,10 +32,10 @@
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "qty": 3,
-      "pnl_rate": 0.27,
-      "cur_price": 23655,
+      "pnl_rate": 0.23,
+      "cur_price": 23645,
       "avg_price": 23590,
-      "eval_amt": 70965,
+      "eval_amt": 70935,
       "marketCountry": "KR",
       "currency": "KRW"
     }
