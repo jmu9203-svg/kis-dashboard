@@ -80,11 +80,11 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "circuit_breaker_tripped": false,
     "circuit_breaker_limit_pct": -3.5,
-    "daily_pnl_krw": -15800,
-    "daily_pnl_pct": -0.64,
+    "daily_pnl_krw": 0,
+    "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-11 06:55:22"
+    "checked_at": "2026-12-11 07:01:10"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,10 +94,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-11 06:55:22",
+  "updated_at": "2026-12-11 07:01:10",
   "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "조회 불가 (센서 정보 미제공)",
+  "battery": "85% (⚡ 충전 중, 24.4°C)",
   "budget_limit": 2500000,
   "fund_eval": 2452966,
   "fund_pnl": -47034,
