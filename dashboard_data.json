@@ -7,7 +7,7 @@
   "krw_cash": 82285,
   "net_krw_cash": 82285,
   "usd_cash": 153.69,
-  "fx_rate": 1320.0,
+  "fx_rate": 1319.6,
   "portfolio_health": {
     "grade": "자동매매 설정 ON",
     "diagnoses": [
@@ -84,7 +84,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-11 08:13:04"
+    "checked_at": "2026-12-11 08:19:19"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,13 +94,13 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-11 08:13:04",
+  "updated_at": "2026-12-11 08:19:19",
   "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "85% (⚡ 충전 중, 22.2°C)",
   "budget_limit": 2500000,
-  "fund_eval": 2452966,
-  "fund_pnl": -47034,
+  "fund_eval": 2452904,
+  "fund_pnl": -47096,
   "fund_pnl_pct": -1.88,
   "stock_eval": 2167810,
   "stock_pchs": 2181830,
@@ -108,7 +108,7 @@
   "stock_pnl_pct": -0.64,
   "stock_pnl_on_fund_pct": -0.56,
   "d2_cash": 82285,
-  "actual_tot_eval": 2452966,
+  "actual_tot_eval": 2452904,
   "usable_cash": 82285,
   "excess_amt": 0,
   "rebalance_mode": false,
