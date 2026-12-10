@@ -84,7 +84,7 @@
     "daily_pnl_pct": -0.64,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-11 04:33:15"
+    "checked_at": "2026-12-11 04:40:33"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,7 +94,7 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-11 04:33:16",
+  "updated_at": "2026-12-11 04:40:33",
   "market_status": "장 시작 전 대기 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "85% (⚡ 충전 중, 20.9°C)",
