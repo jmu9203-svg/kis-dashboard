@@ -72,7 +72,7 @@
     "total_krw": -30046,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-12 16:37:00"
+    "updated_at": "2026-12-12 16:59:18"
   },
   "realized_pnl_krw": -30046,
   "watchdog": {
@@ -84,7 +84,7 @@
     "daily_pnl_pct": 0.0,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-12 16:48:08"
+    "checked_at": "2026-12-12 16:59:18"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,7 +94,7 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-12 16:48:09",
+  "updated_at": "2026-12-12 16:59:18",
   "market_status": "주말 휴장 (24/7 실시간 관제 중)",
   "is_market_open": false,
   "battery": "84% (⚡ 충전 중, 19.0°C)",
