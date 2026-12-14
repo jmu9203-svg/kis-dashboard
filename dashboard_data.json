@@ -9,10 +9,10 @@
   "usd_cash": 153.69,
   "fx_rate": 1331.5,
   "portfolio_health": {
-    "grade": "자동매매 설정 ON",
+    "grade": "자동매매 설정 OFF",
     "diagnoses": [
       "한투 월간 ETF 배분",
-      "자동매매 ON · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.",
+      "자동매매 OFF · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.",
       "357870 잔여 온주 · 원화 하한은 평가액의 2%와 5만 원 중 큰 금액",
       "2026-12 완료"
     ],
@@ -72,7 +72,7 @@
     "total_krw": -30046,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-14 17:00:32"
+    "updated_at": "2026-12-14 17:18:50"
   },
   "realized_pnl_krw": -30046,
   "watchdog": {
@@ -84,7 +84,7 @@
     "daily_pnl_pct": -0.51,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-14 17:12:40"
+    "checked_at": "2026-12-14 17:18:49"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,10 +94,10 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-14 17:12:40",
+  "updated_at": "2026-12-14 17:18:49",
   "market_status": "정규장 마감 (24/7 실시간 관제 중)",
   "is_market_open": false,
-  "battery": "68% (🔋 배터리 사용 중, 19.6°C)",
+  "battery": "67% (🔋 배터리 사용 중, 19.2°C)",
   "budget_limit": 2500000,
   "fund_eval": 2443663,
   "fund_pnl": -56337,
@@ -168,10 +168,10 @@
   "last_rotation": {},
   "strategy_summary": {
     "strategy_mode": "monthly_low_volatility",
-    "auto_trade": true,
+    "auto_trade": false,
     "budget_limit": 2500000,
     "cash_rule": "원화 하한은 계좌 평가액의 2%와 5만 원 중 큰 금액이며, 운용한도 초과액은 현금으로 유지합니다.",
-    "order_status": "한투 월간 ETF 배분\n자동매매 ON · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.\n357870 잔여 온주 · 원화 하한은 평가액의 2%와 5만 원 중 큰 금액\n2026-12 완료",
+    "order_status": "한투 월간 ETF 배분\n자동매매 OFF · 주식 목표 25% 중 기존 국내 위험자산을 차감한 금액을 360750에 배분합니다.\n357870 잔여 온주 · 원화 하한은 평가액의 2%와 5만 원 중 큰 금액\n2026-12 완료",
     "watch_basket": [
       {
         "code": "360750",
