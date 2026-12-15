@@ -1,6 +1,6 @@
 {
   "account_no": "10154692-01",
-  "mkt_val_krw": 2155445,
+  "mkt_val_krw": 2155460,
   "tot_pchs_krw": 2181830,
   "mkt_val_usd": 0.0,
   "tot_pchs_usd": 0.0,
@@ -72,7 +72,7 @@
     "total_krw": -30046,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-15 12:48:22"
+    "updated_at": "2026-12-15 13:09:54"
   },
   "realized_pnl_krw": -30046,
   "watchdog": {
@@ -80,11 +80,11 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "circuit_breaker_tripped": false,
     "circuit_breaker_limit_pct": -3.5,
-    "daily_pnl_krw": -1885,
+    "daily_pnl_krw": -1870,
     "daily_pnl_pct": -0.08,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-15 13:02:34"
+    "checked_at": "2026-12-15 13:09:53"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,21 +94,21 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-15 13:02:34",
+  "updated_at": "2026-12-15 13:09:54",
   "market_status": "장중 실시간 감시 & 매매 가동 중",
   "is_market_open": true,
   "battery": "77% (🔋 배터리 사용 중, 17.4°C)",
   "budget_limit": 2500000,
-  "fund_eval": 2440831,
-  "fund_pnl": -59169,
+  "fund_eval": 2440846,
+  "fund_pnl": -59154,
   "fund_pnl_pct": -2.37,
-  "stock_eval": 2155445,
+  "stock_eval": 2155460,
   "stock_pchs": 2181830,
-  "stock_pnl": -26385,
+  "stock_pnl": -26370,
   "stock_pnl_pct": -1.21,
-  "stock_pnl_on_fund_pct": -1.06,
+  "stock_pnl_on_fund_pct": -1.05,
   "d2_cash": 82285,
-  "actual_tot_eval": 2440831,
+  "actual_tot_eval": 2440846,
   "usable_cash": 82285,
   "excess_amt": 0,
   "rebalance_mode": false,
@@ -141,10 +141,10 @@
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "qty": 3,
-      "pnl_rate": -1.08,
-      "cur_price": 23335,
+      "pnl_rate": -1.05,
+      "cur_price": 23340,
       "avg_price": 23590,
-      "eval_amt": 70005,
+      "eval_amt": 70020,
       "marketCountry": "KR",
       "currency": "KRW"
     }
