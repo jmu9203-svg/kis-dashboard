@@ -1,6 +1,6 @@
 {
   "d2_cash": 82285,
-  "actual_tot_eval": 2451179,
+  "actual_tot_eval": 2451164,
   "usable_cash": 82285,
   "net_krw_cash": 82285,
   "usd_cash": 153.69,
@@ -32,10 +32,10 @@
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "qty": 3,
-      "pnl_rate": -1.61,
-      "cur_price": 23210,
+      "pnl_rate": -1.63,
+      "cur_price": 23205,
       "avg_price": 23590,
-      "eval_amt": 69630,
+      "eval_amt": 69615,
       "marketCountry": "KR",
       "currency": "KRW"
     }
