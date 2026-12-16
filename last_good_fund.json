@@ -1,6 +1,6 @@
 {
   "d2_cash": 82285,
-  "actual_tot_eval": 2450464,
+  "actual_tot_eval": 2451179,
   "usable_cash": 82285,
   "net_krw_cash": 82285,
   "usd_cash": 153.69,
@@ -10,10 +10,10 @@
       "code": "028050",
       "name": "삼성E&A",
       "qty": 7,
-      "pnl_rate": -3.94,
-      "cur_price": 65700,
+      "pnl_rate": -3.8,
+      "cur_price": 65800,
       "avg_price": 68400,
-      "eval_amt": 459900,
+      "eval_amt": 460600,
       "marketCountry": "KR",
       "currency": "KRW"
     },
@@ -32,10 +32,10 @@
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "qty": 3,
-      "pnl_rate": -1.63,
-      "cur_price": 23205,
+      "pnl_rate": -1.61,
+      "cur_price": 23210,
       "avg_price": 23590,
-      "eval_amt": 69615,
+      "eval_amt": 69630,
       "marketCountry": "KR",
       "currency": "KRW"
     }
