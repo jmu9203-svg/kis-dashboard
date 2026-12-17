@@ -1,6 +1,6 @@
 {
   "account_no": "10154692-01",
-  "mkt_val_krw": 2186570,
+  "mkt_val_krw": 2186540,
   "tot_pchs_krw": 2181830,
   "mkt_val_usd": 0.0,
   "tot_pchs_usd": 0.0,
@@ -72,7 +72,7 @@
     "total_krw": -30046,
     "start_year": 2024,
     "period_label": "2024~현재 · 한투 공식 집계",
-    "updated_at": "2026-12-17 11:47:24"
+    "updated_at": "2026-12-17 12:08:11"
   },
   "realized_pnl_krw": -30046,
   "watchdog": {
@@ -80,11 +80,11 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "circuit_breaker_tripped": false,
     "circuit_breaker_limit_pct": -3.5,
-    "daily_pnl_krw": 21884,
+    "daily_pnl_krw": 21854,
     "daily_pnl_pct": 0.89,
     "anomaly_count": 0,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
-    "checked_at": "2026-12-17 12:01:25"
+    "checked_at": "2026-12-17 12:08:11"
   },
   "friction_guard": {
     "domestic_stock_pct": 0.35,
@@ -94,21 +94,21 @@
   },
   "env_type": "REAL",
   "frozen_reserve": 0,
-  "updated_at": "2026-12-17 12:01:26",
+  "updated_at": "2026-12-17 12:08:11",
   "market_status": "장중 실시간 감시 & 매매 가동 중",
   "is_market_open": true,
   "battery": "80% (🔋 배터리 사용 중, 19.6°C)",
   "budget_limit": 2500000,
-  "fund_eval": 2476459,
-  "fund_pnl": -23541,
+  "fund_eval": 2476429,
+  "fund_pnl": -23571,
   "fund_pnl_pct": -0.94,
-  "stock_eval": 2186570,
+  "stock_eval": 2186540,
   "stock_pchs": 2181830,
-  "stock_pnl": 4740,
+  "stock_pnl": 4710,
   "stock_pnl_pct": 0.22,
   "stock_pnl_on_fund_pct": 0.19,
   "d2_cash": 82285,
-  "actual_tot_eval": 2476459,
+  "actual_tot_eval": 2476429,
   "usable_cash": 82285,
   "excess_amt": 0,
   "rebalance_mode": false,
@@ -141,10 +141,10 @@
       "code": "360750",
       "name": "TIGER 미국S&P500",
       "qty": 3,
-      "pnl_rate": -0.42,
-      "cur_price": 23490,
+      "pnl_rate": -0.46,
+      "cur_price": 23480,
       "avg_price": 23590,
-      "eval_amt": 70470,
+      "eval_amt": 70440,
       "marketCountry": "KR",
       "currency": "KRW"
     }
