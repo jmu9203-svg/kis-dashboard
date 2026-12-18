@@ -1,6 +1,6 @@
 {
   "d2_cash": 82285,
-  "actual_tot_eval": 2502331,
+  "actual_tot_eval": 2501631,
   "usable_cash": 82285,
   "net_krw_cash": 82285,
   "usd_cash": 153.69,
@@ -10,10 +10,10 @@
       "code": "028050",
       "name": "삼성E&A",
       "qty": 7,
-      "pnl_rate": 5.84,
-      "cur_price": 72400,
+      "pnl_rate": 5.7,
+      "cur_price": 72300,
       "avg_price": 68400,
-      "eval_amt": 506800,
+      "eval_amt": 506100,
       "marketCountry": "KR",
       "currency": "KRW"
     },
