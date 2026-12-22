@@ -1,10 +1,10 @@
 {
   "d2_cash": 82285,
-  "actual_tot_eval": 2499359,
+  "actual_tot_eval": 2499421,
   "usable_cash": 82285,
   "net_krw_cash": 82285,
   "usd_cash": 153.69,
-  "fx_rate": 1337.2,
+  "fx_rate": 1337.6,
   "holdings": [
     {
       "code": "028050",
