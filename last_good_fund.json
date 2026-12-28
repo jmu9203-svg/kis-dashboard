@@ -1,6 +1,6 @@
 {
   "d2_cash": 82285,
-  "actual_tot_eval": 2483049,
+  "actual_tot_eval": 2481593,
   "usable_cash": 82285,
   "net_krw_cash": 82285,
   "usd_cash": 153.69,
@@ -10,10 +10,10 @@
       "code": "028050",
       "name": "삼성E&A",
       "qty": 7,
-      "pnl_rate": 1.6,
-      "cur_price": 69500,
+      "pnl_rate": 1.31,
+      "cur_price": 69300,
       "avg_price": 68400,
-      "eval_amt": 486500,
+      "eval_amt": 485100,
       "marketCountry": "KR",
       "currency": "KRW"
     },
@@ -22,9 +22,9 @@
       "name": "TIGER CD금리투자KIS(합성)",
       "qty": 28,
       "pnl_rate": 0.18,
-      "cur_price": 58402,
+      "cur_price": 58400,
       "avg_price": 58295,
-      "eval_amt": 1635256,
+      "eval_amt": 1635200,
       "marketCountry": "KR",
       "currency": "KRW"
     },
